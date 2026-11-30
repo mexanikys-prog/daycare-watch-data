@@ -1,6 +1,24 @@
 {
-  "generatedAt": "2026-11-30T20:31:07.744Z",
+  "generatedAt": "2026-11-30T22:30:39.950Z",
   "changes": [
+    {
+      "detectedAt": "2026-11-30T22:30:39.950Z",
+      "facilityId": "103296",
+      "facilityName": "Little Sunshine Daycare",
+      "ageGroup": "infant",
+      "oldValue": 0,
+      "newValue": 2,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-11-30T22:30:39.950Z",
+      "facilityId": "103296",
+      "facilityName": "Little Sunshine Daycare",
+      "ageGroup": "preschool",
+      "oldValue": 2,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
     {
       "detectedAt": "2026-11-30T20:31:07.744Z",
       "facilityId": "5535",
@@ -3833,24 +3851,6 @@
       "ageGroup": "preschool",
       "oldValue": 4,
       "newValue": 3,
-      "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-09-01T22:21:23.992Z",
-      "facilityId": "103003",
-      "facilityName": "Maryam Abaei",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-01T22:21:23.992Z",
-      "facilityId": "103003",
-      "facilityName": "Maryam Abaei",
-      "ageGroup": "schoolAge",
-      "oldValue": 2,
-      "newValue": 1,
       "changeType": "VACANCY_DECREASED"
     }
   ]
