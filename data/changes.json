@@ -1,6 +1,78 @@
 {
-  "generatedAt": "2026-11-30T12:31:08.900Z",
+  "generatedAt": "2026-11-30T14:31:11.570Z",
   "changes": [
+    {
+      "detectedAt": "2026-11-30T14:31:11.570Z",
+      "facilityId": "102843",
+      "facilityName": "Bairdmore Child Care",
+      "ageGroup": "infant",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-11-30T14:31:11.570Z",
+      "facilityId": "102843",
+      "facilityName": "Bairdmore Child Care",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-11-30T14:31:11.570Z",
+      "facilityId": "102717",
+      "facilityName": "Happy Bear Montessori",
+      "ageGroup": "preschool",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-11-30T14:31:11.570Z",
+      "facilityId": "101061",
+      "facilityName": "Ka Ni Kanichihk Daycare",
+      "ageGroup": "infant",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-11-30T14:31:11.570Z",
+      "facilityId": "101829",
+      "facilityName": "Manilene De Guzman",
+      "ageGroup": "schoolAge",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-11-30T14:31:11.570Z",
+      "facilityId": "103206",
+      "facilityName": "Splash Faraday Satellite Centre",
+      "ageGroup": "preschool",
+      "oldValue": 0,
+      "newValue": 18,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-11-30T14:31:11.570Z",
+      "facilityId": "103206",
+      "facilityName": "Splash Faraday Satellite Centre",
+      "ageGroup": "schoolAge",
+      "oldValue": 0,
+      "newValue": 4,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-11-30T14:31:11.570Z",
+      "facilityId": "103114",
+      "facilityName": "Splash Mino Pimatisiwin Children's Centre",
+      "ageGroup": "preschool",
+      "oldValue": 0,
+      "newValue": 12,
+      "changeType": "VACANCY_OPENED"
+    },
     {
       "detectedAt": "2026-11-30T12:31:08.900Z",
       "facilityId": "103259",
@@ -3753,33 +3825,6 @@
       "oldValue": 3,
       "newValue": 1,
       "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-09-01T14:28:02.417Z",
-      "facilityId": "102936",
-      "facilityName": "Mauricia Delmo Aco",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-01T14:28:02.417Z",
-      "facilityId": "102989",
-      "facilityName": "Tulip Home Daycare",
-      "ageGroup": "schoolAge",
-      "oldValue": 2,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-01T14:28:02.417Z",
-      "facilityId": "102376",
-      "facilityName": "Vipon Walia",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
     }
   ]
 }
