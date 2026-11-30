@@ -1,6 +1,393 @@
 {
-  "generatedAt": "2026-11-27T13:30:44.215Z",
+  "generatedAt": "2026-11-30T13:31:16.911Z",
   "changes": [
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:2834434",
+      "facilityName": "A & A Daycare Centre",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:10527839",
+      "facilityName": "Alexander Muir Gladstone Jr Ymca",
+      "ageGroup": "nursery",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:9270479",
+      "facilityName": "Ascot Avenue Community Day Care",
+      "ageGroup": "schoolAge",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:12116136",
+      "facilityName": "Ascot Avenue Community Daycare",
+      "ageGroup": "infant",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:12116136",
+      "facilityName": "Ascot Avenue Community Daycare",
+      "ageGroup": "nursery",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:13501671",
+      "facilityName": "Bonaventure Child Care Centre",
+      "ageGroup": "infant",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:363461",
+      "facilityName": "Cedarbrae Day Nursery (1375 Midland)",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:772190",
+      "facilityName": "Cottingham Child Care Centre",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:14038150",
+      "facilityName": "Dalemount Child Care",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:2216185",
+      "facilityName": "Davenport Perth Early Learning & Child Care Centre",
+      "ageGroup": "nursery",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:992445",
+      "facilityName": "Garderie La Farandole Felix-Leclerc",
+      "ageGroup": "infant",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:992445",
+      "facilityName": "Garderie La Farandole Felix-Leclerc",
+      "ageGroup": "nursery",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:992445",
+      "facilityName": "Garderie La Farandole Felix-Leclerc",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:9313350",
+      "facilityName": "Jewish Russian Community Centre Preschool & Day Care",
+      "ageGroup": "infant",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:9313350",
+      "facilityName": "Jewish Russian Community Centre Preschool & Day Care",
+      "ageGroup": "nursery",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:6709986",
+      "facilityName": "Macaulay - St. Paul VI",
+      "ageGroup": "schoolAge",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:6039484",
+      "facilityName": "Network - Lansing Child Care Centre",
+      "ageGroup": "nursery",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:6039484",
+      "facilityName": "Network - Lansing Child Care Centre",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:571309",
+      "facilityName": "Plasp Divine Mercy C.S.",
+      "ageGroup": "schoolAge",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:7287731",
+      "facilityName": "Plasp James S Bell Junior Middle School",
+      "ageGroup": "schoolAge",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:1045581",
+      "facilityName": "Plasp Kingsview Village Junior School",
+      "ageGroup": "schoolAge",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:1015960",
+      "facilityName": "Plasp Transfiguration Of Our Lord Catholic School",
+      "ageGroup": "schoolAge",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:7274066",
+      "facilityName": "Play And Grow Child Care Centre",
+      "ageGroup": "schoolAge",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:13967814",
+      "facilityName": "Playhouse Child Care Centre",
+      "ageGroup": "infant",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:13967814",
+      "facilityName": "Playhouse Child Care Centre",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:556083",
+      "facilityName": "Rippleton Roadsters Child Care Program",
+      "ageGroup": "schoolAge",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:10759447",
+      "facilityName": "Shirley Street Jr Ymca",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:307269",
+      "facilityName": "St Victor Catholic School Before & After Child Care Program",
+      "ageGroup": "schoolAge",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:11541988",
+      "facilityName": "St. George Mini School Inc - Bond",
+      "ageGroup": "nursery",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:30072549",
+      "facilityName": "St. Michael And All Angels Day Care Centre",
+      "ageGroup": "infant",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:30072549",
+      "facilityName": "St. Michael And All Angels Day Care Centre",
+      "ageGroup": "nursery",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:9311782",
+      "facilityName": "St. Nicholas Child Care Centre - Network",
+      "ageGroup": "nursery",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:9311782",
+      "facilityName": "St. Nicholas Child Care Centre - Network",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:12167660",
+      "facilityName": "Sunburst Children's Centre",
+      "ageGroup": "infant",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:1028895",
+      "facilityName": "Terry Tan Child Care (Rossburn) Facility #4450",
+      "ageGroup": "infant",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:1028895",
+      "facilityName": "Terry Tan Child Care (Rossburn) Facility #4450",
+      "ageGroup": "nursery",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:1028895",
+      "facilityName": "Terry Tan Child Care (Rossburn) Facility #4450",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:30114324",
+      "facilityName": "The Neighbourhood Group Canoe Landing Child Care",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:857290",
+      "facilityName": "The Neighbourhood Group Harbourfront Child Care",
+      "ageGroup": "nursery",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:20056424",
+      "facilityName": "The Neighbourhood Group Waterfront Child Care Centre",
+      "ageGroup": "schoolAge",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:6786836",
+      "facilityName": "The Squirrels' Nest Child Care Centre",
+      "ageGroup": "infant",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:765454",
+      "facilityName": "Unicorn Day Care Centre",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-11-30T13:31:16.911Z",
+      "facilityId": "toronto:7992855",
+      "facilityName": "Unicorn Day Care Centre Toronto",
+      "ageGroup": "schoolAge",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
     {
       "detectedAt": "2026-11-27T13:30:44.215Z",
       "facilityId": "toronto:870542",
