@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T16:31:12.094Z",
+  "generatedAt": "2026-11-30T18:31:14.054Z",
   "countryCode": "ca",
   "provinceCode": "mb",
   "cityCode": "winnipeg",
@@ -7,12 +7,12 @@
   "sourceKey": "manitoba-child-care-search",
   "source": "Manitoba Child Care Search",
   "city": "Winnipeg",
-  "facilityCount": 664,
+  "facilityCount": 665,
   "summary": {
-    "infant": 32,
+    "infant": 33,
     "nursery": 34,
-    "preschool": 88,
-    "schoolAge": 122
+    "preschool": 89,
+    "schoolAge": 123
   },
   "facilities": [
     {
@@ -557,7 +557,7 @@
       "phone": null,
       "email": "chabachamina1@gmail.com",
       "website": null,
-      "sourceLastModified": "2026-11-23T14:17:19.0548949",
+      "sourceLastModified": "2026-11-30T17:47:46.2898861",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -1557,7 +1557,7 @@
       "phone": "(204) 667-2930",
       "email": "cccbrightfuture@gmail.com",
       "website": null,
-      "sourceLastModified": "2026-11-23T14:40:41.1251731",
+      "sourceLastModified": "2026-11-30T17:51:10.7893554",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -3657,7 +3657,7 @@
       "phone": "(204) 488-1284",
       "email": "admin@explorediscover.ca",
       "website": null,
-      "sourceLastModified": "2026-11-23T15:00:26.8818245",
+      "sourceLastModified": "2026-11-30T17:24:03.0486184",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -3682,7 +3682,7 @@
       "phone": "(204) 488-1284",
       "email": "admin@explorediscover.ca",
       "website": null,
-      "sourceLastModified": "2026-11-23T15:01:57.9384353",
+      "sourceLastModified": "2026-11-30T17:25:54.8637118",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -3732,7 +3732,7 @@
       "phone": "(204) 697-3910",
       "email": "emoura@shaw.ca",
       "website": null,
-      "sourceLastModified": "2026-11-17T13:47:48.6739307",
+      "sourceLastModified": "2026-11-30T17:55:15.5165506",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -4457,7 +4457,7 @@
       "phone": null,
       "email": "garderiehope@gmail.com",
       "website": null,
-      "sourceLastModified": "2026-11-23T13:15:31.8632096",
+      "sourceLastModified": "2026-11-30T16:41:43.7908738",
       "vacancies": {
         "infant": 1,
         "nursery": 0,
@@ -4507,7 +4507,7 @@
       "phone": null,
       "email": "elbatima@gmail.com",
       "website": null,
-      "sourceLastModified": "2026-11-30T11:54:00.2813254",
+      "sourceLastModified": "2026-11-30T17:42:25.3427918",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -6107,7 +6107,7 @@
       "phone": null,
       "email": "karenohlson@kidsincorporated.ca",
       "website": "https://www.kidsincorporated.ca/",
-      "sourceLastModified": "2026-11-23T14:05:46.0777032",
+      "sourceLastModified": "2026-11-30T17:53:57.5755461",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -6132,7 +6132,7 @@
       "phone": null,
       "email": "karenohlson@kidsincorporated.ca",
       "website": "http://www.kidsincorporated.ca",
-      "sourceLastModified": "2026-11-23T14:11:22.5338376",
+      "sourceLastModified": "2026-11-30T17:55:32.7549111",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -6157,7 +6157,7 @@
       "phone": null,
       "email": "karenohlson@kidsincorporated.ca",
       "website": "http://www.kidsincorporated.ca",
-      "sourceLastModified": "2026-11-23T14:05:06.3723784",
+      "sourceLastModified": "2026-11-30T17:54:21.5913919",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -6182,7 +6182,7 @@
       "phone": null,
       "email": "karenohlson@kidsincorporated.ca",
       "website": "http://www.kidsincorporated.ca",
-      "sourceLastModified": "2026-11-23T14:04:42.3019726",
+      "sourceLastModified": "2026-11-30T17:55:12.7492009",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -6207,7 +6207,7 @@
       "phone": null,
       "email": "karenohlson@kidsincorporated.ca",
       "website": "http://www.kidsincorporated.ca",
-      "sourceLastModified": "2026-11-23T14:06:19.4098354",
+      "sourceLastModified": "2026-11-30T17:53:23.0262772",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -7213,6 +7213,31 @@
         "nursery": 0,
         "preschool": 0,
         "schoolAge": 0
+      }
+    },
+    {
+      "sourceId": "103208",
+      "displayName": "Les Doudous Mignons",
+      "facilityType": "HOME",
+      "businessType": "Non-Profit",
+      "fundingType": "Funded",
+      "address": "1003 1/2 Chevrier Boulevard",
+      "city": "Winnipeg",
+      "postalCode": "R3T 1X8",
+      "neighbourhood": "CHEVRIER",
+      "region": "WINNIPEG",
+      "latitude": 49.831979,
+      "longitude": -97.152049,
+      "hideLocation": false,
+      "phone": null,
+      "email": "lesdoudousmignons@gmail.com",
+      "website": null,
+      "sourceLastModified": "2026-11-30T18:05:03.4225438",
+      "vacancies": {
+        "infant": 3,
+        "nursery": 0,
+        "preschool": 2,
+        "schoolAge": 2
       }
     },
     {
@@ -8457,7 +8482,7 @@
       "phone": null,
       "email": "louisrielchildcarecentre@mmf.mb.ca",
       "website": null,
-      "sourceLastModified": "2026-11-23T14:01:59.8025495",
+      "sourceLastModified": "2026-11-30T18:07:49.8583113",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -9407,7 +9432,7 @@
       "phone": null,
       "email": "Lsfdaycare@yahoo.com",
       "website": null,
-      "sourceLastModified": "2026-09-16T18:22:26.8023289",
+      "sourceLastModified": "2026-11-30T16:37:44.2053959",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -13332,7 +13357,7 @@
       "phone": null,
       "email": "sfriesen@springs.ca",
       "website": null,
-      "sourceLastModified": "2026-11-16T15:36:03.1834704",
+      "sourceLastModified": "2026-11-30T18:08:54.580321",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -13607,7 +13632,7 @@
       "phone": null,
       "email": "leslie@stmkidskorner.com",
       "website": null,
-      "sourceLastModified": "2026-11-16T21:06:27.4214377",
+      "sourceLastModified": "2026-11-30T17:50:15.9286343",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -15407,7 +15432,7 @@
       "phone": null,
       "email": "westgrovechildrenscentre@gmail.com",
       "website": null,
-      "sourceLastModified": "2026-11-23T13:17:24.5221753",
+      "sourceLastModified": "2026-11-30T17:34:54.8037541",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
