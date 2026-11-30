@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-11-30T18:31:14.054Z",
+  "generatedAt": "2026-11-30T20:31:07.744Z",
   "changes": [
+    {
+      "detectedAt": "2026-11-30T20:31:07.744Z",
+      "facilityId": "5535",
+      "facilityName": "Jacqueline Childs",
+      "ageGroup": "preschool",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-11-30T20:31:07.744Z",
+      "facilityId": "101527",
+      "facilityName": "Nova Montessori Preschool Inc.",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 5,
+      "changeType": "VACANCY_INCREASED"
+    },
+    {
+      "detectedAt": "2026-11-30T20:31:07.744Z",
+      "facilityId": "102549",
+      "facilityName": "Nova Montessori Preschool Inc. Chevrier Blvd",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 2,
+      "changeType": "VACANCY_INCREASED"
+    },
+    {
+      "detectedAt": "2026-11-30T20:31:07.744Z",
+      "facilityId": "102662",
+      "facilityName": "nova Montessori Preschool St.Mary's Road",
+      "ageGroup": "preschool",
+      "oldValue": 2,
+      "newValue": 3,
+      "changeType": "VACANCY_INCREASED"
+    },
     {
       "detectedAt": "2026-11-30T16:31:12.094Z",
       "facilityId": "102260",
