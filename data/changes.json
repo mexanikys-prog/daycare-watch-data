@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T14:30:40.715Z",
+  "generatedAt": "2026-12-01T16:30:41.354Z",
   "changes": [
     {
       "detectedAt": "2026-12-01T02:30:38.125Z",
@@ -3861,15 +3861,6 @@
       "oldValue": 0,
       "newValue": 1,
       "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-02T16:20:05.084Z",
-      "facilityId": "103038",
-      "facilityName": "Tanveer Dhillon",
-      "ageGroup": "preschool",
-      "oldValue": 4,
-      "newValue": 3,
-      "changeType": "VACANCY_DECREASED"
     }
   ]
 }
