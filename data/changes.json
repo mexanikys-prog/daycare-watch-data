@@ -1,6 +1,24 @@
 {
-  "generatedAt": "2026-12-01T00:30:58.780Z",
+  "generatedAt": "2026-12-01T02:30:38.125Z",
   "changes": [
+    {
+      "detectedAt": "2026-12-01T02:30:38.125Z",
+      "facilityId": "102843",
+      "facilityName": "Bairdmore Child Care",
+      "ageGroup": "infant",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-01T02:30:38.125Z",
+      "facilityId": "102843",
+      "facilityName": "Bairdmore Child Care",
+      "ageGroup": "preschool",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
     {
       "detectedAt": "2026-11-30T22:30:39.950Z",
       "facilityId": "103296",
