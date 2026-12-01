@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T18:30:38.225Z",
+  "generatedAt": "2026-12-01T20:30:41.472Z",
   "countryCode": "ca",
   "provinceCode": "mb",
   "cityCode": "winnipeg",
@@ -482,7 +482,7 @@
       "phone": "(204) 915-5640",
       "email": "deleon.rachelle@rocketmail.com",
       "website": null,
-      "sourceLastModified": "2026-11-23T11:05:06.9681591",
+      "sourceLastModified": "2026-12-01T18:41:59.9961079",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -9757,7 +9757,7 @@
       "phone": "(204) 960-3008",
       "email": null,
       "website": null,
-      "sourceLastModified": "2026-11-24T18:09:33.6891949",
+      "sourceLastModified": "2026-12-01T18:32:32.1892234",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -12082,10 +12082,10 @@
       "phone": "(204) 275-6239",
       "email": null,
       "website": "https://www.rkns.ca/",
-      "sourceLastModified": "2026-11-24T18:57:13.3878464",
+      "sourceLastModified": "2026-12-01T18:40:39.3948566",
       "vacancies": {
         "infant": 0,
-        "nursery": 8,
+        "nursery": 7,
         "preschool": 0,
         "schoolAge": 0
       }

@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-01T18:30:38.225Z",
+  "generatedAt": "2026-12-01T20:30:41.472Z",
   "changes": [
+    {
+      "detectedAt": "2026-12-01T20:30:41.472Z",
+      "facilityId": "2016",
+      "facilityName": "Richmond Kings Nursery School Inc.",
+      "ageGroup": "nursery",
+      "oldValue": 8,
+      "newValue": 7,
+      "changeType": "VACANCY_DECREASED"
+    },
     {
       "detectedAt": "2026-12-01T02:30:38.125Z",
       "facilityId": "102843",
