@@ -1,6 +1,438 @@
 {
-  "generatedAt": "2026-11-30T13:31:16.911Z",
+  "generatedAt": "2026-12-01T13:30:37.695Z",
   "changes": [
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:63900",
+      "facilityName": "Abiona Centre For Infant And Early Mental Health Early Learning",
+      "ageGroup": "infant",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:314022",
+      "facilityName": "Buchanan Extended Day & School Age Program",
+      "ageGroup": "schoolAge",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:327663",
+      "facilityName": "Cambridge Place Centre For Early Learning",
+      "ageGroup": "nursery",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:6427800",
+      "facilityName": "Children Of Tomorrow",
+      "ageGroup": "preschool",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:14210230",
+      "facilityName": "Children's Circle Of St. Barnabas",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:762114",
+      "facilityName": "Church Street School Day Care Service Inc.",
+      "ageGroup": "preschool",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:20168852",
+      "facilityName": "Cole Street Early Learning & Child Care Centre",
+      "ageGroup": "infant",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:20168852",
+      "facilityName": "Cole Street Early Learning & Child Care Centre",
+      "ageGroup": "nursery",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:505735",
+      "facilityName": "Daystrom Childcare Centre",
+      "ageGroup": "schoolAge",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:574355",
+      "facilityName": "Emery Early Learning & Child Care Centre",
+      "ageGroup": "preschool",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:4202208",
+      "facilityName": "Eyet Early Learning Centre,  Crescent Town Elementary School",
+      "ageGroup": "nursery",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:3497653",
+      "facilityName": "First Stage - North Albion",
+      "ageGroup": "nursery",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:1024346",
+      "facilityName": "Gold Circle Early Childhood Day Care Centre",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:11484452",
+      "facilityName": "Grace Christian School - Day Nursery",
+      "ageGroup": "infant",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:3587551",
+      "facilityName": "Kingsview Child Care",
+      "ageGroup": "infant",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:3587551",
+      "facilityName": "Kingsview Child Care",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:399160",
+      "facilityName": "Kreative Kids Terry Fox",
+      "ageGroup": "nursery",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:399160",
+      "facilityName": "Kreative Kids Terry Fox",
+      "ageGroup": "preschool",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:826229",
+      "facilityName": "Le Petit Chaperon Rouge - Jones",
+      "ageGroup": "nursery",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:826229",
+      "facilityName": "Le Petit Chaperon Rouge - Jones",
+      "ageGroup": "schoolAge",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:1035460",
+      "facilityName": "Martin Luther Child Care - Superior",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:2133565",
+      "facilityName": "Mother Of Compassion Child Care",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:14646308",
+      "facilityName": "Northview Advent Child Care",
+      "ageGroup": "infant",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:14646308",
+      "facilityName": "Northview Advent Child Care",
+      "ageGroup": "nursery",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:14646308",
+      "facilityName": "Northview Advent Child Care",
+      "ageGroup": "preschool",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:14615167",
+      "facilityName": "Pape Children's House",
+      "ageGroup": "schoolAge",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:784390",
+      "facilityName": "Parkdale Early Learning Centre - CDI - 119 Close Ave.",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:7794398",
+      "facilityName": "Plains Road Child Care Inc.",
+      "ageGroup": "nursery",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:7794398",
+      "facilityName": "Plains Road Child Care Inc.",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:820061",
+      "facilityName": "Roden Community Child Care Centre",
+      "ageGroup": "schoolAge",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:11063332",
+      "facilityName": "Scarborough Citadel Child Care",
+      "ageGroup": "infant",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:11063332",
+      "facilityName": "Scarborough Citadel Child Care",
+      "ageGroup": "nursery",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:1005812",
+      "facilityName": "Sunny Faces Day Care Centre - Rivercrest",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:1005812",
+      "facilityName": "Sunny Faces Day Care Centre - Rivercrest",
+      "ageGroup": "schoolAge",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:1011124",
+      "facilityName": "The Learning Enrichment Foundation - St Maurice",
+      "ageGroup": "infant",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:1011124",
+      "facilityName": "The Learning Enrichment Foundation - St Maurice",
+      "ageGroup": "nursery",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:1011124",
+      "facilityName": "The Learning Enrichment Foundation - St Maurice",
+      "ageGroup": "preschool",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:10923487",
+      "facilityName": "The Neighbourhood Group Community Services Our Lady Of Lourdes",
+      "ageGroup": "schoolAge",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:35502",
+      "facilityName": "Thorncliffe Park Day Care Centre",
+      "ageGroup": "infant",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:35502",
+      "facilityName": "Thorncliffe Park Day Care Centre",
+      "ageGroup": "nursery",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:35502",
+      "facilityName": "Thorncliffe Park Day Care Centre",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:3829444",
+      "facilityName": "Thorncliffe Park School Age Day Care Centre",
+      "ageGroup": "schoolAge",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:12544632",
+      "facilityName": "Willowridge Early Learning & Child Care Centre",
+      "ageGroup": "nursery",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:12544632",
+      "facilityName": "Willowridge Early Learning & Child Care Centre",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:20033897",
+      "facilityName": "Windermere Early Learning Centre",
+      "ageGroup": "infant",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:821864",
+      "facilityName": "Wychwood Tigers Daycare Centre",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:8594966",
+      "facilityName": "York University Co-Operative Day Care Centre",
+      "ageGroup": "infant",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-01T13:30:37.695Z",
+      "facilityId": "toronto:579389",
+      "facilityName": "Yorkview Kids Care",
+      "ageGroup": "schoolAge",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
     {
       "detectedAt": "2026-11-30T13:31:16.911Z",
       "facilityId": "toronto:2834434",
