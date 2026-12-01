@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-01T20:30:41.472Z",
+  "generatedAt": "2026-12-01T22:30:42.329Z",
   "changes": [
+    {
+      "detectedAt": "2026-12-01T22:30:42.329Z",
+      "facilityId": "7100",
+      "facilityName": "Annabelle Gomez",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
     {
       "detectedAt": "2026-12-01T20:30:41.472Z",
       "facilityId": "2016",
