@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-02T18:30:58.699Z",
+  "generatedAt": "2026-12-02T20:30:57.212Z",
   "changes": [
+    {
+      "detectedAt": "2026-12-02T20:30:57.212Z",
+      "facilityId": "2334",
+      "facilityName": "The Little Years School Inc.",
+      "ageGroup": "nursery",
+      "oldValue": 6,
+      "newValue": 5,
+      "changeType": "VACANCY_DECREASED"
+    },
     {
       "detectedAt": "2026-12-01T22:30:42.329Z",
       "facilityId": "7100",
