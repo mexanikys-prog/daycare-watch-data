@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T12:30:54.825Z",
+  "generatedAt": "2026-12-02T14:30:54.559Z",
   "changes": [
     {
       "detectedAt": "2026-12-01T22:30:42.329Z",
@@ -3870,15 +3870,6 @@
       "oldValue": 17,
       "newValue": 14,
       "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-09-03T12:35:51.762Z",
-      "facilityId": "102865",
-      "facilityName": "Katungi Vikokolaki",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
     }
   ]
 }
