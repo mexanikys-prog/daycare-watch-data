@@ -1,6 +1,474 @@
 {
-  "generatedAt": "2026-12-01T13:30:37.695Z",
+  "generatedAt": "2026-12-02T13:30:59.887Z",
   "changes": [
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:14194946",
+      "facilityName": "Alexandra Park Early Learning & Child Care Centre",
+      "ageGroup": "infant",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:14194946",
+      "facilityName": "Alexandra Park Early Learning & Child Care Centre",
+      "ageGroup": "nursery",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:14194946",
+      "facilityName": "Alexandra Park Early Learning & Child Care Centre",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:30087235",
+      "facilityName": "Aquabella Child Care",
+      "ageGroup": "infant",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:776296",
+      "facilityName": "Boulton Avenue Child Care Centre",
+      "ageGroup": "nursery",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:776296",
+      "facilityName": "Boulton Avenue Child Care Centre",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:1035925",
+      "facilityName": "Braeburn Woods Day Care Centre",
+      "ageGroup": "nursery",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:373582",
+      "facilityName": "Bridlegrove Daycare Centre",
+      "ageGroup": "nursery",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:373582",
+      "facilityName": "Bridlegrove Daycare Centre",
+      "ageGroup": "preschool",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:6674316",
+      "facilityName": "Canadiana Court Early Learning & Child Care Centre",
+      "ageGroup": "infant",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:6674316",
+      "facilityName": "Canadiana Court Early Learning & Child Care Centre",
+      "ageGroup": "nursery",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:780044",
+      "facilityName": "Childspace Day Care Corporation # 2 (690 Carlaw)",
+      "ageGroup": "nursery",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:6294641",
+      "facilityName": "Community Centre 55 -Ted Reeves Arena",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:8066596",
+      "facilityName": "Danforth Early Learning & Child Care Centre",
+      "ageGroup": "nursery",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:10365077",
+      "facilityName": "Dawes Road Centre For Early Learning",
+      "ageGroup": "preschool",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:2312050",
+      "facilityName": "Dian Childcare Centre Inc.",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:7571375",
+      "facilityName": "Garderie La Farandole - Pierre Elliott Trudeau",
+      "ageGroup": "nursery",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:7571375",
+      "facilityName": "Garderie La Farandole - Pierre Elliott Trudeau",
+      "ageGroup": "schoolAge",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:992445",
+      "facilityName": "Garderie La Farandole Felix-Leclerc",
+      "ageGroup": "infant",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:992445",
+      "facilityName": "Garderie La Farandole Felix-Leclerc",
+      "ageGroup": "nursery",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:992445",
+      "facilityName": "Garderie La Farandole Felix-Leclerc",
+      "ageGroup": "preschool",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:10560819",
+      "facilityName": "George Brown - Fashion District/Ryerson Child Care Centre",
+      "ageGroup": "schoolAge",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:367974",
+      "facilityName": "Hilltop Daycare Centre",
+      "ageGroup": "infant",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:367974",
+      "facilityName": "Hilltop Daycare Centre",
+      "ageGroup": "nursery",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:363191",
+      "facilityName": "John A. Leslie Childcare - Scarborough",
+      "ageGroup": "nursery",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:75474",
+      "facilityName": "Lef - Vaughan Road Infant And Toddler Centre",
+      "ageGroup": "infant",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:14190108",
+      "facilityName": "Main Square Day Care Centre",
+      "ageGroup": "nursery",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:323066",
+      "facilityName": "N.Y.A.D. Corvette",
+      "ageGroup": "nursery",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:6619760",
+      "facilityName": "Palmerston Community Daycare",
+      "ageGroup": "schoolAge",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:784390",
+      "facilityName": "Parkdale Early Learning Centre - CDI - 119 Close Ave.",
+      "ageGroup": "nursery",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:784390",
+      "facilityName": "Parkdale Early Learning Centre - CDI - 119 Close Ave.",
+      "ageGroup": "preschool",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:20078581",
+      "facilityName": "Pinnacle Jr Ymca",
+      "ageGroup": "infant",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:20078581",
+      "facilityName": "Pinnacle Jr Ymca",
+      "ageGroup": "nursery",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:20078581",
+      "facilityName": "Pinnacle Jr Ymca",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:2798984",
+      "facilityName": "Progress Childcare (Scarborough Inc. #1 (3 Glamorgan)",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:7730108",
+      "facilityName": "Ryerson Early Learning Centre (Ryerson University)",
+      "ageGroup": "nursery",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:7730108",
+      "facilityName": "Ryerson Early Learning Centre (Ryerson University)",
+      "ageGroup": "preschool",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:2439716",
+      "facilityName": "St. Alban's Boys And Girls Club Preschool",
+      "ageGroup": "preschool",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:363246",
+      "facilityName": "St. Crispins Day Care Centre",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:1009961",
+      "facilityName": "St. Dorothy Child Care Centre",
+      "ageGroup": "nursery",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:1009961",
+      "facilityName": "St. Dorothy Child Care Centre",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:9468176",
+      "facilityName": "Trinity Bellwoods Community Children's Group/Care (Crawford Street)",
+      "ageGroup": "schoolAge",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:9909750",
+      "facilityName": "University Of Toronto Childcare On Charles",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:14612222",
+      "facilityName": "University Of Toronto Early Learning Centre - Glen Morris",
+      "ageGroup": "nursery",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:14208804",
+      "facilityName": "University Settlement Day Care Centre",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:832942",
+      "facilityName": "Woodgreen Community Services (Leslieville Child Care)",
+      "ageGroup": "preschool",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:30028654",
+      "facilityName": "Woodgreen Community Services (The)(Debbie Yeung Child Care Centre)",
+      "ageGroup": "infant",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:30028654",
+      "facilityName": "Woodgreen Community Services (The)(Debbie Yeung Child Care Centre)",
+      "ageGroup": "nursery",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:6362823",
+      "facilityName": "Woodgreen Community Services (Woodfield Child Care Centre)",
+      "ageGroup": "nursery",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:14650065",
+      "facilityName": "Ywca Bergamot Early Learning",
+      "ageGroup": "infant",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:14650065",
+      "facilityName": "Ywca Bergamot Early Learning",
+      "ageGroup": "nursery",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-02T13:30:59.887Z",
+      "facilityId": "toronto:14650065",
+      "facilityName": "Ywca Bergamot Early Learning",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
     {
       "detectedAt": "2026-12-01T13:30:37.695Z",
       "facilityId": "toronto:63900",
