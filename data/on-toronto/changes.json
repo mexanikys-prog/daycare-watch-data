@@ -1,6 +1,168 @@
 {
-  "generatedAt": "2026-12-02T13:30:59.887Z",
+  "generatedAt": "2026-12-03T13:30:51.911Z",
   "changes": [
+    {
+      "detectedAt": "2026-12-03T13:30:51.911Z",
+      "facilityId": "toronto:307348",
+      "facilityName": "Berner Trail Early Learning & Child Care Centre",
+      "ageGroup": "infant",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-03T13:30:51.911Z",
+      "facilityId": "toronto:307348",
+      "facilityName": "Berner Trail Early Learning & Child Care Centre",
+      "ageGroup": "nursery",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-03T13:30:51.911Z",
+      "facilityId": "toronto:6332543",
+      "facilityName": "Chartland Child Care Inc",
+      "ageGroup": "preschool",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-03T13:30:51.911Z",
+      "facilityId": "toronto:6332543",
+      "facilityName": "Chartland Child Care Inc",
+      "ageGroup": "schoolAge",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-03T13:30:51.911Z",
+      "facilityId": "toronto:6355204",
+      "facilityName": "Childspace Day Care Corporation # 3 (49 Felstead Avenue)",
+      "ageGroup": "nursery",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-03T13:30:51.911Z",
+      "facilityId": "toronto:395203",
+      "facilityName": "East Scarb. Boys' & Girls' Club - Eastside Child Care Centre",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-03T13:30:51.911Z",
+      "facilityId": "toronto:395203",
+      "facilityName": "East Scarb. Boys' & Girls' Club - Eastside Child Care Centre",
+      "ageGroup": "schoolAge",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-03T13:30:51.911Z",
+      "facilityId": "toronto:8855191",
+      "facilityName": "Falstaff Early Learning & Child Care Centre",
+      "ageGroup": "infant",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-03T13:30:51.911Z",
+      "facilityId": "toronto:30022744",
+      "facilityName": "Garderie Chez Tante Laure",
+      "ageGroup": "nursery",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-03T13:30:51.911Z",
+      "facilityId": "toronto:351509",
+      "facilityName": "Kimbercroft Day Nursery 2",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-03T13:30:51.911Z",
+      "facilityId": "toronto:10340955",
+      "facilityName": "Lori Gardens Centre For Early Learning",
+      "ageGroup": "infant",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-03T13:30:51.911Z",
+      "facilityId": "toronto:324733",
+      "facilityName": "Network Child Care Services - St. Gabriel Lalemant",
+      "ageGroup": "nursery",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-03T13:30:51.911Z",
+      "facilityId": "toronto:6266944",
+      "facilityName": "Port Royal Jr Ymca",
+      "ageGroup": "preschool",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-03T13:30:51.911Z",
+      "facilityId": "toronto:6266944",
+      "facilityName": "Port Royal Jr Ymca",
+      "ageGroup": "schoolAge",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-03T13:30:51.911Z",
+      "facilityId": "toronto:13399814",
+      "facilityName": "Sheppard Square Day Nursery",
+      "ageGroup": "schoolAge",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-03T13:30:51.911Z",
+      "facilityId": "toronto:10154322",
+      "facilityName": "Silverstone Learning Centre",
+      "ageGroup": "preschool",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-03T13:30:51.911Z",
+      "facilityId": "toronto:8566354",
+      "facilityName": "Tng Central Neighbourhood House",
+      "ageGroup": "infant",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-03T13:30:51.911Z",
+      "facilityId": "toronto:10071090",
+      "facilityName": "University City Jr Ymca",
+      "ageGroup": "nursery",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
     {
       "detectedAt": "2026-12-02T13:30:59.887Z",
       "facilityId": "toronto:14194946",
@@ -6273,78 +6435,6 @@
       "oldValue": 0,
       "newValue": 1,
       "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-03T17:01:48.695Z",
-      "facilityId": "toronto:307066",
-      "facilityName": "Bendale Licensed Before And After School Program",
-      "ageGroup": "schoolAge",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-03T17:01:48.695Z",
-      "facilityId": "toronto:3484510",
-      "facilityName": "Guildwood Child Care",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-03T17:01:48.695Z",
-      "facilityId": "toronto:337054",
-      "facilityName": "N.Y.A.D. Cedar Drive",
-      "ageGroup": "schoolAge",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-03T17:01:48.695Z",
-      "facilityId": "toronto:4166113",
-      "facilityName": "N.Y.A.D. Guildwood",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-03T17:01:48.695Z",
-      "facilityId": "toronto:4166113",
-      "facilityName": "N.Y.A.D. Guildwood",
-      "ageGroup": "schoolAge",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-03T17:01:48.695Z",
-      "facilityId": "toronto:4691150",
-      "facilityName": "Scarborough Village Day Nursery 1",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-03T17:01:48.695Z",
-      "facilityId": "toronto:354417",
-      "facilityName": "St. Rose Of Lima Ymca Child Care",
-      "ageGroup": "schoolAge",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-03T17:01:48.695Z",
-      "facilityId": "toronto:343513",
-      "facilityName": "Sunshine Child Care Centre (Mackie Sunshine C C. Inc) - 60 Heathfield",
-      "ageGroup": "schoolAge",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
     }
   ]
 }
