@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T02:30:46.712Z",
+  "generatedAt": "2026-12-03T12:30:51.172Z",
   "countryCode": "ca",
   "provinceCode": "mb",
   "cityCode": "winnipeg",
@@ -29,10 +29,10 @@
       "latitude": 49.783841,
       "longitude": -97.18412,
       "hideLocation": false,
-      "phone": "(204) 995-9998",
-      "email": "sufia.ashiq.@yahoo.com",
+      "phone": null,
+      "email": "msnschildcare@gmail.com",
       "website": null,
-      "sourceLastModified": "2026-08-12T15:11:30.3089526",
+      "sourceLastModified": "2026-12-03T04:58:00.6197204",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
