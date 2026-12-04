@@ -1,6 +1,123 @@
 {
-  "generatedAt": "2026-12-03T13:30:51.911Z",
+  "generatedAt": "2026-12-04T13:31:06.407Z",
   "changes": [
+    {
+      "detectedAt": "2026-12-04T13:31:06.407Z",
+      "facilityId": "toronto:13967924",
+      "facilityName": "Blake Street Early Learning & Child Care Centre",
+      "ageGroup": "infant",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-04T13:31:06.407Z",
+      "facilityId": "toronto:13967924",
+      "facilityName": "Blake Street Early Learning & Child Care Centre",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-04T13:31:06.407Z",
+      "facilityId": "toronto:29702",
+      "facilityName": "Centennial College Early Childhood Education Centre(550 Mortimer)",
+      "ageGroup": "preschool",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-04T13:31:06.407Z",
+      "facilityId": "toronto:7807349",
+      "facilityName": "Dandylion Childcare Centre",
+      "ageGroup": "schoolAge",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-04T13:31:06.407Z",
+      "facilityId": "toronto:13970510",
+      "facilityName": "Edgeley Early Learning & Child Care Centre",
+      "ageGroup": "infant",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-04T13:31:06.407Z",
+      "facilityId": "toronto:2917704",
+      "facilityName": "Gilder Early Learning & Child Care Centre",
+      "ageGroup": "nursery",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-04T13:31:06.407Z",
+      "facilityId": "toronto:12551948",
+      "facilityName": "Macaulay - Humberwood Child Care Centre",
+      "ageGroup": "nursery",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-04T13:31:06.407Z",
+      "facilityId": "toronto:12551948",
+      "facilityName": "Macaulay - Humberwood Child Care Centre",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-04T13:31:06.407Z",
+      "facilityId": "toronto:497128",
+      "facilityName": "Muppets Too Preschool Centre",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-04T13:31:06.407Z",
+      "facilityId": "toronto:19805",
+      "facilityName": "Network - Child's Nest Early Years And Child Care Centre - 123 Cosburn",
+      "ageGroup": "nursery",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-04T13:31:06.407Z",
+      "facilityId": "toronto:19805",
+      "facilityName": "Network - Child's Nest Early Years And Child Care Centre - 123 Cosburn",
+      "ageGroup": "preschool",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-04T13:31:06.407Z",
+      "facilityId": "toronto:551399",
+      "facilityName": "Pineway Child Care Learning Center",
+      "ageGroup": "nursery",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-04T13:31:06.407Z",
+      "facilityId": "toronto:4014969",
+      "facilityName": "The Yonge Street Mission / Davis Centre",
+      "ageGroup": "nursery",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
     {
       "detectedAt": "2026-12-03T13:30:51.911Z",
       "facilityId": "toronto:307348",
@@ -6381,60 +6498,6 @@
       "oldValue": 1,
       "newValue": 0,
       "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-04T16:50:12.531Z",
-      "facilityId": "toronto:8066596",
-      "facilityName": "Danforth Early Learning & Child Care Centre",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-04T16:50:12.531Z",
-      "facilityId": "toronto:8066596",
-      "facilityName": "Danforth Early Learning & Child Care Centre",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-04T16:50:12.531Z",
-      "facilityId": "toronto:8885841",
-      "facilityName": "Flemingdon Early Learning & Child Care Centre",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-04T16:50:12.531Z",
-      "facilityId": "toronto:2917704",
-      "facilityName": "Gilder Early Learning & Child Care Centre",
-      "ageGroup": "nursery",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-04T16:50:12.531Z",
-      "facilityId": "toronto:7979603",
-      "facilityName": "Jesse Ketchum Early Learning & Child Care Centre",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-04T16:50:12.531Z",
-      "facilityId": "toronto:10985652",
-      "facilityName": "Rowntree Early Learning & Child Care Centre",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
     }
   ]
 }
