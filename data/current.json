@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T18:31:01.027Z",
+  "generatedAt": "2026-12-04T20:31:13.958Z",
   "countryCode": "ca",
   "provinceCode": "mb",
   "cityCode": "winnipeg",
@@ -9,7 +9,7 @@
   "city": "Winnipeg",
   "facilityCount": 667,
   "summary": {
-    "infant": 33,
+    "infant": 34,
     "nursery": 34,
     "preschool": 90,
     "schoolAge": 123
@@ -7682,9 +7682,9 @@
       "phone": null,
       "email": "littleBlessing023@gmail.com",
       "website": null,
-      "sourceLastModified": "2026-11-16T13:38:53.9489297",
+      "sourceLastModified": "2026-12-04T19:56:27.6537232",
       "vacancies": {
-        "infant": 0,
+        "infant": 1,
         "nursery": 0,
         "preschool": 2,
         "schoolAge": 3
