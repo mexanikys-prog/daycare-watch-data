@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T12:31:08.151Z",
+  "generatedAt": "2026-12-04T14:31:06.697Z",
   "countryCode": "ca",
   "provinceCode": "mb",
   "cityCode": "winnipeg",
@@ -7,7 +7,7 @@
   "sourceKey": "manitoba-child-care-search",
   "source": "Manitoba Child Care Search",
   "city": "Winnipeg",
-  "facilityCount": 666,
+  "facilityCount": 667,
   "summary": {
     "infant": 33,
     "nursery": 34,
@@ -2863,6 +2863,31 @@
         "nursery": 0,
         "preschool": 0,
         "schoolAge": 1
+      }
+    },
+    {
+      "sourceId": "2306",
+      "displayName": "Dakota Nursery School",
+      "facilityType": "NURSERY",
+      "businessType": "Non-Profit",
+      "fundingType": "Funded",
+      "address": "1188 Dakota Street",
+      "city": "Winnipeg",
+      "postalCode": "R2N 3H4",
+      "neighbourhood": "RIVER PARK SOUTH",
+      "region": "WINNIPEG",
+      "latitude": 49.819373,
+      "longitude": -97.1012,
+      "hideLocation": false,
+      "phone": null,
+      "email": "dakotanurseryschool@dakotacc.com",
+      "website": "http://www.dakotacc.com",
+      "sourceLastModified": "2026-12-04T14:20:09.1927661",
+      "vacancies": {
+        "infant": 0,
+        "nursery": 0,
+        "preschool": 0,
+        "schoolAge": 0
       }
     },
     {
