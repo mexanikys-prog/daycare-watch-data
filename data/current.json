@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T02:31:00.455Z",
+  "generatedAt": "2026-12-07T12:30:59.207Z",
   "countryCode": "ca",
   "provinceCode": "mb",
   "cityCode": "winnipeg",
@@ -9,9 +9,9 @@
   "city": "Winnipeg",
   "facilityCount": 667,
   "summary": {
-    "infant": 34,
+    "infant": 32,
     "nursery": 34,
-    "preschool": 90,
+    "preschool": 88,
     "schoolAge": 123
   },
   "facilities": [
@@ -57,7 +57,7 @@
       "phone": null,
       "email": "3littlekittens@outlook.com",
       "website": null,
-      "sourceLastModified": "2026-11-30T12:06:20.7451631",
+      "sourceLastModified": "2026-12-07T12:20:50.6683484",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -307,7 +307,7 @@
       "phone": "(431) 999-8974",
       "email": null,
       "website": null,
-      "sourceLastModified": "2026-12-01T00:38:50.4377376",
+      "sourceLastModified": "2026-12-07T12:11:32.7687775",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -482,7 +482,7 @@
       "phone": "(204) 915-5640",
       "email": "deleon.rachelle@rocketmail.com",
       "website": null,
-      "sourceLastModified": "2026-12-01T18:41:59.9961079",
+      "sourceLastModified": "2026-12-07T12:12:08.9114636",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -657,7 +657,7 @@
       "phone": null,
       "email": "lkites2015@gmail.com",
       "website": null,
-      "sourceLastModified": "2026-11-30T12:13:05.6745068",
+      "sourceLastModified": "2026-12-07T12:01:56.7109678",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -832,7 +832,7 @@
       "phone": "(204) 981-6112",
       "email": "etba@shaw.ca",
       "website": "http://www.etbaprogram.com",
-      "sourceLastModified": "2026-11-30T11:57:59.3200334",
+      "sourceLastModified": "2026-12-07T11:49:42.9197901",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -932,7 +932,7 @@
       "phone": null,
       "email": "acdccoop@gmail.com",
       "website": null,
-      "sourceLastModified": "2026-11-30T12:19:36.7790384",
+      "sourceLastModified": "2026-12-07T12:19:52.8011721",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -957,7 +957,7 @@
       "phone": null,
       "email": "acdccoop@gmail.com",
       "website": null,
-      "sourceLastModified": "2026-11-30T12:19:20.5241011",
+      "sourceLastModified": "2026-12-07T12:22:18.5846134",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -1482,7 +1482,7 @@
       "phone": null,
       "email": "madihaarshad24@hotmail.com",
       "website": "https://blank.page/",
-      "sourceLastModified": "2026-11-30T13:09:22.286029",
+      "sourceLastModified": "2026-12-07T11:40:35.0169274",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -1707,7 +1707,7 @@
       "phone": "(204) 221-0024",
       "email": "elc@bumble-b.ca",
       "website": null,
-      "sourceLastModified": "2026-11-30T18:36:29.1164958",
+      "sourceLastModified": "2026-12-07T12:27:10.9952842",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -2107,7 +2107,7 @@
       "phone": null,
       "email": "carpyc@shaw.ca",
       "website": null,
-      "sourceLastModified": "2026-12-01T16:43:00.8783476",
+      "sourceLastModified": "2026-12-07T12:21:32.7544804",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -2232,7 +2232,7 @@
       "phone": "(204) 942-4454",
       "email": "centralparkchildcare@outlook.com",
       "website": null,
-      "sourceLastModified": "2026-11-30T12:08:38.6366556",
+      "sourceLastModified": "2026-12-07T12:23:35.5785754",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -2407,7 +2407,7 @@
       "phone": "(204) 257-6979",
       "email": "lemoine4@shaw.ca",
       "website": null,
-      "sourceLastModified": "2026-11-16T11:47:12.794623",
+      "sourceLastModified": "2026-12-07T11:49:46.1737125",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -2482,7 +2482,7 @@
       "phone": "(204) 997-0803",
       "email": "malengachouchou@gmail.com",
       "website": null,
-      "sourceLastModified": "2026-11-30T12:15:06.9478838",
+      "sourceLastModified": "2026-12-07T12:08:15.1290315",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -3157,7 +3157,7 @@
       "phone": null,
       "email": "dcc@discoverycc.com",
       "website": "http://www.discoverycc.com",
-      "sourceLastModified": "2026-11-30T21:11:40.9572831",
+      "sourceLastModified": "2026-12-07T11:48:56.7300872",
       "vacancies": {
         "infant": 0,
         "nursery": 10,
@@ -3182,7 +3182,7 @@
       "phone": null,
       "email": "dolly.parekh1309@gmail.com",
       "website": null,
-      "sourceLastModified": "2026-11-16T13:56:19.1892776",
+      "sourceLastModified": "2026-12-07T12:11:36.1527014",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -3207,7 +3207,7 @@
       "phone": null,
       "email": "ctcfinc@gmail.com",
       "website": "https://downtoearthchildrenscentre.ca/",
-      "sourceLastModified": "2026-11-30T11:51:14.196316",
+      "sourceLastModified": "2026-12-07T12:00:16.969521",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -3332,7 +3332,7 @@
       "phone": "(204) 221-1639",
       "email": "etba@shaw.ca",
       "website": "http://www.etbaprogram.com",
-      "sourceLastModified": "2026-11-30T11:58:09.4480721",
+      "sourceLastModified": "2026-12-07T11:49:57.6482735",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -3632,7 +3632,7 @@
       "phone": "(204) 698-8114",
       "email": "bilangesperanza@gmail.com",
       "website": null,
-      "sourceLastModified": "2026-11-30T11:05:24.5307412",
+      "sourceLastModified": "2026-12-07T11:47:28.9897227",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -4507,7 +4507,7 @@
       "phone": null,
       "email": "elbatima@gmail.com",
       "website": null,
-      "sourceLastModified": "2026-11-30T17:42:25.3427918",
+      "sourceLastModified": "2026-12-07T12:07:47.8657975",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -4532,7 +4532,7 @@
       "phone": "(204) 257-4209",
       "email": null,
       "website": null,
-      "sourceLastModified": "2026-11-30T11:37:39.2461393",
+      "sourceLastModified": "2026-12-07T12:05:16.0716927",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -5332,7 +5332,7 @@
       "phone": null,
       "email": "helccc40@gmail.com",
       "website": null,
-      "sourceLastModified": "2026-11-30T12:15:25.7198799",
+      "sourceLastModified": "2026-12-07T11:29:37.7250078",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -5357,7 +5357,7 @@
       "phone": "(204) 831-5950",
       "email": "hpcpexecutivedirector@shaw.ca",
       "website": null,
-      "sourceLastModified": "2026-11-30T12:25:30.0408891",
+      "sourceLastModified": "2026-12-07T12:27:28.1889268",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -5382,7 +5382,7 @@
       "phone": null,
       "email": "hpcpexecutivedirector@shaw.ca",
       "website": "http://www.HeritageParkChildrensPrograms.com",
-      "sourceLastModified": "2026-11-30T12:26:12.7714182",
+      "sourceLastModified": "2026-12-07T12:27:57.0345669",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -5407,7 +5407,7 @@
       "phone": null,
       "email": "hpcpexecutivedirector@shaw.ca",
       "website": "http://www.HeritageParkChildrensPrograms.com",
-      "sourceLastModified": "2026-11-30T12:24:57.9426079",
+      "sourceLastModified": "2026-12-07T12:26:55.1711667",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -5432,7 +5432,7 @@
       "phone": null,
       "email": "hpcpexecutivedirector@shaw.ca",
       "website": "http://www.HeritageParkChildrensPrograms.com",
-      "sourceLastModified": "2026-11-30T12:26:50.9481813",
+      "sourceLastModified": "2026-12-07T12:28:22.8103453",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -5682,7 +5682,7 @@
       "phone": "(204) 582-1755",
       "email": "info@inkstercommunitychildcare.com",
       "website": "https://inkstercommunitychildcare.com",
-      "sourceLastModified": "2026-11-30T12:16:10.0117275",
+      "sourceLastModified": "2026-12-07T12:06:21.8650421",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -5782,7 +5782,7 @@
       "phone": null,
       "email": "irene.ilagan@yahoo.com",
       "website": null,
-      "sourceLastModified": "2026-11-24T04:30:15.3495866",
+      "sourceLastModified": "2026-12-07T12:04:41.0875216",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -6032,7 +6032,7 @@
       "phone": null,
       "email": "jostankewich@gmail.com",
       "website": null,
-      "sourceLastModified": "2026-11-30T11:48:10.6652912",
+      "sourceLastModified": "2026-12-07T11:33:07.8614203",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -6057,7 +6057,7 @@
       "phone": null,
       "email": "jojosunshine@shaw.ca",
       "website": null,
-      "sourceLastModified": "2026-11-30T11:21:56.3221486",
+      "sourceLastModified": "2026-12-07T11:31:10.6979006",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -6532,7 +6532,7 @@
       "phone": "(204) 224-1181",
       "email": "kidscentrecoop@outlook.com",
       "website": null,
-      "sourceLastModified": "2026-11-16T12:51:19.1526785",
+      "sourceLastModified": "2026-12-07T12:20:40.3149095",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -6632,7 +6632,7 @@
       "phone": "(204) 930-3043",
       "email": null,
       "website": null,
-      "sourceLastModified": "2026-11-30T16:29:11.115071",
+      "sourceLastModified": "2026-12-07T12:23:33.0657148",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -7182,7 +7182,7 @@
       "phone": "(204) 599-4121",
       "email": null,
       "website": null,
-      "sourceLastModified": "2026-11-30T12:29:12.0644592",
+      "sourceLastModified": "2026-12-07T11:48:38.3939603",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -7282,11 +7282,11 @@
       "phone": null,
       "email": "lesdoudousmignons@gmail.com",
       "website": null,
-      "sourceLastModified": "2026-11-30T18:05:03.4225438",
+      "sourceLastModified": "2026-12-07T11:51:39.9602181",
       "vacancies": {
-        "infant": 3,
+        "infant": 0,
         "nursery": 0,
-        "preschool": 2,
+        "preschool": 0,
         "schoolAge": 2
       }
     },
@@ -7557,7 +7557,7 @@
       "phone": "(204) 222-6340",
       "email": "lisagladu17th@gmail.com",
       "website": null,
-      "sourceLastModified": "2026-11-30T12:53:09.6625796",
+      "sourceLastModified": "2026-12-07T12:28:51.8391374",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -7607,7 +7607,7 @@
       "phone": null,
       "email": "gjhawkes@icloud.com",
       "website": null,
-      "sourceLastModified": "2026-11-30T12:05:38.6974852",
+      "sourceLastModified": "2026-12-07T11:43:11.8808313",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -7807,7 +7807,7 @@
       "phone": null,
       "email": "debbilee4@hotmail.com",
       "website": null,
-      "sourceLastModified": "2026-11-30T11:52:14.5983702",
+      "sourceLastModified": "2026-12-07T11:41:44.993057",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -7832,7 +7832,7 @@
       "phone": null,
       "email": "debbilee4@hotmail.com",
       "website": null,
-      "sourceLastModified": "2026-11-30T12:18:37.2476242",
+      "sourceLastModified": "2026-12-07T11:42:22.4792934",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -7932,7 +7932,7 @@
       "phone": "(204) 809-0598",
       "email": null,
       "website": null,
-      "sourceLastModified": "2026-11-09T11:11:30.1437744",
+      "sourceLastModified": "2026-12-07T11:40:50.8709102",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -7957,7 +7957,7 @@
       "phone": "(431) 997-2562",
       "email": null,
       "website": null,
-      "sourceLastModified": "2026-11-30T11:39:55.9993156",
+      "sourceLastModified": "2026-12-07T11:08:59.2109908",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -8482,7 +8482,7 @@
       "phone": null,
       "email": "Lolanympha@myyahoo.com",
       "website": null,
-      "sourceLastModified": "2026-11-30T11:59:17.829448",
+      "sourceLastModified": "2026-12-07T11:28:04.8372918",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -9107,7 +9107,7 @@
       "phone": "(204) 694-3492",
       "email": "mjocamara@shaw.ca",
       "website": null,
-      "sourceLastModified": "2026-11-23T11:22:05.1392077",
+      "sourceLastModified": "2026-12-07T12:28:43.8770848",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -9132,7 +9132,7 @@
       "phone": null,
       "email": "ambrosinam@hotmail.com",
       "website": null,
-      "sourceLastModified": "2026-11-30T14:44:49.4235026",
+      "sourceLastModified": "2026-12-07T11:18:50.8889607",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -9182,7 +9182,7 @@
       "phone": "(204) 479-8026",
       "email": null,
       "website": null,
-      "sourceLastModified": "2026-11-30T13:59:30.2898873",
+      "sourceLastModified": "2026-12-07T12:17:16.8668935",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -9307,7 +9307,7 @@
       "phone": "(204) 557-9056",
       "email": null,
       "website": null,
-      "sourceLastModified": "2026-11-30T11:25:12.145207",
+      "sourceLastModified": "2026-12-07T11:23:28.6063409",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -9557,7 +9557,7 @@
       "phone": "(204) 887-4866",
       "email": null,
       "website": null,
-      "sourceLastModified": "2026-11-30T11:07:36.7481636",
+      "sourceLastModified": "2026-12-07T11:10:23.9342688",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -10257,7 +10257,7 @@
       "phone": "(204) 806-6427",
       "email": "naomi.brisebois@outlook.com",
       "website": null,
-      "sourceLastModified": "2026-11-30T12:32:33.0317267",
+      "sourceLastModified": "2026-12-07T12:31:09.6508262",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -10757,7 +10757,7 @@
       "phone": "(204) 832-9635",
       "email": "nurturingrootscc@gmail.com",
       "website": null,
-      "sourceLastModified": "2026-11-30T14:08:18.2111846",
+      "sourceLastModified": "2026-12-07T11:49:59.8605519",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -10882,7 +10882,7 @@
       "phone": null,
       "email": "brotmancreche@gmail.com",
       "website": null,
-      "sourceLastModified": "2026-11-30T11:04:48.0888328",
+      "sourceLastModified": "2026-12-07T11:06:41.3565551",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -10982,7 +10982,7 @@
       "phone": "(204) 430-2477",
       "email": "bunmi.bero@gmail.com",
       "website": null,
-      "sourceLastModified": "2026-11-30T15:42:15.5404586",
+      "sourceLastModified": "2026-12-07T12:02:44.7329737",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -11232,7 +11232,7 @@
       "phone": null,
       "email": "pbdc53@gmail.com",
       "website": "https://pandabearwpg.ca/",
-      "sourceLastModified": "2026-12-01T11:05:19.4312358",
+      "sourceLastModified": "2026-12-07T11:13:14.8925996",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -11307,9 +11307,9 @@
       "phone": "(204) 798-8584",
       "email": "bose5K@yahoo.com",
       "website": null,
-      "sourceLastModified": "2026-11-30T15:24:28.0692586",
+      "sourceLastModified": "2026-12-07T11:48:00.4758666",
       "vacancies": {
-        "infant": 1,
+        "infant": 0,
         "nursery": 0,
         "preschool": 0,
         "schoolAge": 3
@@ -11332,7 +11332,7 @@
       "phone": null,
       "email": "daycare4patience@yahoo.com",
       "website": null,
-      "sourceLastModified": "2026-11-30T14:42:33.4937417",
+      "sourceLastModified": "2026-12-07T12:14:32.6507834",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -11657,11 +11657,11 @@
       "phone": null,
       "email": "precyalviz21@yahoo.com",
       "website": null,
-      "sourceLastModified": "2026-11-30T12:02:55.4163353",
+      "sourceLastModified": "2026-12-07T11:44:51.2966375",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
-        "preschool": 1,
+        "preschool": 0,
         "schoolAge": 1
       }
     },
@@ -11782,7 +11782,7 @@
       "phone": null,
       "email": "radissonchildcare@gmail.com",
       "website": null,
-      "sourceLastModified": "2026-11-30T11:58:05.9615975",
+      "sourceLastModified": "2026-12-07T12:27:09.5678222",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -12457,7 +12457,7 @@
       "phone": null,
       "email": "rwpkids@gmail.com",
       "website": null,
-      "sourceLastModified": "2026-11-30T16:12:28.8551783",
+      "sourceLastModified": "2026-12-07T11:49:19.3254273",
       "vacancies": {
         "infant": 0,
         "nursery": 3,
@@ -12557,7 +12557,7 @@
       "phone": null,
       "email": "WonderWoods2023@gmail.com",
       "website": "https://roblinparkdaycare.childcare.link",
-      "sourceLastModified": "2026-11-30T11:25:14.2265513",
+      "sourceLastModified": "2026-12-07T11:23:57.0352446",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -12857,7 +12857,7 @@
       "phone": "(204) 232-1684",
       "email": "sharon6473@msn.com",
       "website": null,
-      "sourceLastModified": "2026-11-30T12:00:00.9173677",
+      "sourceLastModified": "2026-12-07T11:25:50.8844829",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -13007,7 +13007,7 @@
       "phone": "(204) 421-5369",
       "email": "shea46@shaw.ca",
       "website": null,
-      "sourceLastModified": "2026-11-30T11:21:51.2291837",
+      "sourceLastModified": "2026-12-07T11:53:20.8652371",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -13207,10 +13207,10 @@
       "phone": null,
       "email": "southdalenurseryschool@gmail.com",
       "website": null,
-      "sourceLastModified": "2026-11-30T11:15:17.1688575",
+      "sourceLastModified": "2026-12-07T11:54:16.0346198",
       "vacancies": {
         "infant": 0,
-        "nursery": 4,
+        "nursery": 3,
         "preschool": 0,
         "schoolAge": 0
       }
@@ -13832,7 +13832,7 @@
       "phone": null,
       "email": "shahla1229@gmail.com",
       "website": "https://www.stnorbertdaycare.com",
-      "sourceLastModified": "2026-11-30T11:56:17.6944522",
+      "sourceLastModified": "2026-12-07T12:18:47.1761753",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -13957,7 +13957,7 @@
       "phone": null,
       "email": "starsofpromise@yahoo.com",
       "website": "https://starsofpromise.childcare.link",
-      "sourceLastModified": "2026-11-30T12:53:17.9906045",
+      "sourceLastModified": "2026-12-07T12:28:05.3698125",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -14032,7 +14032,7 @@
       "phone": null,
       "email": "sbdc@storybookdaycare.ca",
       "website": null,
-      "sourceLastModified": "2026-11-30T11:48:06.2415175",
+      "sourceLastModified": "2026-12-07T12:20:39.727251",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -14057,7 +14057,7 @@
       "phone": null,
       "email": "sbdc@storybookdaycare.ca",
       "website": null,
-      "sourceLastModified": "2026-11-30T11:47:25.9791994",
+      "sourceLastModified": "2026-12-07T12:20:53.2029351",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -14182,7 +14182,7 @@
       "phone": "(204) 998-5166",
       "email": null,
       "website": null,
-      "sourceLastModified": "2026-11-30T13:19:10.0548701",
+      "sourceLastModified": "2026-12-07T12:25:21.2500529",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -14207,7 +14207,7 @@
       "phone": null,
       "email": "saraswatsuniti@yahoo.co.in",
       "website": null,
-      "sourceLastModified": "2026-11-30T11:33:18.2570827",
+      "sourceLastModified": "2026-12-07T11:48:31.4520967",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -14357,7 +14357,7 @@
       "phone": null,
       "email": "mimi.frg.59@gmail.com",
       "website": null,
-      "sourceLastModified": "2026-11-30T11:41:50.1543236",
+      "sourceLastModified": "2026-12-07T11:22:07.7026991",
       "vacancies": {
         "infant": 1,
         "nursery": 0,
@@ -14507,7 +14507,7 @@
       "phone": "(204) 296-2110",
       "email": null,
       "website": null,
-      "sourceLastModified": "2026-11-30T14:15:15.757556",
+      "sourceLastModified": "2026-12-07T12:17:54.6406835",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -14582,7 +14582,7 @@
       "phone": null,
       "email": "carpmonte@gmail.com",
       "website": null,
-      "sourceLastModified": "2026-11-30T12:27:14.0845777",
+      "sourceLastModified": "2026-12-07T12:09:53.4277667",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -15407,7 +15407,7 @@
       "phone": "(204) 997-8207",
       "email": null,
       "website": null,
-      "sourceLastModified": "2026-11-30T13:58:03.9150565",
+      "sourceLastModified": "2026-12-07T12:28:39.9286155",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -16182,7 +16182,7 @@
       "phone": "(204) 889-8642",
       "email": "ludmila.kurochkin@ymanitoba.ca",
       "website": "http://www.ywinnipeg.ca",
-      "sourceLastModified": "2026-11-30T11:45:36.8432443",
+      "sourceLastModified": "2026-12-07T11:10:21.2613791",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -16607,7 +16607,7 @@
       "phone": "(204) 889-8642",
       "email": "ludmila.kurochkin@ymanitoba.ca",
       "website": "http://www.ywinnipeg.ca/",
-      "sourceLastModified": "2026-11-30T11:45:14.019835",
+      "sourceLastModified": "2026-12-07T11:13:34.0419675",
       "vacancies": {
         "infant": 0,
         "nursery": 0,

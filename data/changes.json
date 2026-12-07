@@ -1,6 +1,51 @@
 {
-  "generatedAt": "2026-12-05T02:31:00.455Z",
+  "generatedAt": "2026-12-07T12:30:59.207Z",
   "changes": [
+    {
+      "detectedAt": "2026-12-07T12:30:59.207Z",
+      "facilityId": "103208",
+      "facilityName": "Les Doudous Mignons",
+      "ageGroup": "infant",
+      "oldValue": 3,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-07T12:30:59.207Z",
+      "facilityId": "103208",
+      "facilityName": "Les Doudous Mignons",
+      "ageGroup": "preschool",
+      "oldValue": 2,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-07T12:30:59.207Z",
+      "facilityId": "102680",
+      "facilityName": "Patience Omokaro",
+      "ageGroup": "infant",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-07T12:30:59.207Z",
+      "facilityId": "103101",
+      "facilityName": "Precious Hand Family Home Childcare",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-07T12:30:59.207Z",
+      "facilityId": "2019",
+      "facilityName": "Southdale Nursery School Inc.",
+      "ageGroup": "nursery",
+      "oldValue": 4,
+      "newValue": 3,
+      "changeType": "VACANCY_DECREASED"
+    },
     {
       "detectedAt": "2026-12-04T20:31:13.958Z",
       "facilityId": "102886",
@@ -3753,132 +3798,6 @@
       "oldValue": 1,
       "newValue": 28,
       "changeType": "VACANCY_INCREASED"
-    },
-    {
-      "detectedAt": "2026-09-07T21:39:01.591Z",
-      "facilityId": "101941",
-      "facilityName": "Alice Ando Goli",
-      "ageGroup": "preschool",
-      "oldValue": 2,
-      "newValue": 1,
-      "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-09-07T21:39:01.591Z",
-      "facilityId": "103024",
-      "facilityName": "B&H Giant Family Child Care Home",
-      "ageGroup": "schoolAge",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-07T21:39:01.591Z",
-      "facilityId": "103142",
-      "facilityName": "CB Family Home Day Care",
-      "ageGroup": "schoolAge",
-      "oldValue": 1,
-      "newValue": 2,
-      "changeType": "VACANCY_INCREASED"
-    },
-    {
-      "detectedAt": "2026-09-07T21:39:01.591Z",
-      "facilityId": "100845",
-      "facilityName": "Enoe Benjamin",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-07T21:39:01.591Z",
-      "facilityId": "100845",
-      "facilityName": "Enoe Benjamin",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-07T21:39:01.591Z",
-      "facilityId": "103192",
-      "facilityName": "Lani De Lara",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-07T21:39:01.591Z",
-      "facilityId": "102775",
-      "facilityName": "Les Bourgeons",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-07T21:39:01.591Z",
-      "facilityId": "9193",
-      "facilityName": "Lola's Family Home Daycare",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-07T21:39:01.591Z",
-      "facilityId": "9193",
-      "facilityName": "Lola's Family Home Daycare",
-      "ageGroup": "schoolAge",
-      "oldValue": 0,
-      "newValue": 2,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-07T21:39:01.591Z",
-      "facilityId": "102113",
-      "facilityName": "M@M Family Child Care",
-      "ageGroup": "schoolAge",
-      "oldValue": 0,
-      "newValue": 3,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-07T21:39:01.591Z",
-      "facilityId": "102041",
-      "facilityName": "Marichu Roces",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-07T21:39:01.591Z",
-      "facilityId": "102858",
-      "facilityName": "Oluwakemi Adeyele",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-07T21:39:01.591Z",
-      "facilityId": "102858",
-      "facilityName": "Oluwakemi Adeyele",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-07T21:39:01.591Z",
-      "facilityId": "103038",
-      "facilityName": "Tanveer Dhillon",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
     }
   ]
 }
