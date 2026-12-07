@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-07T20:31:00.396Z",
+  "generatedAt": "2026-12-07T22:30:59.660Z",
   "changes": [
+    {
+      "detectedAt": "2026-12-07T22:30:59.660Z",
+      "facilityId": "2314",
+      "facilityName": "Norwood French Immersion Preschool Inc.",
+      "ageGroup": "preschool",
+      "oldValue": 2,
+      "newValue": 1,
+      "changeType": "VACANCY_DECREASED"
+    },
     {
       "detectedAt": "2026-12-07T18:31:03.162Z",
       "facilityId": "100845",
