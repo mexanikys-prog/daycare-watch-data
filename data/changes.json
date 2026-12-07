@@ -1,6 +1,60 @@
 {
-  "generatedAt": "2026-12-07T16:30:59.187Z",
+  "generatedAt": "2026-12-07T18:31:03.162Z",
   "changes": [
+    {
+      "detectedAt": "2026-12-07T18:31:03.162Z",
+      "facilityId": "100845",
+      "facilityName": "Enoe Benjamin",
+      "ageGroup": "infant",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-07T18:31:03.162Z",
+      "facilityId": "100845",
+      "facilityName": "Enoe Benjamin",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-07T18:31:03.162Z",
+      "facilityId": "102683",
+      "facilityName": "Gurpreet Kaur",
+      "ageGroup": "preschool",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-07T18:31:03.162Z",
+      "facilityId": "103296",
+      "facilityName": "Little Sunshine Daycare",
+      "ageGroup": "infant",
+      "oldValue": 2,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-07T18:31:03.162Z",
+      "facilityId": "101512",
+      "facilityName": "Neetu Singh",
+      "ageGroup": "schoolAge",
+      "oldValue": 2,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-07T18:31:03.162Z",
+      "facilityId": "3063",
+      "facilityName": "Victoria Albert Day Care Inc.",
+      "ageGroup": "schoolAge",
+      "oldValue": 10,
+      "newValue": 6,
+      "changeType": "VACANCY_DECREASED"
+    },
     {
       "detectedAt": "2026-12-07T14:31:03.222Z",
       "facilityId": "102186",
@@ -3726,24 +3780,6 @@
       "oldValue": 2,
       "newValue": 0,
       "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-08T16:38:43.827Z",
-      "facilityId": "103128",
-      "facilityName": "Olufisayo Afolabi",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-08T16:38:43.827Z",
-      "facilityId": "2188",
-      "facilityName": "West Kildonan Tiny Tots Inc.",
-      "ageGroup": "nursery",
-      "oldValue": 0,
-      "newValue": 12,
-      "changeType": "VACANCY_OPENED"
     }
   ]
 }
