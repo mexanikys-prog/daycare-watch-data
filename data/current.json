@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T18:31:03.162Z",
+  "generatedAt": "2026-12-07T20:31:00.396Z",
   "countryCode": "ca",
   "provinceCode": "mb",
   "cityCode": "winnipeg",
@@ -1207,7 +1207,7 @@
       "phone": null,
       "email": "admin@bambinimontessori.ca",
       "website": "http://www.bambinimontessori.ca",
-      "sourceLastModified": "2026-11-30T15:37:12.8366791",
+      "sourceLastModified": "2026-12-07T20:13:23.8433853",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -3257,7 +3257,7 @@
       "phone": "(204) 654-3766",
       "email": "thekidskorner2015@hotmail.com",
       "website": null,
-      "sourceLastModified": "2026-11-09T19:02:54.8550071",
+      "sourceLastModified": "2026-12-07T18:48:28.5780026",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -4982,7 +4982,7 @@
       "phone": null,
       "email": "cheryl.ehappy@outlook.com",
       "website": null,
-      "sourceLastModified": "2026-11-30T15:14:01.8830786",
+      "sourceLastModified": "2026-12-07T18:33:37.0076157",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -7232,7 +7232,7 @@
       "phone": "(204) 583-1552",
       "email": null,
       "website": null,
-      "sourceLastModified": "2026-11-30T14:25:05.6557603",
+      "sourceLastModified": "2026-12-07T19:16:29.8421247",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -13732,7 +13732,7 @@
       "phone": null,
       "email": "daycare@stmaurice.mb.ca",
       "website": "http://stmauricedaycare.ca",
-      "sourceLastModified": "2026-11-30T11:23:59.5338678",
+      "sourceLastModified": "2026-12-07T19:56:15.8845946",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -14932,7 +14932,7 @@
       "phone": "(204) 229-2026",
       "email": null,
       "website": null,
-      "sourceLastModified": "2026-12-01T00:42:21.5692337",
+      "sourceLastModified": "2026-12-07T18:57:46.2793777",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -15820,7 +15820,7 @@
       "displayName": "Winnipeg Montessori School Inc.",
       "facilityType": "CENTRE",
       "businessType": "Non-Profit",
-      "fundingType": "Non Funded",
+      "fundingType": "Funded",
       "address": "1525 Willson Place",
       "city": "Winnipeg",
       "postalCode": "R3T 4H1",
@@ -15832,7 +15832,7 @@
       "phone": null,
       "email": "admin@winnipegmontessori.com",
       "website": null,
-      "sourceLastModified": "2026-12-07T14:42:33.0527323",
+      "sourceLastModified": "2026-12-07T18:56:24.3360728",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
