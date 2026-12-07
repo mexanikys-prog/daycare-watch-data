@@ -1,6 +1,51 @@
 {
-  "generatedAt": "2026-12-04T13:31:06.407Z",
+  "generatedAt": "2026-12-07T13:31:04.735Z",
   "changes": [
+    {
+      "detectedAt": "2026-12-07T13:31:04.735Z",
+      "facilityId": "toronto:14248664",
+      "facilityName": "Brookside Child Care Centre",
+      "ageGroup": "schoolAge",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-07T13:31:04.735Z",
+      "facilityId": "toronto:6208971",
+      "facilityName": "Centennial College East York Day Care (Plains Rd)",
+      "ageGroup": "schoolAge",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-07T13:31:04.735Z",
+      "facilityId": "toronto:13967926",
+      "facilityName": "Davisville Care Programme Inc.",
+      "ageGroup": "infant",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-07T13:31:04.735Z",
+      "facilityId": "toronto:29703",
+      "facilityName": "McGregor Jr Ymca",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-07T13:31:04.735Z",
+      "facilityId": "toronto:779906",
+      "facilityName": "Woodgreen Community Services (Morse Child Care Centre)",
+      "ageGroup": "nursery",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
     {
       "detectedAt": "2026-12-04T13:31:06.407Z",
       "facilityId": "toronto:13967924",
@@ -6489,15 +6534,6 @@
       "oldValue": 0,
       "newValue": 1,
       "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-05T16:00:22.449Z",
-      "facilityId": "toronto:6709986",
-      "facilityName": "Macaulay - St. Paul VI",
-      "ageGroup": "schoolAge",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
     }
   ]
 }
