@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-08T14:30:58.618Z",
+  "generatedAt": "2026-12-08T16:30:59.046Z",
   "changes": [
+    {
+      "detectedAt": "2026-12-08T16:30:59.046Z",
+      "facilityId": "102843",
+      "facilityName": "Bairdmore Child Care",
+      "ageGroup": "schoolAge",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
     {
       "detectedAt": "2026-12-08T12:30:59.658Z",
       "facilityId": "101817",
@@ -3717,24 +3726,6 @@
       "oldValue": 0,
       "newValue": 2,
       "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-09T14:51:48.979Z",
-      "facilityId": "103161",
-      "facilityName": "Dimpal Surati",
-      "ageGroup": "preschool",
-      "oldValue": 2,
-      "newValue": 1,
-      "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-09-09T14:51:48.979Z",
-      "facilityId": "103161",
-      "facilityName": "Dimpal Surati",
-      "ageGroup": "schoolAge",
-      "oldValue": 1,
-      "newValue": 2,
-      "changeType": "VACANCY_INCREASED"
     }
   ]
 }
