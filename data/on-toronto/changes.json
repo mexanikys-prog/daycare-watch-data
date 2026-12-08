@@ -1,6 +1,33 @@
 {
-  "generatedAt": "2026-12-07T13:31:04.735Z",
+  "generatedAt": "2026-12-08T13:31:01.096Z",
   "changes": [
+    {
+      "detectedAt": "2026-12-08T13:31:01.096Z",
+      "facilityId": "toronto:6523008",
+      "facilityName": "Dewson Street Ymca",
+      "ageGroup": "schoolAge",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-08T13:31:01.096Z",
+      "facilityId": "toronto:9947932",
+      "facilityName": "Orde Day Care Centre (Orde Street)",
+      "ageGroup": "preschool",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-08T13:31:01.096Z",
+      "facilityId": "toronto:9947932",
+      "facilityName": "Orde Day Care Centre (Orde Street)",
+      "ageGroup": "schoolAge",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
     {
       "detectedAt": "2026-12-07T13:31:04.735Z",
       "facilityId": "toronto:14248664",
@@ -6522,15 +6549,6 @@
       "facilityId": "toronto:13967930",
       "facilityName": "Rawlinson Early Learning & Child Care Centre",
       "ageGroup": "nursery",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-08T17:14:07.058Z",
-      "facilityId": "toronto:6709986",
-      "facilityName": "Macaulay - St. Paul VI",
-      "ageGroup": "schoolAge",
       "oldValue": 0,
       "newValue": 1,
       "changeType": "VACANCY_OPENED"
