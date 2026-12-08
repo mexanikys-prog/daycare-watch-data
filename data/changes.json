@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-08T02:31:00.481Z",
+  "generatedAt": "2026-12-08T12:30:59.658Z",
   "changes": [
+    {
+      "detectedAt": "2026-12-08T12:30:59.658Z",
+      "facilityId": "101817",
+      "facilityName": "Lydia and Martin Mulimbwa- Kasongo",
+      "ageGroup": "preschool",
+      "oldValue": 4,
+      "newValue": 2,
+      "changeType": "VACANCY_DECREASED"
+    },
     {
       "detectedAt": "2026-12-07T22:30:59.660Z",
       "facilityId": "2314",
