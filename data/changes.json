@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T22:30:57.398Z",
+  "generatedAt": "2026-12-09T00:31:02.086Z",
   "changes": [
     {
       "detectedAt": "2026-12-08T16:30:59.046Z",
@@ -3687,42 +3687,6 @@
       "facilityId": "102163",
       "facilityName": "Little Dragon Montessori",
       "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 2,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-09T22:33:39.385Z",
-      "facilityId": "1189",
-      "facilityName": "Learning and Growing Day Care Inc.",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-09T22:33:39.385Z",
-      "facilityId": "102527",
-      "facilityName": "Sweet Play Daycare",
-      "ageGroup": "infant",
-      "oldValue": 2,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-09T22:33:39.385Z",
-      "facilityId": "102527",
-      "facilityName": "Sweet Play Daycare",
-      "ageGroup": "preschool",
-      "oldValue": 4,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-09T22:33:39.385Z",
-      "facilityId": "102527",
-      "facilityName": "Sweet Play Daycare",
-      "ageGroup": "schoolAge",
       "oldValue": 0,
       "newValue": 2,
       "changeType": "VACANCY_OPENED"
