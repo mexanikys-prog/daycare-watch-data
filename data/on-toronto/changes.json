@@ -1,6 +1,51 @@
 {
-  "generatedAt": "2026-12-08T13:31:01.096Z",
+  "generatedAt": "2026-12-09T13:31:04.546Z",
   "changes": [
+    {
+      "detectedAt": "2026-12-09T13:31:04.546Z",
+      "facilityId": "toronto:6674316",
+      "facilityName": "Canadiana Court Early Learning & Child Care Centre",
+      "ageGroup": "infant",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-09T13:31:04.546Z",
+      "facilityId": "toronto:6674316",
+      "facilityName": "Canadiana Court Early Learning & Child Care Centre",
+      "ageGroup": "nursery",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-09T13:31:04.546Z",
+      "facilityId": "toronto:11070056",
+      "facilityName": "Eyet Early Learning Centre (Tom's Place)",
+      "ageGroup": "nursery",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-09T13:31:04.546Z",
+      "facilityId": "toronto:11070056",
+      "facilityName": "Eyet Early Learning Centre (Tom's Place)",
+      "ageGroup": "preschool",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-09T13:31:04.546Z",
+      "facilityId": "toronto:35916",
+      "facilityName": "William Burgess Jr Ymca",
+      "ageGroup": "schoolAge",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
     {
       "detectedAt": "2026-12-08T13:31:01.096Z",
       "facilityId": "toronto:6523008",
