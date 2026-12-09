@@ -1,6 +1,24 @@
 {
-  "generatedAt": "2026-12-09T12:31:08.844Z",
+  "generatedAt": "2026-12-09T14:31:07.733Z",
   "changes": [
+    {
+      "detectedAt": "2026-12-09T14:31:07.733Z",
+      "facilityId": "102784",
+      "facilityName": "Faila Yuma",
+      "ageGroup": "infant",
+      "oldValue": 2,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-09T14:31:07.733Z",
+      "facilityId": "102643",
+      "facilityName": "Garderie Les Roses Unies",
+      "ageGroup": "schoolAge",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
     {
       "detectedAt": "2026-12-08T16:30:59.046Z",
       "facilityId": "102843",
