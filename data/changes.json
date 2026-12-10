@@ -1,6 +1,24 @@
 {
-  "generatedAt": "2026-12-10T14:31:09.724Z",
+  "generatedAt": "2026-12-10T16:31:06.837Z",
   "changes": [
+    {
+      "detectedAt": "2026-12-10T16:31:06.837Z",
+      "facilityId": "103065",
+      "facilityName": "Baljinder Cheema",
+      "ageGroup": "infant",
+      "oldValue": 0,
+      "newValue": 2,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-10T16:31:06.837Z",
+      "facilityId": "103065",
+      "facilityName": "Baljinder Cheema",
+      "ageGroup": "preschool",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
     {
       "detectedAt": "2026-12-09T14:31:07.733Z",
       "facilityId": "102784",
@@ -3672,15 +3690,6 @@
       "oldValue": 0,
       "newValue": 1,
       "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-11T16:28:59.709Z",
-      "facilityId": "102672",
-      "facilityName": "Fatoumata Doumbia",
-      "ageGroup": "schoolAge",
-      "oldValue": 2,
-      "newValue": 1,
-      "changeType": "VACANCY_DECREASED"
     }
   ]
 }

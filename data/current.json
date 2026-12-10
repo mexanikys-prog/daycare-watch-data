@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T14:31:09.724Z",
+  "generatedAt": "2026-12-10T16:31:06.837Z",
   "countryCode": "ca",
   "provinceCode": "mb",
   "cityCode": "winnipeg",
@@ -9,9 +9,9 @@
   "city": "Winnipeg",
   "facilityCount": 666,
   "summary": {
-    "infant": 29,
+    "infant": 30,
     "nursery": 34,
-    "preschool": 89,
+    "preschool": 90,
     "schoolAge": 123
   },
   "facilities": [
@@ -1132,11 +1132,11 @@
       "phone": null,
       "email": "generous.daycare@gmail.com",
       "website": null,
-      "sourceLastModified": "2026-11-25T23:23:39.8194963",
+      "sourceLastModified": "2026-12-10T16:20:54.8949321",
       "vacancies": {
-        "infant": 0,
+        "infant": 2,
         "nursery": 0,
-        "preschool": 0,
+        "preschool": 1,
         "schoolAge": 0
       }
     },
