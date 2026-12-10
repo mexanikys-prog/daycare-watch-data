@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "publicationGeneratedAt": "2026-12-09T22:31:09.111Z",
+  "publicationGeneratedAt": "2026-12-10T00:31:09.616Z",
   "data": {
     "status": "OK",
-    "updatedAt": "2026-12-09T22:31:09.111Z"
+    "updatedAt": "2026-12-10T00:31:09.616Z"
   },
   "enrichment": {
     "status": "OK",
-    "updatedAt": "2026-12-09T22:31:09.111Z"
+    "updatedAt": "2026-12-10T00:31:09.616Z"
   },
   "alerts": {
-    "status": "OK",
-    "updatedAt": "2026-12-09T22:46:06Z"
+    "status": "PENDING",
+    "updatedAt": "2026-12-10T00:31:09.616Z"
   }
 }
