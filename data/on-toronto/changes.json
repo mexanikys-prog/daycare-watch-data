@@ -1,6 +1,33 @@
 {
-  "generatedAt": "2026-12-09T13:31:04.546Z",
+  "generatedAt": "2026-12-10T13:31:10.163Z",
   "changes": [
+    {
+      "detectedAt": "2026-12-10T13:31:10.163Z",
+      "facilityId": "toronto:13967820",
+      "facilityName": "Gulfstream Day Care Centre",
+      "ageGroup": "infant",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-10T13:31:10.163Z",
+      "facilityId": "toronto:8609165",
+      "facilityName": "O'Connor Satellite Early Learning & Child Care Centre",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-10T13:31:10.163Z",
+      "facilityId": "toronto:564800",
+      "facilityName": "St. Paschal Baylon",
+      "ageGroup": "schoolAge",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
     {
       "detectedAt": "2026-12-09T13:31:04.546Z",
       "facilityId": "toronto:6674316",
@@ -6585,15 +6612,6 @@
       "facilityId": "toronto:2917704",
       "facilityName": "Gilder Early Learning & Child Care Centre",
       "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-10T16:21:34.182Z",
-      "facilityId": "toronto:13967930",
-      "facilityName": "Rawlinson Early Learning & Child Care Centre",
-      "ageGroup": "nursery",
       "oldValue": 0,
       "newValue": 1,
       "changeType": "VACANCY_OPENED"
