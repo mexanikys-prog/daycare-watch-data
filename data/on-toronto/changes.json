@@ -1,6 +1,276 @@
 {
-  "generatedAt": "2026-12-11T13:31:11.436Z",
+  "generatedAt": "2026-12-14T13:30:44.567Z",
   "changes": [
+    {
+      "detectedAt": "2026-12-14T13:30:44.567Z",
+      "facilityId": "toronto:307066",
+      "facilityName": "Bendale Licensed Before And After School Program",
+      "ageGroup": "schoolAge",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-14T13:30:44.567Z",
+      "facilityId": "toronto:6576197",
+      "facilityName": "Children's Village Day Care Centre #1",
+      "ageGroup": "infant",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-14T13:30:44.567Z",
+      "facilityId": "toronto:6576197",
+      "facilityName": "Children's Village Day Care Centre #1",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-14T13:30:44.567Z",
+      "facilityId": "toronto:6576197",
+      "facilityName": "Children's Village Day Care Centre #1",
+      "ageGroup": "schoolAge",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-14T13:30:44.567Z",
+      "facilityId": "toronto:9340538",
+      "facilityName": "Children's Village Day Care Centre #3",
+      "ageGroup": "schoolAge",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-14T13:30:44.567Z",
+      "facilityId": "toronto:14258143",
+      "facilityName": "Discovery Place Child Care Centre Ltd.",
+      "ageGroup": "infant",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-14T13:30:44.567Z",
+      "facilityId": "toronto:14258143",
+      "facilityName": "Discovery Place Child Care Centre Ltd.",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-14T13:30:44.567Z",
+      "facilityId": "toronto:365462",
+      "facilityName": "East Scarb. Child Care Centre - East Scarb. Boys & Girls Club",
+      "ageGroup": "nursery",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-14T13:30:44.567Z",
+      "facilityId": "toronto:365462",
+      "facilityName": "East Scarb. Child Care Centre - East Scarb. Boys & Girls Club",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-14T13:30:44.567Z",
+      "facilityId": "toronto:365462",
+      "facilityName": "East Scarb. Child Care Centre - East Scarb. Boys & Girls Club",
+      "ageGroup": "schoolAge",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-14T13:30:44.567Z",
+      "facilityId": "toronto:7423573",
+      "facilityName": "Future Stars Child Care Centre",
+      "ageGroup": "preschool",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-14T13:30:44.567Z",
+      "facilityId": "toronto:7423573",
+      "facilityName": "Future Stars Child Care Centre",
+      "ageGroup": "schoolAge",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-14T13:30:44.567Z",
+      "facilityId": "toronto:384158",
+      "facilityName": "Growing Tykes Learning Centre",
+      "ageGroup": "schoolAge",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-14T13:30:44.567Z",
+      "facilityId": "toronto:3484510",
+      "facilityName": "Guildwood Child Care",
+      "ageGroup": "schoolAge",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-14T13:30:44.567Z",
+      "facilityId": "toronto:7017610",
+      "facilityName": "Morningside Children's Centre",
+      "ageGroup": "nursery",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-14T13:30:44.567Z",
+      "facilityId": "toronto:7017610",
+      "facilityName": "Morningside Children's Centre",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-14T13:30:44.567Z",
+      "facilityId": "toronto:13515947",
+      "facilityName": "N.Y.A.D Scarborough Village",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-14T13:30:44.567Z",
+      "facilityId": "toronto:337054",
+      "facilityName": "N.Y.A.D. Cedar Drive",
+      "ageGroup": "schoolAge",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-14T13:30:44.567Z",
+      "facilityId": "toronto:336726",
+      "facilityName": "Native Child & Family Life Centre - 156 Galloway",
+      "ageGroup": "infant",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-14T13:30:44.567Z",
+      "facilityId": "toronto:336726",
+      "facilityName": "Native Child & Family Life Centre - 156 Galloway",
+      "ageGroup": "nursery",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-14T13:30:44.567Z",
+      "facilityId": "toronto:369553",
+      "facilityName": "Sandbox Day Care Centre",
+      "ageGroup": "nursery",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-14T13:30:44.567Z",
+      "facilityId": "toronto:369553",
+      "facilityName": "Sandbox Day Care Centre",
+      "ageGroup": "schoolAge",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-14T13:30:44.567Z",
+      "facilityId": "toronto:4691150",
+      "facilityName": "Scarborough Village Day Nursery 1",
+      "ageGroup": "schoolAge",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-14T13:30:44.567Z",
+      "facilityId": "toronto:4378193",
+      "facilityName": "Scarborough Village Day Nursery 2",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-14T13:30:44.567Z",
+      "facilityId": "toronto:4378193",
+      "facilityName": "Scarborough Village Day Nursery 2",
+      "ageGroup": "schoolAge",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-14T13:30:44.567Z",
+      "facilityId": "toronto:390308",
+      "facilityName": "Simcoe Sunshine Child Care (166 Sylvan Avenue)",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-14T13:30:44.567Z",
+      "facilityId": "toronto:390308",
+      "facilityName": "Simcoe Sunshine Child Care (166 Sylvan Avenue)",
+      "ageGroup": "schoolAge",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-14T13:30:44.567Z",
+      "facilityId": "toronto:10258462",
+      "facilityName": "Tot World Child Care Centre",
+      "ageGroup": "schoolAge",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-14T13:30:44.567Z",
+      "facilityId": "toronto:7941400",
+      "facilityName": "Ymca Of Greater Toronto - St Augustine",
+      "ageGroup": "infant",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-14T13:30:44.567Z",
+      "facilityId": "toronto:7941400",
+      "facilityName": "Ymca Of Greater Toronto - St Augustine",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
     {
       "detectedAt": "2026-12-11T13:31:11.436Z",
       "facilityId": "toronto:13967924",
@@ -6561,51 +6831,6 @@
       "oldValue": 1,
       "newValue": 0,
       "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-13T04:28:59.288Z",
-      "facilityId": "toronto:338836",
-      "facilityName": "Banting And Best Child Care Centre (380 Goldhawk)",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-13T04:28:59.288Z",
-      "facilityId": "toronto:338836",
-      "facilityName": "Banting And Best Child Care Centre (380 Goldhawk)",
-      "ageGroup": "schoolAge",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-13T04:28:59.288Z",
-      "facilityId": "toronto:7554003",
-      "facilityName": "Banting And Best Schoolage Satellite(255 Alton Towers)",
-      "ageGroup": "schoolAge",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-13T04:28:59.288Z",
-      "facilityId": "toronto:7794398",
-      "facilityName": "Plains Road Child Care Inc.",
-      "ageGroup": "nursery",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-13T04:28:59.288Z",
-      "facilityId": "toronto:7794398",
-      "facilityName": "Plains Road Child Care Inc.",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
     }
   ]
 }
