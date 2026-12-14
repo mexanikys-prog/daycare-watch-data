@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T02:31:18.864Z",
+  "generatedAt": "2026-12-14T13:45:43.924Z",
   "countryCode": "ca",
   "provinceCode": "mb",
   "cityCode": "winnipeg",
@@ -7,12 +7,12 @@
   "sourceKey": "manitoba-child-care-search",
   "source": "Manitoba Child Care Search",
   "city": "Winnipeg",
-  "facilityCount": 665,
+  "facilityCount": 564,
   "summary": {
-    "infant": 30,
+    "infant": 28,
     "nursery": 34,
-    "preschool": 90,
-    "schoolAge": 123
+    "preschool": 80,
+    "schoolAge": 99
   },
   "facilities": [
     {
@@ -158,31 +158,6 @@
       "email": "playroom@acornfamilyplace.ca",
       "website": "http://www.acornfamilyplace.ca",
       "sourceLastModified": "2026-12-08T15:13:35.7817509",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "1150",
-      "displayName": "Action Centre Day Nursery Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "377  Dufferin Avenue",
-      "city": "Winnipeg",
-      "postalCode": "R2W 2Y2",
-      "neighbourhood": "LORD SELKIRK PARK",
-      "region": "WINNIPEG",
-      "latitude": 49.911647,
-      "longitude": -97.141671,
-      "hideLocation": false,
-      "phone": null,
-      "email": "actioncentredaynursery1974@gmail.com",
-      "website": "http://www.actioncentredaynursery.ca",
-      "sourceLastModified": "2026-12-07T14:39:32.4951744",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -616,31 +591,6 @@
       }
     },
     {
-      "sourceId": "101984",
-      "displayName": "Anna Fe & Romeo Cruzada",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "680 Spruce Street",
-      "city": "Winnipeg",
-      "postalCode": "R3G 2Z1",
-      "neighbourhood": "ST. MATTHEWS",
-      "region": "WINNIPEG",
-      "latitude": 49.881358,
-      "longitude": -97.072094,
-      "hideLocation": false,
-      "phone": null,
-      "email": "lkites2015@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T12:01:56.7109678",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "7100",
       "displayName": "Annabelle Gomez",
       "facilityType": "HOME",
@@ -788,56 +738,6 @@
         "nursery": 0,
         "preschool": 0,
         "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "101827",
-      "displayName": "Arthur Day Fun Club",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "43  Whitehall Boulevard",
-      "city": "Winnipeg",
-      "postalCode": "R2C 0Y3",
-      "neighbourhood": "TRANSCONA SOUTH",
-      "region": "WINNIPEG",
-      "latitude": 49.903181,
-      "longitude": -96.986279,
-      "hideLocation": false,
-      "phone": "(204) 981-6112",
-      "email": "etba@shaw.ca",
-      "website": "http://www.etbaprogram.com",
-      "sourceLastModified": "2026-12-07T11:49:42.9197901",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "102960",
-      "displayName": "Aseem Saraswat",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "59 Sagewood Ave",
-      "city": "Winnipeg",
-      "postalCode": "R2G 2W8",
-      "neighbourhood": "SPRINGFIELD NORTH",
-      "region": "WINNIPEG",
-      "latitude": 49.936288,
-      "longitude": -97.048605,
-      "hideLocation": false,
-      "phone": null,
-      "email": "aseemsaraswat@yahoo.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T12:50:39.0997762",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 1
       }
     },
     {
@@ -1063,56 +963,6 @@
         "nursery": 0,
         "preschool": 0,
         "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "103024",
-      "displayName": "B&H Giant Family Child Care Home",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Non Funded",
-      "address": "861 De La Seigneurie Boulevard",
-      "city": "Winnipeg",
-      "postalCode": "R3X 0S9",
-      "neighbourhood": "ISLAND LAKES",
-      "region": "WINNIPEG",
-      "latitude": 49.820227,
-      "longitude": -97.053824,
-      "hideLocation": false,
-      "phone": null,
-      "email": "benithacyu@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T13:23:42.5022126",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "102843",
-      "displayName": "Bairdmore Child Care",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "759 Bairdmore Blvd",
-      "city": "Winnipeg",
-      "postalCode": "r3t 5p5",
-      "neighbourhood": "RICHMOND WEST",
-      "region": "WINNIPEG",
-      "latitude": 49.779056,
-      "longitude": -97.16946,
-      "hideLocation": false,
-      "phone": "(204) 952-3009",
-      "email": "rahimi.fariba2011@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-08T16:30:48.4164568",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 1,
-        "schoolAge": 1
       }
     },
     {
@@ -1432,7 +1282,7 @@
       "phone": null,
       "email": "celynpapa@yahoo.com",
       "website": null,
-      "sourceLastModified": "2026-11-19T00:11:11.9946134",
+      "sourceLastModified": "2026-12-12T05:00:58.2703351",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -1616,31 +1466,6 @@
       }
     },
     {
-      "sourceId": "3088",
-      "displayName": "Brock Corydon Day Care Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "1510  Corydon Avenue",
-      "city": "Winnipeg",
-      "postalCode": "R3N 0J6",
-      "neighbourhood": "CENTRAL RIVER HEIGHTS",
-      "region": "WINNIPEG",
-      "latitude": 49.87443,
-      "longitude": -97.143,
-      "hideLocation": false,
-      "phone": null,
-      "email": "bcd@brockcorydondaycare.ca",
-      "website": "http://www.brockcorydondaycare.ca",
-      "sourceLastModified": "2026-12-07T16:10:02.1368094",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "1002",
       "displayName": "Brooklands Day Care Centre Inc.",
       "facilityType": "CENTRE",
@@ -1683,31 +1508,6 @@
       "email": "elc@bumble-b.ca",
       "website": null,
       "sourceLastModified": "2026-12-07T12:27:10.9952842",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "1264",
-      "displayName": "Bumper Crop Early Learning Centre Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "2090 Jefferson Ave",
-      "city": "Winnipeg",
-      "postalCode": "R2R 3A3",
-      "neighbourhood": "INKSTER GARDENS",
-      "region": "WINNIPEG",
-      "latitude": 49.960407,
-      "longitude": -97.202486,
-      "hideLocation": false,
-      "phone": null,
-      "email": "director@bumpercropelc.ca",
-      "website": null,
-      "sourceLastModified": "2026-12-07T13:31:47.9256573",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -1958,31 +1758,6 @@
       "email": "cpdc@mymts.net",
       "website": null,
       "sourceLastModified": "2026-07-20T15:38:47.8011751",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "1046",
-      "displayName": "Care and Share Children's Centre Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "22 Strauss Drive",
-      "city": "Winnipeg",
-      "postalCode": "R3J 3V1",
-      "neighbourhood": "BOOTH",
-      "region": "WINNIPEG",
-      "latitude": 49.88771,
-      "longitude": -97.262739,
-      "hideLocation": false,
-      "phone": null,
-      "email": "careandsharewpg@shaw.ca",
-      "website": null,
-      "sourceLastModified": "2026-11-30T11:30:50.2138511",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -2441,31 +2216,6 @@
       }
     },
     {
-      "sourceId": "102956",
-      "displayName": "Chouchou Malenga",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Non Funded",
-      "address": "88 Abbotsford Crescent",
-      "city": "Winnipeg",
-      "postalCode": "R2M 2S7",
-      "neighbourhood": "VISTA",
-      "region": "WINNIPEG",
-      "latitude": null,
-      "longitude": null,
-      "hideLocation": false,
-      "phone": "(204) 997-0803",
-      "email": "malengachouchou@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T12:08:15.1290315",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "9521",
       "displayName": "Cindy Coughlin",
       "facilityType": "HOME",
@@ -2666,31 +2416,6 @@
       }
     },
     {
-      "sourceId": "1010",
-      "displayName": "Crestview Park Day Nursery Incorporated",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "37 Voyageur Avenue",
-      "city": "Winnipeg",
-      "postalCode": "R2Y 0H7",
-      "neighbourhood": "CRESTVIEW",
-      "region": "WINNIPEG",
-      "latitude": 49.896489,
-      "longitude": -97.300383,
-      "hideLocation": false,
-      "phone": "(204) 837-6022",
-      "email": "cpdn@crestviewpark.ca",
-      "website": null,
-      "sourceLastModified": "2026-09-21T13:37:54.4510937",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "3003",
       "displayName": "Crestview School Children's Centre Inc.",
       "facilityType": "CENTRE",
@@ -2708,31 +2433,6 @@
       "email": "kelsey@crestviewscc.ca",
       "website": null,
       "sourceLastModified": "2026-11-09T17:10:36.7520276",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "1172",
-      "displayName": "Cuddles Infant Centre",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "141  Arlington Street",
-      "city": "Winnipeg",
-      "postalCode": "R3C 1Y3",
-      "neighbourhood": "WOLSELEY",
-      "region": "WINNIPEG",
-      "latitude": 49.877969,
-      "longitude": -97.170222,
-      "hideLocation": false,
-      "phone": "(204) 775-3889",
-      "email": "cuddlesharmony@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T13:53:18.6599629",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -3166,31 +2866,6 @@
       }
     },
     {
-      "sourceId": "101065",
-      "displayName": "Down to Earth Children's Centre",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "300 Carpathia Road",
-      "city": "Winnipeg",
-      "postalCode": "R3N 1T3",
-      "neighbourhood": "SIR JOHN FRANKLIN",
-      "region": "WINNIPEG",
-      "latitude": 49.866543,
-      "longitude": -97.203516,
-      "hideLocation": false,
-      "phone": null,
-      "email": "ctcfinc@gmail.com",
-      "website": "https://downtoearthchildrenscentre.ca/",
-      "sourceLastModified": "2026-12-07T12:00:16.969521",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "102490",
       "displayName": "Duenas Family Daycare",
       "facilityType": "HOME",
@@ -3258,56 +2933,6 @@
       "email": "director@eaglewing.ca",
       "website": "http://www.eaglewing.ca",
       "sourceLastModified": "2026-12-08T19:01:44.7605071",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "3012",
-      "displayName": "Earl Grey Children's Centre Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "340  Cockburn Street N",
-      "city": "Winnipeg",
-      "postalCode": "R3M 2P5",
-      "neighbourhood": "EARL GREY",
-      "region": "WINNIPEG",
-      "latitude": 49.867678,
-      "longitude": -97.150678,
-      "hideLocation": false,
-      "phone": null,
-      "email": "earlg@mts.net",
-      "website": "https://www.earlgreychildrenscentre.ca",
-      "sourceLastModified": "2026-07-20T12:17:52.2401794",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "100630",
-      "displayName": "East Transcona Before and After Program Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "500  Redonda Street",
-      "city": "Winnipeg",
-      "postalCode": "R2C 3T7",
-      "neighbourhood": "KILDARE - REDONDA",
-      "region": "WINNIPEG",
-      "latitude": 49.903473,
-      "longitude": -96.987794,
-      "hideLocation": false,
-      "phone": "(204) 221-1639",
-      "email": "etba@shaw.ca",
-      "website": "http://www.etbaprogram.com",
-      "sourceLastModified": "2026-12-07T11:49:57.6482735",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -3516,31 +3141,6 @@
       }
     },
     {
-      "sourceId": "3126",
-      "displayName": "EMU School Age Centre Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "25 Regina Place",
-      "city": "Winnipeg",
-      "postalCode": "R2C 0S5",
-      "neighbourhood": "KILDARE - REDONDA",
-      "region": "WINNIPEG",
-      "latitude": 49.903312,
-      "longitude": -96.994719,
-      "hideLocation": false,
-      "phone": null,
-      "email": "emusac@emuschoolagecentre.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T13:54:36.8353271",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "100845",
       "displayName": "Enoe Benjamin",
       "facilityType": "HOME",
@@ -3583,56 +3183,6 @@
       "email": "ecci2@mts.net",
       "website": "http://Epiphanychildrenscentre.ca",
       "sourceLastModified": "2026-05-04T14:23:04.6102359",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "102559",
-      "displayName": "Esperanza Bilang",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "700 Cambridge Street",
-      "city": "Winnipeg",
-      "postalCode": "R3E 1R5",
-      "neighbourhood": "ROCKWOOD",
-      "region": "WINNIPEG",
-      "latitude": 49.858227,
-      "longitude": -97.175054,
-      "hideLocation": false,
-      "phone": "(204) 698-8114",
-      "email": "bilangesperanza@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T11:47:28.9897227",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "9705",
-      "displayName": "Evelyn Friesen",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Non Funded",
-      "address": "266 Leighton Ave.",
-      "city": "Winnipeg",
-      "postalCode": "R2K 0J4",
-      "neighbourhood": "ROSSMERE - B",
-      "region": "WINNIPEG",
-      "latitude": 49.881358,
-      "longitude": -97.072094,
-      "hideLocation": false,
-      "phone": null,
-      "email": "evelyncfriesen@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T12:52:53.4588764",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -3783,31 +3333,6 @@
       "email": "fcci@mymts.net",
       "website": "https://www.fairlanechildrenscentre.ca",
       "sourceLastModified": "2026-07-21T16:53:25.7452677",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "1157",
-      "displayName": "Faith Children's Centre",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "1311 Dakota Street",
-      "city": "Winnipeg",
-      "postalCode": "R2N 1V8",
-      "neighbourhood": "DAKOTA CROSSING",
-      "region": "WINNIPEG",
-      "latitude": 49.816348,
-      "longitude": -97.097381,
-      "hideLocation": false,
-      "phone": null,
-      "email": "faithcc1@mts.net",
-      "website": null,
-      "sourceLastModified": "2026-07-20T11:22:30.4653903",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -4416,31 +3941,6 @@
       }
     },
     {
-      "sourceId": "102354",
-      "displayName": "Garderie Chez Hope",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "103  Larry Vickar Drive E",
-      "city": "Winnipeg",
-      "postalCode": "R3W 0J9",
-      "neighbourhood": "RADISSON",
-      "region": "WINNIPEG",
-      "latitude": 49.900555,
-      "longitude": -97.043334,
-      "hideLocation": false,
-      "phone": null,
-      "email": "garderiehope@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T13:50:59.4167048",
-      "vacancies": {
-        "infant": 1,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "101003",
       "displayName": "Garderie familiale Chez Chantal",
       "facilityType": "HOME",
@@ -4463,56 +3963,6 @@
         "nursery": 0,
         "preschool": 0,
         "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "101775",
-      "displayName": "Garderie familiale Chez Fatima",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "23 Baie Bibeau",
-      "city": "Winnipeg",
-      "postalCode": "R2J 2A6",
-      "neighbourhood": "WINDSOR PARK",
-      "region": "WINNIPEG",
-      "latitude": 49.864112,
-      "longitude": -97.065549,
-      "hideLocation": false,
-      "phone": null,
-      "email": "elbatima@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T12:07:47.8657975",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "101656",
-      "displayName": "Garderie Isabelle Courtois",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "22 chemin Humber",
-      "city": "Winnipeg",
-      "postalCode": "R2J 1L6",
-      "neighbourhood": "WINDSOR PARK",
-      "region": "WINNIPEG",
-      "latitude": 49.867014,
-      "longitude": -97.073309,
-      "hideLocation": false,
-      "phone": "(204) 257-4209",
-      "email": null,
-      "website": null,
-      "sourceLastModified": "2026-12-07T12:05:16.0716927",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 3
       }
     },
     {
@@ -4991,31 +4441,6 @@
       }
     },
     {
-      "sourceId": "102717",
-      "displayName": "Happy Bear Montessori",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Non Funded",
-      "address": "43 Clovercrest Bay",
-      "city": "Winnipeg",
-      "postalCode": "R3Y 0A3",
-      "neighbourhood": "WAVERLEY WEST",
-      "region": "WINNIPEG",
-      "latitude": 49.895422,
-      "longitude": -97.138515,
-      "hideLocation": false,
-      "phone": null,
-      "email": "lindali6667@outlook.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T12:43:06.6448056",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 1,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "102398",
       "displayName": "Happy Feet Family Daycare",
       "facilityType": "HOME",
@@ -5063,31 +4488,6 @@
         "nursery": 0,
         "preschool": 0,
         "schoolAge": 3
-      }
-    },
-    {
-      "sourceId": "1022",
-      "displayName": "Harmony Day Care Centre",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "375 Assiniboine Avenue",
-      "city": "Winnipeg",
-      "postalCode": "R3C 0Y3",
-      "neighbourhood": "BROADWAY ASSINIBOINE",
-      "region": "WINNIPEG",
-      "latitude": 49.884785,
-      "longitude": -97.140612,
-      "hideLocation": false,
-      "phone": "(204) 956-2340",
-      "email": "harmonydaycareccc@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T13:54:46.9778744",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
       }
     },
     {
@@ -5287,31 +4687,6 @@
         "infant": 0,
         "nursery": 0,
         "preschool": 1,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "101340",
-      "displayName": "Henderson Early Learning Child Care Centre",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "1490 Henderson Highway",
-      "city": "Winnipeg",
-      "postalCode": "R2G 1N5",
-      "neighbourhood": "KILDONAN DRIVE",
-      "region": "WINNIPEG",
-      "latitude": 49.946557,
-      "longitude": -97.085556,
-      "hideLocation": false,
-      "phone": null,
-      "email": "helccc40@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T11:29:37.7250078",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
         "schoolAge": 0
       }
     },
@@ -5641,31 +5016,6 @@
       }
     },
     {
-      "sourceId": "3017",
-      "displayName": "Inkster Community Child Care Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "633 Inkster Boulevard",
-      "city": "Winnipeg",
-      "postalCode": "R2W 0L3",
-      "neighbourhood": "INKSTER - FARADAY",
-      "region": "WINNIPEG",
-      "latitude": 49.933367,
-      "longitude": -97.140628,
-      "hideLocation": false,
-      "phone": "(204) 582-1755",
-      "email": "info@inkstercommunitychildcare.com",
-      "website": "https://inkstercommunitychildcare.com",
-      "sourceLastModified": "2026-12-07T12:06:21.8650421",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "100131",
       "displayName": "Inspired by Wonder Inc. - School site",
       "facilityType": "CENTRE",
@@ -5816,31 +5166,6 @@
       }
     },
     {
-      "sourceId": "9583",
-      "displayName": "Jacqueline Mighty",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "579 Nova Vista Drive",
-      "city": "Winnipeg",
-      "postalCode": "R2N 2K9",
-      "neighbourhood": "MEADOWOOD",
-      "region": "WINNIPEG",
-      "latitude": 49.825449,
-      "longitude": -97.090739,
-      "hideLocation": false,
-      "phone": "(204) 255-9404",
-      "email": "jackdel1@hotmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T13:52:06.1959366",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 3
-      }
-    },
-    {
       "sourceId": "100425",
       "displayName": "James Child Care - 2nd site",
       "facilityType": "CENTRE",
@@ -5916,31 +5241,6 @@
       }
     },
     {
-      "sourceId": "50446",
-      "displayName": "Janice Panteluk",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "106 Dunits Drive",
-      "city": "Winnipeg",
-      "postalCode": "R2G 3X5",
-      "neighbourhood": "SPRINGFIELD NORTH",
-      "region": "WINNIPEG",
-      "latitude": 49.935115,
-      "longitude": -97.059686,
-      "hideLocation": false,
-      "phone": "(204) 661-9199",
-      "email": "panteluk@mymts.net",
-      "website": null,
-      "sourceLastModified": "2026-07-20T12:03:08.0589199",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 1
-      }
-    },
-    {
       "sourceId": "102073",
       "displayName": "Jay, Jay & Jay's Family Child Care",
       "facilityType": "HOME",
@@ -5962,56 +5262,6 @@
         "infant": 0,
         "nursery": 0,
         "preschool": 1,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "102988",
-      "displayName": "Jimlet Abengoza",
-      "facilityType": "HOME",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "52 Tennant Gate",
-      "city": "Winnipeg",
-      "postalCode": "R2P 1X7",
-      "neighbourhood": "MANDALAY WEST",
-      "region": "WINNIPEG",
-      "latitude": 49.881358,
-      "longitude": -97.072094,
-      "hideLocation": false,
-      "phone": "(431) 337-6434",
-      "email": "jimlet_abengoza@yahoo.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T13:24:13.0495221",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 1
-      }
-    },
-    {
-      "sourceId": "9146",
-      "displayName": "JoAnne Stankewich",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "77  Vince Leah Drive",
-      "city": "Winnipeg",
-      "postalCode": "R2V 3Z3",
-      "neighbourhood": "RIVERBEND",
-      "region": "WINNIPEG",
-      "latitude": 49.962994,
-      "longitude": -97.098056,
-      "hideLocation": false,
-      "phone": null,
-      "email": "jostankewich@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T11:33:07.8614203",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
         "schoolAge": 0
       }
     },
@@ -6058,31 +5308,6 @@
       "email": null,
       "website": null,
       "sourceLastModified": "2026-06-08T12:52:35.2613855",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "3020",
-      "displayName": "K.E.E.P. Child Care Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "795 Selkirk Avenue",
-      "city": "Winnipeg",
-      "postalCode": "R2W 2N5",
-      "neighbourhood": "WILLIAM WHYTE",
-      "region": "WINNIPEG",
-      "latitude": 49.919517,
-      "longitude": -97.156058,
-      "hideLocation": false,
-      "phone": null,
-      "email": "795keep@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T13:09:18.7119156",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -6288,31 +5513,6 @@
         "nursery": 0,
         "preschool": 0,
         "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "102865",
-      "displayName": "Katungi Vikokolaki",
-      "facilityType": "HOME",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "323 Culver St",
-      "city": "Winnipeg",
-      "postalCode": "R2L 1Z7",
-      "neighbourhood": "EAST ELMWOOD",
-      "region": "WINNIPEG",
-      "latitude": 49.904111,
-      "longitude": -97.075497,
-      "hideLocation": false,
-      "phone": "(431) 777-4716",
-      "email": null,
-      "website": null,
-      "sourceLastModified": "2026-12-07T18:12:14.6583338",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 3
       }
     },
     {
@@ -6566,31 +5766,6 @@
       }
     },
     {
-      "sourceId": "1243",
-      "displayName": "KinderWorld Day Care Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "1511 Gateway Road",
-      "city": "Winnipeg",
-      "postalCode": "R2G 3L4",
-      "neighbourhood": "SPRINGFIELD NORTH",
-      "region": "WINNIPEG",
-      "latitude": 49.940864,
-      "longitude": -97.055652,
-      "hideLocation": false,
-      "phone": null,
-      "email": "kinderworld.daycare.1989@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T17:38:45.2703674",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "102841",
       "displayName": "Kindheart Childcare",
       "facilityType": "HOME",
@@ -6613,31 +5788,6 @@
         "nursery": 0,
         "preschool": 0,
         "schoolAge": 3
-      }
-    },
-    {
-      "sourceId": "1027",
-      "displayName": "Kings Park Day Care Centre Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "230  Dalhousie Drive",
-      "city": "Winnipeg",
-      "postalCode": "R3T 2Z1",
-      "neighbourhood": "FORT RICHMOND",
-      "region": "WINNIPEG",
-      "latitude": 49.796489,
-      "longitude": -97.147878,
-      "hideLocation": false,
-      "phone": null,
-      "email": "office@kingsparkchildcare.org",
-      "website": "https://www.kingsparkchildcare.org",
-      "sourceLastModified": "2026-12-07T14:33:26.7639125",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
       }
     },
     {
@@ -6908,31 +6058,6 @@
       "email": "lscccinc@mts.net",
       "website": null,
       "sourceLastModified": "2026-07-20T13:46:18.8102137",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "101899",
-      "displayName": "Le P'tit Bonheur Inc. (Tache)",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "300 rue Aubert",
-      "city": "Winnipeg",
-      "postalCode": "R2H 2B6",
-      "neighbourhood": "NORTH ST. BONIFACE",
-      "region": "WINNIPEG",
-      "latitude": 49.896552,
-      "longitude": -97.119679,
-      "hideLocation": false,
-      "phone": null,
-      "email": "bureau@leptitbonheurinc.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T12:45:35.5847933",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -7266,31 +6391,6 @@
       }
     },
     {
-      "sourceId": "2180",
-      "displayName": "Les Enfants Precieux Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "209 rue Kenny",
-      "city": "Winnipeg",
-      "postalCode": "R2H 2E5",
-      "neighbourhood": "NORWOOD EAST",
-      "region": "WINNIPEG",
-      "latitude": 49.877978,
-      "longitude": -97.120508,
-      "hideLocation": false,
-      "phone": "(204) 235-0039",
-      "email": "mdemarcke.lep@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T14:31:42.4264138",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "2012",
       "displayName": "Les Franco-Lions de Lacerte Inc.",
       "facilityType": "CENTRE",
@@ -7358,31 +6458,6 @@
       "email": "direction@ltsv.ca",
       "website": "https://www.ltsv.ca",
       "sourceLastModified": "2026-09-14T17:10:32.3297691",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "100607",
-      "displayName": "Lighthouse Family Home Daycare",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "2178 Manitoba Avenue",
-      "city": "Winnipeg",
-      "postalCode": "R2R 1N8",
-      "neighbourhood": "TYNDALL PARK",
-      "region": "WINNIPEG",
-      "latitude": 49.937492,
-      "longitude": -97.214677,
-      "hideLocation": false,
-      "phone": "(204) 416-8017",
-      "email": null,
-      "website": null,
-      "sourceLastModified": "2026-12-07T13:24:37.0750299",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -7566,31 +6641,6 @@
       }
     },
     {
-      "sourceId": "101446",
-      "displayName": "Little Angel's Child Care",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "757 Union Avenue E",
-      "city": "Winnipeg",
-      "postalCode": "R2L 1A7",
-      "neighbourhood": "EAST ELMWOOD",
-      "region": "WINNIPEG",
-      "latitude": 49.906912,
-      "longitude": -97.085895,
-      "hideLocation": false,
-      "phone": null,
-      "email": "gjhawkes@icloud.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T11:43:11.8808313",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 1
-      }
-    },
-    {
       "sourceId": "103103",
       "displayName": "Little Angels Daycare",
       "facilityType": "HOME",
@@ -7716,31 +6766,6 @@
       }
     },
     {
-      "sourceId": "102163",
-      "displayName": "Little Dragon Montessori",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Non Funded",
-      "address": "91  Brookfield Crescent",
-      "city": "Winnipeg",
-      "postalCode": "R3Y 0L8",
-      "neighbourhood": "TUXEDO INDUSTRIAL PARK",
-      "region": "WINNIPEG",
-      "latitude": 49.79289,
-      "longitude": -97.212269,
-      "hideLocation": false,
-      "phone": null,
-      "email": "learningtree91@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T13:20:01.226865",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 1,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "103167",
       "displayName": "Little Explorer Home Daycare",
       "facilityType": "HOME",
@@ -7766,56 +6791,6 @@
       }
     },
     {
-      "sourceId": "9725",
-      "displayName": "Little Feet Child Care 2 Ltd. Nursery / Kindergarten",
-      "facilityType": "CENTRE",
-      "businessType": "For-Profit",
-      "fundingType": "Non Funded",
-      "address": "1370  Grosvenor Avenue",
-      "city": "Winnipeg",
-      "postalCode": "R3M 0P2",
-      "neighbourhood": "NORTH RIVER HEIGHTS",
-      "region": "WINNIPEG",
-      "latitude": 49.865632,
-      "longitude": -97.181209,
-      "hideLocation": false,
-      "phone": null,
-      "email": "debbilee4@hotmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T11:41:44.993057",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 4,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "101002",
-      "displayName": "Little Feet Child Care Before and After School Program",
-      "facilityType": "CENTRE",
-      "businessType": "For-Profit",
-      "fundingType": "Non Funded",
-      "address": "315 Oak Street",
-      "city": "Winnipeg",
-      "postalCode": "R3M 3P8",
-      "neighbourhood": "NORTH RIVER HEIGHTS",
-      "region": "WINNIPEG",
-      "latitude": 49.869161,
-      "longitude": -97.18184,
-      "hideLocation": false,
-      "phone": null,
-      "email": "debbilee4@hotmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T11:42:22.4792934",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 4
-      }
-    },
-    {
       "sourceId": "103043",
       "displayName": "Little Flamingos Early Learning Centre",
       "facilityType": "CENTRE",
@@ -7833,31 +6808,6 @@
       "email": "littleflamingoselc@gmail.com",
       "website": "https://littleflamingoselc.ca/",
       "sourceLastModified": "2026-10-26T16:26:43.9466663",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "102633",
-      "displayName": "Little Footprints Montessori Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "For-Profit",
-      "fundingType": "Non Funded",
-      "address": "1727 Henderson  Highway",
-      "city": "Winnipeg",
-      "postalCode": "R2G 1P3",
-      "neighbourhood": "ROSSMERE - B",
-      "region": "WINNIPEG",
-      "latitude": 49.951542,
-      "longitude": -97.078558,
-      "hideLocation": false,
-      "phone": null,
-      "email": "lfpmontessori@gmail.com",
-      "website": "https://www.littlefootprintsmontessori.com/",
-      "sourceLastModified": "2026-11-30T13:25:38.4011847",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -7958,81 +6908,6 @@
       "email": "llcp@mymts.net",
       "website": "https://www.littlelambswinnipeg.ca",
       "sourceLastModified": "2026-07-20T18:28:59.1868972",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "100700",
-      "displayName": "Little Learners Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "323 Emerson Avenue",
-      "city": "Winnipeg",
-      "postalCode": "R2G 1G3",
-      "neighbourhood": "RIVER EAST",
-      "region": "WINNIPEG",
-      "latitude": 49.95618,
-      "longitude": -97.056972,
-      "hideLocation": false,
-      "phone": "(204) 654-3655",
-      "email": "cbeleyowski@mymts.net",
-      "website": null,
-      "sourceLastModified": "2026-07-21T02:31:45.505688",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "102446",
-      "displayName": "Little Nanny Home Daycare",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "791 McPhillips Street",
-      "city": "Winnipeg",
-      "postalCode": "R2X 2J4",
-      "neighbourhood": "BURROWS CENTRAL",
-      "region": "WINNIPEG",
-      "latitude": 49.928074,
-      "longitude": -97.168639,
-      "hideLocation": false,
-      "phone": "(204) 583-1727",
-      "email": "marissa_ortiz18@yahoo.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T22:08:34.0641954",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "102904",
-      "displayName": "Little One's Learning Centre Inc.",
-      "facilityType": "HOME",
-      "businessType": "Non-Profit",
-      "fundingType": "Non Funded",
-      "address": "50 Jack Reimer Drive",
-      "city": "Winnipeg",
-      "postalCode": "R3X 0R2",
-      "neighbourhood": "ISLAND LAKES",
-      "region": "WINNIPEG",
-      "latitude": 49.881933,
-      "longitude": -97.0721,
-      "hideLocation": false,
-      "phone": null,
-      "email": "maleehawin@hotmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T15:18:02.2532129",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -8441,31 +7316,6 @@
       }
     },
     {
-      "sourceId": "9193",
-      "displayName": "Lola's Family Home Daycare",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "739 Home Street",
-      "city": "Winnipeg",
-      "postalCode": "R3E 2C5",
-      "neighbourhood": "ST. MATTHEWS",
-      "region": "WINNIPEG",
-      "latitude": 49.898861,
-      "longitude": -97.16686,
-      "hideLocation": false,
-      "phone": null,
-      "email": "Lolanympha@myyahoo.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T11:28:04.8372918",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 1,
-        "schoolAge": 2
-      }
-    },
-    {
       "sourceId": "2146",
       "displayName": "Lord Wolseley Nursery School Incorporated",
       "facilityType": "NURSERY",
@@ -8566,81 +7416,6 @@
       }
     },
     {
-      "sourceId": "102445",
-      "displayName": "Loving Yoya Child Care",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "1123 Mountain Avenue",
-      "city": "Winnipeg",
-      "postalCode": "R2X 1E1",
-      "neighbourhood": "ROBERTSON",
-      "region": "WINNIPEG",
-      "latitude": 49.931433,
-      "longitude": -97.165056,
-      "hideLocation": false,
-      "phone": null,
-      "email": "ginarenton50@yahoo.ca",
-      "website": null,
-      "sourceLastModified": "2026-12-07T14:10:19.8593924",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 2
-      }
-    },
-    {
-      "sourceId": "102256",
-      "displayName": "Loyda Lardizabal",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "45 McCrindle Bay",
-      "city": "Winnipeg",
-      "postalCode": "R3R 3Z7",
-      "neighbourhood": "WESTDALE",
-      "region": "WINNIPEG",
-      "latitude": 49.895422,
-      "longitude": -97.138515,
-      "hideLocation": false,
-      "phone": null,
-      "email": "lardiloyda_0527@yahoo.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T13:02:28.4011933",
-      "vacancies": {
-        "infant": 1,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 3
-      }
-    },
-    {
-      "sourceId": "102676",
-      "displayName": "Lucky Charm Family Child Care",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "203 Ritchie Street",
-      "city": "Winnipeg",
-      "postalCode": "R2P 2G6",
-      "neighbourhood": "THE MAPLES",
-      "region": "WINNIPEG",
-      "latitude": 49.965306,
-      "longitude": -97.189092,
-      "hideLocation": false,
-      "phone": "(431) 276-6159",
-      "email": null,
-      "website": null,
-      "sourceLastModified": "2026-12-07T12:37:40.9609941",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 3
-      }
-    },
-    {
       "sourceId": "101817",
       "displayName": "Lydia and Martin Mulimbwa- Kasongo",
       "facilityType": "HOME",
@@ -8716,106 +7491,6 @@
       }
     },
     {
-      "sourceId": "102878",
-      "displayName": "Machray Day Nursery -Bison Run",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Non Funded",
-      "address": "60 Frontier Trail",
-      "city": "Winnipeg",
-      "postalCode": "R3Y 1M7",
-      "neighbourhood": "WEST FORT GARRY INDUSTRIAL",
-      "region": "WINNIPEG",
-      "latitude": 49.895422,
-      "longitude": -97.138515,
-      "hideLocation": false,
-      "phone": null,
-      "email": "machray@shaw.ca",
-      "website": null,
-      "sourceLastModified": "2026-12-08T00:08:02.472511",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "100547",
-      "displayName": "Machray Day Nursery Inc, School Age",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "460 Andrews Street",
-      "city": "Winnipeg",
-      "postalCode": "R2W 4Y1",
-      "neighbourhood": "ST. JOHN'S",
-      "region": "WINNIPEG",
-      "latitude": 49.926708,
-      "longitude": -97.138657,
-      "hideLocation": false,
-      "phone": null,
-      "email": "machray@shaw.ca",
-      "website": null,
-      "sourceLastModified": "2026-12-08T00:08:22.9863704",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 15
-      }
-    },
-    {
-      "sourceId": "1033",
-      "displayName": "Machray Day Nursery Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "491 Salter Street",
-      "city": "Winnipeg",
-      "postalCode": "R2W 4M4",
-      "neighbourhood": "ST. JOHN'S",
-      "region": "WINNIPEG",
-      "latitude": 49.925087,
-      "longitude": -97.132905,
-      "hideLocation": false,
-      "phone": null,
-      "email": "machray@shaw.ca",
-      "website": null,
-      "sourceLastModified": "2026-12-08T00:07:52.0863951",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "101381",
-      "displayName": "Machray Day Nursery Machray School Site",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "140-320 Mountain Avenue",
-      "city": "Winnipeg",
-      "postalCode": "R2W 1K1",
-      "neighbourhood": "WILLIAM WHYTE",
-      "region": "WINNIPEG",
-      "latitude": 49.920304,
-      "longitude": -97.131825,
-      "hideLocation": false,
-      "phone": null,
-      "email": "machray@shaw.ca",
-      "website": null,
-      "sourceLastModified": "2026-12-08T00:08:13.6249336",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 5
-      }
-    },
-    {
       "sourceId": "101696",
       "displayName": "Making Roots Montessori Centre Inc.",
       "facilityType": "CENTRE",
@@ -8837,31 +7512,6 @@
         "infant": 0,
         "nursery": 0,
         "preschool": 4,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "100903",
-      "displayName": "Makoonsag Intergenerational Children's Centre",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "527 Selkirk Avenue",
-      "city": "Winnipeg",
-      "postalCode": "R2W 2M6",
-      "neighbourhood": "WILLIAM WHYTE",
-      "region": "WINNIPEG",
-      "latitude": 49.916201,
-      "longitude": -97.145898,
-      "hideLocation": false,
-      "phone": "(204) 415-5328",
-      "email": "karen@makoonsag.ca",
-      "website": null,
-      "sourceLastModified": "2026-12-08T16:59:07.6590769",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
         "schoolAge": 0
       }
     },
@@ -9141,31 +7791,6 @@
       }
     },
     {
-      "sourceId": "102041",
-      "displayName": "Marichu Roces",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "644 Polson Avenue (Ave)",
-      "city": "Winnipeg",
-      "postalCode": "R2W 0P3",
-      "neighbourhood": "INKSTER - FARADAY",
-      "region": "WINNIPEG",
-      "latitude": 49.932095,
-      "longitude": -97.142959,
-      "hideLocation": false,
-      "phone": "(204) 479-8026",
-      "email": null,
-      "website": null,
-      "sourceLastModified": "2026-12-07T12:17:16.8668935",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 1
-      }
-    },
-    {
       "sourceId": "7241",
       "displayName": "Marirosa Castellon",
       "facilityType": "HOME",
@@ -9241,56 +7866,6 @@
       }
     },
     {
-      "sourceId": "102357",
-      "displayName": "Marvie Layugan",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "79  Mankato Crescent",
-      "city": "Winnipeg",
-      "postalCode": "R2P 0S5",
-      "neighbourhood": "THE MAPLES",
-      "region": "WINNIPEG",
-      "latitude": 49.955714,
-      "longitude": -97.168052,
-      "hideLocation": false,
-      "phone": null,
-      "email": "marvielayugan@yahoo.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T12:36:01.1917312",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "102496",
-      "displayName": "Mary Grace's Family Child Care",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "235 Stan Bailie Drive",
-      "city": "Winnipeg",
-      "postalCode": "R3Y 0R7",
-      "neighbourhood": "WAVERLEY WEST",
-      "region": "WINNIPEG",
-      "latitude": 49.773031,
-      "longitude": -97.183574,
-      "hideLocation": false,
-      "phone": "(204) 557-9056",
-      "email": null,
-      "website": null,
-      "sourceLastModified": "2026-12-07T11:23:28.6063409",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "1275",
       "displayName": "Mary Kardash Child Care Centre Inc.",
       "facilityType": "CENTRE",
@@ -9338,31 +7913,6 @@
         "nursery": 0,
         "preschool": 1,
         "schoolAge": 1
-      }
-    },
-    {
-      "sourceId": "102936",
-      "displayName": "Mauricia Delmo Aco",
-      "facilityType": "HOME",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "11 Cherryhill Road",
-      "city": "Winnipeg",
-      "postalCode": "R2V 2L1",
-      "neighbourhood": "GARDEN CITY",
-      "region": "WINNIPEG",
-      "latitude": null,
-      "longitude": null,
-      "hideLocation": false,
-      "phone": "(431) 556-0628",
-      "email": "znergypeepswpg@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T12:45:34.3202334",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 2
       }
     },
     {
@@ -9416,31 +7966,6 @@
       }
     },
     {
-      "sourceId": "1240",
-      "displayName": "Meadows West Kids Kare Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "166  Garton Avenue",
-      "city": "Winnipeg",
-      "postalCode": "R2R 2R7",
-      "neighbourhood": "INKSTER GARDENS",
-      "region": "WINNIPEG",
-      "latitude": 49.94976,
-      "longitude": -97.20016,
-      "hideLocation": false,
-      "phone": "(204) 694-0253",
-      "email": "mwkk@mymts.net",
-      "website": null,
-      "sourceLastModified": "2026-11-25T19:34:14.4870163",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "103000",
       "displayName": "Meaningful Impact Family Daycare",
       "facilityType": "HOME",
@@ -9488,56 +8013,6 @@
         "nursery": 0,
         "preschool": 0,
         "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "102798",
-      "displayName": "Melanie Power",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Non Funded",
-      "address": "31 Glenacres Crescent",
-      "city": "Winnipeg",
-      "postalCode": "R3T 5R7",
-      "neighbourhood": "RICHMOND WEST",
-      "region": "WINNIPEG",
-      "latitude": 49.779413,
-      "longitude": -97.170926,
-      "hideLocation": false,
-      "phone": null,
-      "email": "melpower6@icloud.com",
-      "website": null,
-      "sourceLastModified": "2026-09-14T17:25:51.5951051",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 1,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "103040",
-      "displayName": "Melinda  Pascual",
-      "facilityType": "HOME",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "291 Bitterfield Drive",
-      "city": "Winnipeg",
-      "postalCode": "R2P 1T4",
-      "neighbourhood": "AMBER TRAILS",
-      "region": "WINNIPEG",
-      "latitude": 49.97139,
-      "longitude": -97.183049,
-      "hideLocation": false,
-      "phone": "(204) 887-4866",
-      "email": null,
-      "website": null,
-      "sourceLastModified": "2026-12-07T11:10:23.9342688",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 1,
-        "schoolAge": 1
       }
     },
     {
@@ -9736,31 +8211,6 @@
       "vacancies": {
         "infant": 0,
         "nursery": 8,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "100559",
-      "displayName": "Monique Durand-Gagnon",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Non Funded",
-      "address": "3 Gabrielle Roy Place",
-      "city": "Winnipeg",
-      "postalCode": "R2H 3H7",
-      "neighbourhood": "NORTH ST. BONIFACE",
-      "region": "WINNIPEG",
-      "latitude": 49.896841,
-      "longitude": -97.120782,
-      "hideLocation": false,
-      "phone": null,
-      "email": "thesoccerdance@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T12:52:19.975641",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
         "preschool": 0,
         "schoolAge": 0
       }
@@ -10016,156 +8466,6 @@
       }
     },
     {
-      "sourceId": "102591",
-      "displayName": "Mulemu Vivian Bodunrin",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "Bridgewater Lakes 180 Bellflower  Road",
-      "city": "Winnipeg",
-      "postalCode": "R3Y 0H9",
-      "neighbourhood": "WAVERLEY WEST",
-      "region": "WINNIPEG",
-      "latitude": 49.794491,
-      "longitude": -97.20268,
-      "hideLocation": false,
-      "phone": "(204) 881-1045",
-      "email": null,
-      "website": null,
-      "sourceLastModified": "2026-12-07T16:24:45.1965261",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "102725",
-      "displayName": "Munroe Early Childhood Education Centre - Grosvenor School Site",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "1045 Grosvenor Avenue",
-      "city": "Winnipeg",
-      "postalCode": "R2M 0M9",
-      "neighbourhood": "CRESCENTWOOD",
-      "region": "WINNIPEG",
-      "latitude": 49.869329,
-      "longitude": -97.168039,
-      "hideLocation": false,
-      "phone": null,
-      "email": "melanie.munroesa@gmail.com",
-      "website": "https://www.munroesa.ca/",
-      "sourceLastModified": "2026-12-07T14:02:36.2133356",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 3
-      }
-    },
-    {
-      "sourceId": "9027",
-      "displayName": "Munroe Early Childhood Education Centre Inc. - School Age",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "361 Kent Road",
-      "city": "Winnipeg",
-      "postalCode": "R2L 1X9",
-      "neighbourhood": "EAST ELMWOOD",
-      "region": "WINNIPEG",
-      "latitude": 49.904307,
-      "longitude": -97.081482,
-      "hideLocation": false,
-      "phone": null,
-      "email": "melanie.munroesa@gmail.com",
-      "website": "https://www.munroesa.ca/",
-      "sourceLastModified": "2026-12-07T14:02:23.8707795",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "9743",
-      "displayName": "Munroe Early Childhood Education Centre Inc. - School Age - George V",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "255 Grey Street",
-      "city": "Winnipeg",
-      "postalCode": "R2L 1V6",
-      "neighbourhood": "TALBOT - GREY",
-      "region": "WINNIPEG",
-      "latitude": 49.907238,
-      "longitude": -97.09222,
-      "hideLocation": false,
-      "phone": null,
-      "email": "melanie.munroesa@gmail.com",
-      "website": "https://www.munroesa.ca/",
-      "sourceLastModified": "2026-12-07T14:02:09.5251032",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "100404",
-      "displayName": "Munroe Early Childhood Education Centre Inc.- Polson",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "491  Munroe Avenue",
-      "city": "Winnipeg",
-      "postalCode": "R2K 1H5",
-      "neighbourhood": "TALBOT - GREY",
-      "region": "WINNIPEG",
-      "latitude": 49.916975,
-      "longitude": -97.095075,
-      "hideLocation": false,
-      "phone": null,
-      "email": "melanie.munroesa@gmail.com",
-      "website": "https://munroesa.childcare.link",
-      "sourceLastModified": "2026-12-07T14:02:51.4195154",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "100639",
-      "displayName": "Myrna Dobson",
-      "facilityType": "HOME",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "63 Eglinton Crescent",
-      "city": "Winnipeg",
-      "postalCode": "R3Y 1E5",
-      "neighbourhood": "WHYTE RIDGE",
-      "region": "WINNIPEG",
-      "latitude": 49.812183,
-      "longitude": -97.20545,
-      "hideLocation": false,
-      "phone": "(204) 488-2008",
-      "email": "myrnadobson@hotmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T13:51:29.6676618",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "9018",
       "displayName": "Nadine Sargent",
       "facilityType": "HOME",
@@ -10208,31 +8508,6 @@
       "email": "nancydianhardy@gmail.com",
       "website": null,
       "sourceLastModified": "2026-10-26T11:21:44.7955951",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "102475",
-      "displayName": "Naomi's Day Home",
-      "facilityType": "HOME",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "180 Rose Hill Way",
-      "city": "Winnipeg",
-      "postalCode": "R2R 1Z2",
-      "neighbourhood": "INKSTER GARDENS",
-      "region": "WINNIPEG",
-      "latitude": 49.948338,
-      "longitude": -97.198607,
-      "hideLocation": false,
-      "phone": "(204) 806-6427",
-      "email": "naomi.brisebois@outlook.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T12:31:09.6508262",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -10308,31 +8583,6 @@
       "email": "marijopatolot09@gmail.com",
       "website": null,
       "sourceLastModified": "2026-09-15T14:26:32.6424",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "101512",
-      "displayName": "Neetu Singh",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "37 William Tweed Terrace",
-      "city": "Winnipeg",
-      "postalCode": "R3W 0P2",
-      "neighbourhood": "REGENT",
-      "region": "WINNIPEG",
-      "latitude": 49.881933,
-      "longitude": -97.0721,
-      "hideLocation": false,
-      "phone": null,
-      "email": "muskaan992@ymail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T18:21:43.5844951",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -10562,31 +8812,6 @@
         "infant": 0,
         "nursery": 0,
         "preschool": 1,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "2025",
-      "displayName": "Norwood Nursery School and Day Care Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "87  Walmer Street",
-      "city": "Winnipeg",
-      "postalCode": "R2H 3H4",
-      "neighbourhood": "NORWOOD WEST",
-      "region": "WINNIPEG",
-      "latitude": 49.878765,
-      "longitude": -97.126889,
-      "hideLocation": false,
-      "phone": null,
-      "email": "info@norwoodnursery.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T13:02:45.9035378",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
         "schoolAge": 0
       }
     },
@@ -11016,31 +9241,6 @@
       }
     },
     {
-      "sourceId": "9361",
-      "displayName": "On The Move Inc. - JB Mitchell Site",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "1720  John Brebeuf Place",
-      "city": "Winnipeg",
-      "postalCode": "R3N 0M9",
-      "neighbourhood": "J.B. MITCHELL",
-      "region": "WINNIPEG",
-      "latitude": 49.860504,
-      "longitude": -97.198897,
-      "hideLocation": false,
-      "phone": null,
-      "email": "Otminc@mts.net",
-      "website": null,
-      "sourceLastModified": "2026-07-20T11:43:37.478419",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "101601",
       "displayName": "Once upon a Day Care",
       "facilityType": "HOME",
@@ -11116,31 +9316,6 @@
       }
     },
     {
-      "sourceId": "9348",
-      "displayName": "Pahamper U Home Daycare",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "258  Raquette Street",
-      "city": "Winnipeg",
-      "postalCode": "R3K 1N6",
-      "neighbourhood": "WESTWOOD",
-      "region": "WINNIPEG",
-      "latitude": 49.875566,
-      "longitude": -97.305474,
-      "hideLocation": false,
-      "phone": "(204) 996-4912",
-      "email": "tammyham@shaw.ca",
-      "website": null,
-      "sourceLastModified": "2026-12-07T12:53:04.5901204",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "102859",
       "displayName": "Palwinder Kaur",
       "facilityType": "HOME",
@@ -11163,31 +9338,6 @@
         "nursery": 0,
         "preschool": 0,
         "schoolAge": 1
-      }
-    },
-    {
-      "sourceId": "1263",
-      "displayName": "Panda Bear Day Care Co-op Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "53  Speers Road",
-      "city": "Winnipeg",
-      "postalCode": "R2J 1M2",
-      "neighbourhood": "MAGINOT",
-      "region": "WINNIPEG",
-      "latitude": 49.872633,
-      "longitude": -97.077281,
-      "hideLocation": false,
-      "phone": null,
-      "email": "pbdc53@gmail.com",
-      "website": "https://pandabearwpg.ca/",
-      "sourceLastModified": "2026-12-07T11:13:14.8925996",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
       }
     },
     {
@@ -11313,56 +9463,6 @@
         "nursery": 0,
         "preschool": 0,
         "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "102860",
-      "displayName": "Peichen Chen",
-      "facilityType": "HOME",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "109 Springwater Road",
-      "city": "Winnipeg",
-      "postalCode": "R3Y 0P3",
-      "neighbourhood": "WAVERLEY WEST",
-      "region": "WINNIPEG",
-      "latitude": null,
-      "longitude": null,
-      "hideLocation": false,
-      "phone": null,
-      "email": "chencpc@outlook.com",
-      "website": null,
-      "sourceLastModified": "2026-11-16T14:24:16.0933788",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 2
-      }
-    },
-    {
-      "sourceId": "9257",
-      "displayName": "Pinkham Day Care Inc. (Ross Avenue)",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "759 Ross Avenue",
-      "city": "Winnipeg",
-      "postalCode": "R3E 1C5",
-      "neighbourhood": "WEST ALEXANDER",
-      "region": "WINNIPEG",
-      "latitude": 49.907528,
-      "longitude": -97.158735,
-      "hideLocation": false,
-      "phone": "(204) 774-3754",
-      "email": "dmilberg_@hotmail.com",
-      "website": null,
-      "sourceLastModified": "2026-09-14T12:51:25.7501841",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 3
       }
     },
     {
@@ -11508,31 +9608,6 @@
       "email": "admin@prairiecc.com",
       "website": null,
       "sourceLastModified": "2026-12-07T15:25:09.1248298",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "101973",
-      "displayName": "Prairie Montessori",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Non Funded",
-      "address": "580 Dale Boulevard",
-      "city": "Winnipeg",
-      "postalCode": "R3R 1P8",
-      "neighbourhood": "WESTDALE",
-      "region": "WINNIPEG",
-      "latitude": 49.860424,
-      "longitude": -97.315122,
-      "hideLocation": false,
-      "phone": "(431) 777-6506",
-      "email": null,
-      "website": null,
-      "sourceLastModified": "2026-12-07T13:00:54.8293836",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -11708,31 +9783,6 @@
       "email": "shenry37@rrc.ca",
       "website": "https://www.rrcearlychildhoodcentre.com",
       "sourceLastModified": "2026-12-08T14:51:23.2968056",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "100624",
-      "displayName": "Radisson School Before and After Program Inc",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "1105  Winona Street",
-      "city": "Winnipeg",
-      "postalCode": "R2C 2P9",
-      "neighbourhood": "RADISSON",
-      "region": "WINNIPEG",
-      "latitude": 49.902981,
-      "longitude": -97.008692,
-      "hideLocation": false,
-      "phone": null,
-      "email": "radissonchildcare@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T12:27:09.5678222",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -12016,56 +10066,6 @@
       }
     },
     {
-      "sourceId": "3023",
-      "displayName": "Razor Back BLAST Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "200 McIvor Avenue",
-      "city": "Winnipeg",
-      "postalCode": "R2G 0Z8",
-      "neighbourhood": "RIVER EAST",
-      "region": "WINNIPEG",
-      "latitude": 49.952851,
-      "longitude": -97.074526,
-      "hideLocation": false,
-      "phone": "(204) 668-8648",
-      "email": "melanie@razorbackblasts.com",
-      "website": "http://www.razorbackblasts.com",
-      "sourceLastModified": "2026-12-07T12:43:58.3169934",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "102685",
-      "displayName": "Red Butterfly Family Child Care",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "1394 Elgin Avenue W",
-      "city": "Winnipeg",
-      "postalCode": "R3E 1B6",
-      "neighbourhood": "WESTON",
-      "region": "WINNIPEG",
-      "latitude": 49.91453,
-      "longitude": -97.184767,
-      "hideLocation": false,
-      "phone": null,
-      "email": "abegail.calderon@yahoo.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T13:27:22.6116325",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "2016",
       "displayName": "Richmond Kings Nursery School Inc.",
       "facilityType": "NURSERY",
@@ -12311,56 +10311,6 @@
       "vacancies": {
         "infant": 0,
         "nursery": 2,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "103294",
-      "displayName": "River Heights Child Care",
-      "facilityType": "CENTRE",
-      "businessType": "For-Profit",
-      "fundingType": "Non Funded",
-      "address": "333 Wilton Street",
-      "city": "Winnipeg",
-      "postalCode": "R3M 3B7",
-      "neighbourhood": "ROCKWOOD",
-      "region": "WINNIPEG",
-      "latitude": 49.86132,
-      "longitude": -97.163599,
-      "hideLocation": false,
-      "phone": "(204) 306-8778",
-      "email": "director@riverheightschildcare.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T13:14:29.1610554",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 12,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "103195",
-      "displayName": "River Park Play Place",
-      "facilityType": "HOME",
-      "businessType": "Non-Profit",
-      "fundingType": "Non Funded",
-      "address": "3 Fulton Street",
-      "city": "Winnipeg",
-      "postalCode": "R2N 3Y4",
-      "neighbourhood": "DAKOTA CROSSING",
-      "region": "WINNIPEG",
-      "latitude": 49.816212,
-      "longitude": -97.081594,
-      "hideLocation": false,
-      "phone": null,
-      "email": "navdeepghattora@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-11-30T13:08:01.4044805",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
         "preschool": 0,
         "schoolAge": 0
       }
@@ -12816,31 +10766,6 @@
       }
     },
     {
-      "sourceId": "1231",
-      "displayName": "Shaughnessy Park Daycare Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "1641 Manitoba Avenue",
-      "city": "Winnipeg",
-      "postalCode": "R2X 0M3",
-      "neighbourhood": "BURROWS - KEEWATIN",
-      "region": "WINNIPEG",
-      "latitude": 49.932636,
-      "longitude": -97.191141,
-      "hideLocation": false,
-      "phone": "(204) 582-5342",
-      "email": "shaughnessydc@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-11-30T11:56:20.3106165",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "102826",
       "displayName": "Sheila Marie Villacorta",
       "facilityType": "HOME",
@@ -12941,31 +10866,6 @@
       }
     },
     {
-      "sourceId": "9600",
-      "displayName": "Shirley Arbeau",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "47  Pike Crescent",
-      "city": "Winnipeg",
-      "postalCode": "R2K 3C1",
-      "neighbourhood": "MUNROE EAST",
-      "region": "WINNIPEG",
-      "latitude": 49.905709,
-      "longitude": -97.075956,
-      "hideLocation": false,
-      "phone": "(204) 421-5369",
-      "email": "shea46@shaw.ca",
-      "website": null,
-      "sourceLastModified": "2026-12-07T11:53:20.8652371",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 2
-      }
-    },
-    {
       "sourceId": "1257",
       "displayName": "Sister Macnamara Preschool and Infant Daycare Inc.",
       "facilityType": "CENTRE",
@@ -13033,31 +10933,6 @@
       "email": "scholars@mymts.net",
       "website": null,
       "sourceLastModified": "2026-07-21T11:33:03.9850938",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "101999",
-      "displayName": "Smita Sharma",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "9 Sage Wood Avenue",
-      "city": "Winnipeg",
-      "postalCode": "R2G 2W8",
-      "neighbourhood": "RIVER EAST",
-      "region": "WINNIPEG",
-      "latitude": 49.937304,
-      "longitude": -97.049996,
-      "hideLocation": false,
-      "phone": null,
-      "email": "saraswatsmi@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T12:37:05.4968644",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -13641,56 +11516,6 @@
       }
     },
     {
-      "sourceId": "101092",
-      "displayName": "St. Matthews Kids Korner Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "669 St. Matthews Avenue",
-      "city": "Winnipeg",
-      "postalCode": "R3G 0G9",
-      "neighbourhood": "ST. MATTHEWS",
-      "region": "WINNIPEG",
-      "latitude": 49.889999,
-      "longitude": -97.163504,
-      "hideLocation": false,
-      "phone": null,
-      "email": "sitesupervisor669@stmkidskorner.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T13:30:04.2694925",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "9654",
-      "displayName": "St. Maurice Day Care Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "1619 Pembina Highway",
-      "city": "Winnipeg",
-      "postalCode": "R3T 3Y6",
-      "neighbourhood": "MAYBANK",
-      "region": "WINNIPEG",
-      "latitude": 49.831358,
-      "longitude": -97.151691,
-      "hideLocation": false,
-      "phone": null,
-      "email": "daycare@stmaurice.mb.ca",
-      "website": "http://stmauricedaycare.ca",
-      "sourceLastModified": "2026-12-07T19:56:15.8845946",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "100042",
       "displayName": "St. Maurice School Age Centre",
       "facilityType": "CENTRE",
@@ -13708,31 +11533,6 @@
       "email": "schage@stmaurice.mb.ca",
       "website": null,
       "sourceLastModified": "2026-09-28T11:08:47.3434874",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "1160",
-      "displayName": "St. Norbert Children's Centre Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "3448 Pembina Highway",
-      "city": "Winnipeg",
-      "postalCode": "R3V 1A1",
-      "neighbourhood": "ST. NORBERT",
-      "region": "WINNIPEG",
-      "latitude": 49.768794,
-      "longitude": -97.155455,
-      "hideLocation": false,
-      "phone": "(204) 261-4114",
-      "email": null,
-      "website": null,
-      "sourceLastModified": "2026-12-07T14:46:32.8926581",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -13783,31 +11583,6 @@
       "email": "shahla1229@gmail.com",
       "website": "https://www.stnorbertdaycare.com",
       "sourceLastModified": "2026-12-07T12:18:47.1761753",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "3092",
-      "displayName": "Stanley Knowles Children's Centre Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "27,29-2424  King Edward Street",
-      "city": "Winnipeg",
-      "postalCode": "R2R 2R2",
-      "neighbourhood": "TYNDALL PARK",
-      "region": "WINNIPEG",
-      "latitude": 49.944931,
-      "longitude": -97.20754,
-      "hideLocation": false,
-      "phone": "(204) 694-0855",
-      "email": "brozybowski@skcc.ca",
-      "website": "https://skcc.ca/",
-      "sourceLastModified": "2026-11-16T13:24:38.9701796",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -13891,31 +11666,6 @@
       }
     },
     {
-      "sourceId": "1024",
-      "displayName": "Stars of Promise Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "114-1100  Concordia Avenue",
-      "city": "Winnipeg",
-      "postalCode": "R2K 4B8",
-      "neighbourhood": "MUNROE EAST",
-      "region": "WINNIPEG",
-      "latitude": 49.911506,
-      "longitude": -97.06206,
-      "hideLocation": false,
-      "phone": null,
-      "email": "starsofpromise@yahoo.com",
-      "website": "https://starsofpromise.childcare.link",
-      "sourceLastModified": "2026-12-07T12:28:05.3698125",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "102574",
       "displayName": "Stay and Play on the Crescent",
       "facilityType": "HOME",
@@ -13963,56 +11713,6 @@
         "nursery": 0,
         "preschool": 0,
         "schoolAge": 1
-      }
-    },
-    {
-      "sourceId": "1247",
-      "displayName": "Story Book Day Care Centre Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "131 Sanford Fleming Road",
-      "city": "Winnipeg",
-      "postalCode": "R2C 5B8",
-      "neighbourhood": "MEADOWS",
-      "region": "WINNIPEG",
-      "latitude": 49.907967,
-      "longitude": -97.019418,
-      "hideLocation": false,
-      "phone": null,
-      "email": "sbdc@storybookdaycare.ca",
-      "website": null,
-      "sourceLastModified": "2026-12-07T12:20:39.727251",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "3106",
-      "displayName": "Story Book School Age Program",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "115 Sanford Fleming Road",
-      "city": "Winnipeg",
-      "postalCode": "R2C 2Z9",
-      "neighbourhood": "MEADOWS",
-      "region": "WINNIPEG",
-      "latitude": 49.906875,
-      "longitude": -97.018288,
-      "hideLocation": false,
-      "phone": null,
-      "email": "sbdc@storybookdaycare.ca",
-      "website": null,
-      "sourceLastModified": "2026-12-07T12:20:53.2029351",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
       }
     },
     {
@@ -14216,31 +11916,6 @@
       }
     },
     {
-      "sourceId": "102836",
-      "displayName": "Sunrise Sunset -Munroe",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Non Funded",
-      "address": "700 Munroe Avenue",
-      "city": "Winnipeg",
-      "postalCode": "R2K 1J2",
-      "neighbourhood": "WEST ELMWOOD",
-      "region": "WINNIPEG",
-      "latitude": 49.913025,
-      "longitude": -97.084249,
-      "hideLocation": false,
-      "phone": null,
-      "email": "sunrisesunsetchildcare@shaw.ca",
-      "website": null,
-      "sourceLastModified": "2026-11-16T13:33:00.3507263",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 2
-      }
-    },
-    {
       "sourceId": "80204",
       "displayName": "Sunrise Sunset ChildCare Inc",
       "facilityType": "CENTRE",
@@ -14416,31 +12091,6 @@
       }
     },
     {
-      "sourceId": "103038",
-      "displayName": "Tanveer Dhillon",
-      "facilityType": "HOME",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "223 Garden Park Drive",
-      "city": "Winnipeg",
-      "postalCode": "R2V 4V4",
-      "neighbourhood": "KILDONAN",
-      "region": "WINNIPEG",
-      "latitude": 49.956097,
-      "longitude": -97.14008,
-      "hideLocation": false,
-      "phone": null,
-      "email": "tdhillon101@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T12:43:39.75513",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "102852",
       "displayName": "Teacher Nanay's Home Daycare",
       "facilityType": "HOME",
@@ -14512,31 +12162,6 @@
         "infant": 0,
         "nursery": 0,
         "preschool": 2,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "101053",
-      "displayName": "The Carpenter's Montessori School Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "For-Profit",
-      "fundingType": "Non Funded",
-      "address": "300 - 400  Fort Whyte Way",
-      "city": "Winnipeg",
-      "postalCode": "R4G 0B1",
-      "neighbourhood": "MACDONALD",
-      "region": "CENTRAL",
-      "latitude": 49.81055,
-      "longitude": -97.23288,
-      "hideLocation": false,
-      "phone": null,
-      "email": "carpmonte@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T12:09:53.4277667",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 20,
         "schoolAge": 0
       }
     },
@@ -14866,31 +12491,6 @@
       }
     },
     {
-      "sourceId": "103130",
-      "displayName": "UGDC Family Child Care",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Non Funded",
-      "address": "990 Minto Street",
-      "city": "Winnipeg",
-      "postalCode": "R3G 2R8",
-      "neighbourhood": "SARGENT PARK",
-      "region": "WINNIPEG",
-      "latitude": 49.896949,
-      "longitude": -97.18002,
-      "hideLocation": false,
-      "phone": "(204) 229-2026",
-      "email": null,
-      "website": null,
-      "sourceLastModified": "2026-12-07T18:57:46.2793777",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 3
-      }
-    },
-    {
       "sourceId": "1060",
       "displayName": "Universal Day Care Centre Inc.",
       "facilityType": "CENTRE",
@@ -14916,31 +12516,6 @@
       }
     },
     {
-      "sourceId": "1061",
-      "displayName": "Univillage Preschool and Infant Centre Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "100-99 Dalhousie Drive",
-      "city": "Winnipeg",
-      "postalCode": "R3T 2M2",
-      "neighbourhood": "MONTCALM",
-      "region": "WINNIPEG",
-      "latitude": 49.796628,
-      "longitude": -97.152039,
-      "hideLocation": false,
-      "phone": "(204) 953-2240",
-      "email": "office@univillagecentre.ca",
-      "website": "https://www.univillagecentre.ca/",
-      "sourceLastModified": "2026-12-07T13:36:10.4532126",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "3028",
       "displayName": "Valley Gardens N.A.S.P.",
       "facilityType": "CENTRE",
@@ -14958,31 +12533,6 @@
       "email": "goodkids@mymts.net",
       "website": null,
       "sourceLastModified": "2026-07-20T13:40:05.6917678",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "2028",
-      "displayName": "Valley Gardens Play School Inc.",
-      "facilityType": "NURSERY",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "18 C-166  Antrim Road",
-      "city": "Winnipeg",
-      "postalCode": "R2K 3L2",
-      "neighbourhood": "VALLEY GARDENS",
-      "region": "WINNIPEG",
-      "latitude": 49.919676,
-      "longitude": -97.068244,
-      "hideLocation": false,
-      "phone": null,
-      "email": "play_school@shaw.ca",
-      "website": "http://www.valleygardensplayschool.ca",
-      "sourceLastModified": "2026-12-07T13:49:26.2992999",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -15033,31 +12583,6 @@
       "email": "vvnursery@mymts.net",
       "website": null,
       "sourceLastModified": "2024-06-17T14:26:28.6969969",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "3029",
-      "displayName": "Victor Mager Lunch & After School Program Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "81 Beliveau Road",
-      "city": "Winnipeg",
-      "postalCode": "R2M 1S6",
-      "neighbourhood": "WORTHINGTON",
-      "region": "WINNIPEG",
-      "latitude": 49.836155,
-      "longitude": -97.109763,
-      "hideLocation": false,
-      "phone": "(204) 256-3800",
-      "email": null,
-      "website": null,
-      "sourceLastModified": "2026-07-20T12:29:03.2402482",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -15316,31 +12841,6 @@
       }
     },
     {
-      "sourceId": "102177",
-      "displayName": "Waves Home Daycare",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "157 Riverbend Crescent",
-      "city": "Winnipeg",
-      "postalCode": "R3J 1K4",
-      "neighbourhood": "BRUCE PARK",
-      "region": "WINNIPEG",
-      "latitude": 49.878156,
-      "longitude": -97.207849,
-      "hideLocation": false,
-      "phone": null,
-      "email": "parawav32@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T15:46:24.9191791",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 1,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "102191",
       "displayName": "We Care Family Child Care",
       "facilityType": "HOME",
@@ -15411,31 +12911,6 @@
       "vacancies": {
         "infant": 0,
         "nursery": 12,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "3032",
-      "displayName": "Westgrove Children's Centre Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "50  Westgrove Way",
-      "city": "Winnipeg",
-      "postalCode": "R3R 1R7",
-      "neighbourhood": "WESTDALE",
-      "region": "WINNIPEG",
-      "latitude": 49.860573,
-      "longitude": -97.31584,
-      "hideLocation": false,
-      "phone": null,
-      "email": "westgrovechildrenscentre@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T13:16:44.810646",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
         "preschool": 0,
         "schoolAge": 0
       }

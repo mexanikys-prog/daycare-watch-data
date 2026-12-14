@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T02:31:18.864Z",
+  "generatedAt": "2026-12-14T13:45:43.924Z",
   "changes": [
     {
       "detectedAt": "2026-12-10T16:31:06.837Z",
@@ -36,15 +36,6 @@
       "oldValue": 1,
       "newValue": 0,
       "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-12-08T16:30:59.046Z",
-      "facilityId": "102843",
-      "facilityName": "Bairdmore Child Care",
-      "ageGroup": "schoolAge",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
     },
     {
       "detectedAt": "2026-12-08T12:30:59.658Z",
@@ -102,15 +93,6 @@
     },
     {
       "detectedAt": "2026-12-07T18:31:03.162Z",
-      "facilityId": "101512",
-      "facilityName": "Neetu Singh",
-      "ageGroup": "schoolAge",
-      "oldValue": 2,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-12-07T18:31:03.162Z",
       "facilityId": "3063",
       "facilityName": "Victoria Albert Day Care Inc.",
       "ageGroup": "schoolAge",
@@ -129,27 +111,9 @@
     },
     {
       "detectedAt": "2026-12-07T14:31:03.222Z",
-      "facilityId": "102717",
-      "facilityName": "Happy Bear Montessori",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-12-07T14:31:03.222Z",
       "facilityId": "102472",
       "facilityName": "Little Stars",
       "ageGroup": "schoolAge",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-12-07T14:31:03.222Z",
-      "facilityId": "102256",
-      "facilityName": "Loyda Lardizabal",
-      "ageGroup": "infant",
       "oldValue": 0,
       "newValue": 1,
       "changeType": "VACANCY_OPENED"
@@ -254,24 +218,6 @@
       "changeType": "VACANCY_DECREASED"
     },
     {
-      "detectedAt": "2026-12-01T02:30:38.125Z",
-      "facilityId": "102843",
-      "facilityName": "Bairdmore Child Care",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-12-01T02:30:38.125Z",
-      "facilityId": "102843",
-      "facilityName": "Bairdmore Child Care",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
       "detectedAt": "2026-11-30T22:30:39.950Z",
       "facilityId": "103296",
       "facilityName": "Little Sunshine Daycare",
@@ -345,33 +291,6 @@
     },
     {
       "detectedAt": "2026-11-30T14:31:11.570Z",
-      "facilityId": "102843",
-      "facilityName": "Bairdmore Child Care",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-11-30T14:31:11.570Z",
-      "facilityId": "102843",
-      "facilityName": "Bairdmore Child Care",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-11-30T14:31:11.570Z",
-      "facilityId": "102717",
-      "facilityName": "Happy Bear Montessori",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-11-30T14:31:11.570Z",
       "facilityId": "101061",
       "facilityName": "Ka Ni Kanichihk Daycare",
       "ageGroup": "infant",
@@ -434,37 +353,10 @@
       "changeType": "VACANCY_OPENED"
     },
     {
-      "detectedAt": "2026-11-30T12:31:08.900Z",
-      "facilityId": "103040",
-      "facilityName": "Melinda  Pascual",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-11-28T00:30:23.483Z",
-      "facilityId": "102865",
-      "facilityName": "Katungi Vikokolaki",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
       "detectedAt": "2026-11-28T00:30:23.483Z",
       "facilityId": "102680",
       "facilityName": "Patience Omokaro",
       "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-11-26T18:30:40.696Z",
-      "facilityId": "102843",
-      "facilityName": "Bairdmore Child Care",
-      "ageGroup": "preschool",
       "oldValue": 0,
       "newValue": 1,
       "changeType": "VACANCY_OPENED"
@@ -587,15 +479,6 @@
       "changeType": "VACANCY_DECREASED"
     },
     {
-      "detectedAt": "2026-11-23T20:30:46.925Z",
-      "facilityId": "101973",
-      "facilityName": "Prairie Montessori",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
       "detectedAt": "2026-11-23T18:30:48.229Z",
       "facilityId": "103286",
       "facilityName": "Richmond Montessori School - Dakota",
@@ -603,15 +486,6 @@
       "oldValue": 40,
       "newValue": 30,
       "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-11-23T18:30:48.229Z",
-      "facilityId": "103130",
-      "facilityName": "UGDC Family Child Care",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
     },
     {
       "detectedAt": "2026-11-23T16:30:47.756Z",
@@ -696,24 +570,6 @@
     },
     {
       "detectedAt": "2026-11-23T14:30:47.768Z",
-      "facilityId": "102717",
-      "facilityName": "Happy Bear Montessori",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-11-23T14:30:47.768Z",
-      "facilityId": "102717",
-      "facilityName": "Happy Bear Montessori",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-11-23T14:30:47.768Z",
       "facilityId": "101061",
       "facilityName": "Ka Ni Kanichihk Daycare",
       "ageGroup": "infant",
@@ -765,15 +621,6 @@
       "oldValue": 0,
       "newValue": 3,
       "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-11-23T14:30:47.768Z",
-      "facilityId": "103038",
-      "facilityName": "Tanveer Dhillon",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
     },
     {
       "detectedAt": "2026-11-23T12:30:47.105Z",
@@ -1056,15 +903,6 @@
     },
     {
       "detectedAt": "2026-11-16T12:30:37.899Z",
-      "facilityId": "100547",
-      "facilityName": "Machray Day Nursery Inc, School Age",
-      "ageGroup": "schoolAge",
-      "oldValue": 18,
-      "newValue": 15,
-      "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-11-16T12:30:37.899Z",
       "facilityId": "103101",
       "facilityName": "Precious Hand Family Home Childcare",
       "ageGroup": "infant",
@@ -1191,15 +1029,6 @@
     },
     {
       "detectedAt": "2026-11-09T14:30:22.361Z",
-      "facilityId": "103024",
-      "facilityName": "B&H Giant Family Child Care Home",
-      "ageGroup": "schoolAge",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-11-09T14:30:22.361Z",
       "facilityId": "100845",
       "facilityName": "Enoe Benjamin",
       "ageGroup": "schoolAge",
@@ -1272,30 +1101,12 @@
     },
     {
       "detectedAt": "2026-11-09T12:30:27.358Z",
-      "facilityId": "102936",
-      "facilityName": "Mauricia Delmo Aco",
-      "ageGroup": "schoolAge",
-      "oldValue": 1,
-      "newValue": 2,
-      "changeType": "VACANCY_INCREASED"
-    },
-    {
-      "detectedAt": "2026-11-09T12:30:27.358Z",
       "facilityId": "101345",
       "facilityName": "Milagros E Gatpayat",
       "ageGroup": "preschool",
       "oldValue": 0,
       "newValue": 1,
       "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-11-09T12:30:27.358Z",
-      "facilityId": "103195",
-      "facilityName": "River Park Play Place",
-      "ageGroup": "schoolAge",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
     },
     {
       "detectedAt": "2026-11-06T02:30:34.728Z",
@@ -1305,15 +1116,6 @@
       "oldValue": 1,
       "newValue": 0,
       "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-11-04T22:30:33.055Z",
-      "facilityId": "102865",
-      "facilityName": "Katungi Vikokolaki",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
     },
     {
       "detectedAt": "2026-11-04T00:30:36.896Z",
@@ -1389,15 +1191,6 @@
     },
     {
       "detectedAt": "2026-11-03T12:30:36.812Z",
-      "facilityId": "102988",
-      "facilityName": "Jimlet Abengoza",
-      "ageGroup": "schoolAge",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-11-03T12:30:36.812Z",
       "facilityId": "103192",
       "facilityName": "Lani De Lara",
       "ageGroup": "infant",
@@ -1413,15 +1206,6 @@
       "oldValue": 0,
       "newValue": 2,
       "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-11-03T00:30:43.651Z",
-      "facilityId": "103040",
-      "facilityName": "Melinda  Pascual",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
     },
     {
       "detectedAt": "2026-11-02T20:30:40.659Z",
@@ -1613,24 +1397,6 @@
       "changeType": "VACANCY_OPENED"
     },
     {
-      "detectedAt": "2026-10-26T22:31:14.698Z",
-      "facilityId": "103040",
-      "facilityName": "Melinda  Pascual",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-10-26T22:31:14.698Z",
-      "facilityId": "103040",
-      "facilityName": "Melinda  Pascual",
-      "ageGroup": "schoolAge",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
       "detectedAt": "2026-10-26T20:31:15.367Z",
       "facilityId": "103112",
       "facilityName": "Little Treasure Daycare",
@@ -1695,15 +1461,6 @@
     },
     {
       "detectedAt": "2026-10-26T14:31:16.772Z",
-      "facilityId": "102354",
-      "facilityName": "Garderie Chez Hope",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-10-26T14:31:16.772Z",
       "facilityId": "3128",
       "facilityName": "General Vanier Children's Center Inc.",
       "ageGroup": "preschool",
@@ -1713,38 +1470,11 @@
     },
     {
       "detectedAt": "2026-10-26T14:31:16.772Z",
-      "facilityId": "102163",
-      "facilityName": "Little Dragon Montessori",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-10-26T14:31:16.772Z",
       "facilityId": "9180",
       "facilityName": "Ma Mawi Wi Chi Itata Centre Inc. - Child Development Centre",
       "ageGroup": "infant",
       "oldValue": 0,
       "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-10-26T14:31:16.772Z",
-      "facilityId": "103195",
-      "facilityName": "River Park Play Place",
-      "ageGroup": "schoolAge",
-      "oldValue": 2,
-      "newValue": 1,
-      "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-10-26T14:31:16.772Z",
-      "facilityId": "102836",
-      "facilityName": "Sunrise Sunset -Munroe",
-      "ageGroup": "schoolAge",
-      "oldValue": 0,
-      "newValue": 2,
       "changeType": "VACANCY_OPENED"
     },
     {
@@ -1770,24 +1500,6 @@
       "facilityId": "103266",
       "facilityName": "Sunrise Sunset- Tudor",
       "ageGroup": "schoolAge",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-10-26T14:31:16.772Z",
-      "facilityId": "103038",
-      "facilityName": "Tanveer Dhillon",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-10-26T14:31:16.772Z",
-      "facilityId": "102177",
-      "facilityName": "Waves Home Daycare",
-      "ageGroup": "preschool",
       "oldValue": 0,
       "newValue": 1,
       "changeType": "VACANCY_OPENED"
@@ -1866,15 +1578,6 @@
     },
     {
       "detectedAt": "2026-10-20T12:30:32.725Z",
-      "facilityId": "103040",
-      "facilityName": "Melinda  Pascual",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-10-20T12:30:32.725Z",
       "facilityId": "102858",
       "facilityName": "Oluwakemi Adeyele",
       "ageGroup": "infant",
@@ -1890,15 +1593,6 @@
       "oldValue": 0,
       "newValue": 5,
       "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-10-19T22:30:31.819Z",
-      "facilityId": "102354",
-      "facilityName": "Garderie Chez Hope",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
     },
     {
       "detectedAt": "2026-10-19T20:30:29.894Z",
@@ -1937,28 +1631,10 @@
       "changeType": "VACANCY_DECREASED"
     },
     {
-      "detectedAt": "2026-10-19T14:30:47.487Z",
-      "facilityId": "103294",
-      "facilityName": "River Heights Child Care",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
       "detectedAt": "2026-10-19T12:30:29.155Z",
       "facilityId": "5830",
       "facilityName": "Adelle Kennedy",
       "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-10-19T12:30:29.155Z",
-      "facilityId": "1231",
-      "facilityName": "Shaughnessy Park Daycare Inc.",
-      "ageGroup": "preschool",
       "oldValue": 1,
       "newValue": 0,
       "changeType": "VACANCY_CLOSED"
@@ -2000,27 +1676,9 @@
       "changeType": "VACANCY_INCREASED"
     },
     {
-      "detectedAt": "2026-10-13T14:33:04.994Z",
-      "facilityId": "101512",
-      "facilityName": "Neetu Singh",
-      "ageGroup": "schoolAge",
-      "oldValue": 0,
-      "newValue": 2,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
       "detectedAt": "2026-10-13T12:34:31.001Z",
       "facilityId": "1189",
       "facilityName": "Learning and Growing Day Care Inc.",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-10-13T12:34:31.001Z",
-      "facilityId": "103038",
-      "facilityName": "Tanveer Dhillon",
       "ageGroup": "preschool",
       "oldValue": 1,
       "newValue": 0,
@@ -2079,15 +1737,6 @@
       "oldValue": 1,
       "newValue": 0,
       "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-10-08T14:30:59.072Z",
-      "facilityId": "103040",
-      "facilityName": "Melinda  Pascual",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
     },
     {
       "detectedAt": "2026-10-08T00:31:08.736Z",
@@ -2217,15 +1866,6 @@
     },
     {
       "detectedAt": "2026-10-05T14:31:35.219Z",
-      "facilityId": "102354",
-      "facilityName": "Garderie Chez Hope",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-10-05T14:31:35.219Z",
       "facilityId": "1189",
       "facilityName": "Learning and Growing Day Care Inc.",
       "ageGroup": "preschool",
@@ -2259,15 +1899,6 @@
       "oldValue": 6,
       "newValue": 10,
       "changeType": "VACANCY_INCREASED"
-    },
-    {
-      "detectedAt": "2026-10-05T14:31:35.219Z",
-      "facilityId": "102177",
-      "facilityName": "Waves Home Daycare",
-      "ageGroup": "preschool",
-      "oldValue": 2,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
     },
     {
       "detectedAt": "2026-10-05T12:31:11.282Z",
@@ -2304,24 +1935,6 @@
       "oldValue": 1,
       "newValue": 0,
       "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-10-05T12:31:11.282Z",
-      "facilityId": "102496",
-      "facilityName": "Mary Grace's Family Child Care",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-10-05T12:31:11.282Z",
-      "facilityId": "103038",
-      "facilityName": "Tanveer Dhillon",
-      "ageGroup": "preschool",
-      "oldValue": 2,
-      "newValue": 1,
-      "changeType": "VACANCY_DECREASED"
     },
     {
       "detectedAt": "2026-10-05T12:31:11.282Z",
@@ -2523,24 +2136,6 @@
     },
     {
       "detectedAt": "2026-09-28T16:31:16.446Z",
-      "facilityId": "102717",
-      "facilityName": "Happy Bear Montessori",
-      "ageGroup": "preschool",
-      "oldValue": 2,
-      "newValue": 1,
-      "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-09-28T16:31:16.446Z",
-      "facilityId": "102865",
-      "facilityName": "Katungi Vikokolaki",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-28T16:31:16.446Z",
       "facilityId": "102382",
       "facilityName": "Little Angels Home Daycare",
       "ageGroup": "preschool",
@@ -2583,51 +2178,6 @@
       "oldValue": 2,
       "newValue": 3,
       "changeType": "VACANCY_INCREASED"
-    },
-    {
-      "detectedAt": "2026-09-28T14:31:32.110Z",
-      "facilityId": "102163",
-      "facilityName": "Little Dragon Montessori",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-28T14:31:32.110Z",
-      "facilityId": "102163",
-      "facilityName": "Little Dragon Montessori",
-      "ageGroup": "preschool",
-      "oldValue": 2,
-      "newValue": 1,
-      "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-09-28T14:31:32.110Z",
-      "facilityId": "102496",
-      "facilityName": "Mary Grace's Family Child Care",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-28T14:31:32.110Z",
-      "facilityId": "103040",
-      "facilityName": "Melinda  Pascual",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-28T14:31:32.110Z",
-      "facilityId": "103040",
-      "facilityName": "Melinda  Pascual",
-      "ageGroup": "schoolAge",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
     },
     {
       "detectedAt": "2026-09-28T14:31:32.110Z",
@@ -2675,15 +2225,6 @@
       "changeType": "VACANCY_CLOSED"
     },
     {
-      "detectedAt": "2026-09-28T12:31:25.695Z",
-      "facilityId": "102177",
-      "facilityName": "Waves Home Daycare",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 2,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
       "detectedAt": "2026-09-25T18:31:22.307Z",
       "facilityId": "102248",
       "facilityName": "Moreno Family Child Care",
@@ -2697,15 +2238,6 @@
       "facilityId": "103118",
       "facilityName": "Rainbow Child Care Center Inc.",
       "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-24T13:54:24.210Z",
-      "facilityId": "102865",
-      "facilityName": "Katungi Vikokolaki",
-      "ageGroup": "infant",
       "oldValue": 0,
       "newValue": 1,
       "changeType": "VACANCY_OPENED"
@@ -2765,15 +2297,6 @@
       "changeType": "VACANCY_CLOSED"
     },
     {
-      "detectedAt": "2026-09-22T04:48:42.295Z",
-      "facilityId": "100547",
-      "facilityName": "Machray Day Nursery Inc, School Age",
-      "ageGroup": "schoolAge",
-      "oldValue": 8,
-      "newValue": 18,
-      "changeType": "VACANCY_INCREASED"
-    },
-    {
       "detectedAt": "2026-09-21T20:31:21.644Z",
       "facilityId": "2029",
       "facilityName": "Seven Oaks Sadok Inc.",
@@ -2799,15 +2322,6 @@
       "oldValue": 0,
       "newValue": 3,
       "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-21T18:12:30.870Z",
-      "facilityId": "102865",
-      "facilityName": "Katungi Vikokolaki",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
     },
     {
       "detectedAt": "2026-09-21T18:12:30.870Z",
@@ -2840,15 +2354,6 @@
       "detectedAt": "2026-09-21T16:02:52.974Z",
       "facilityId": "101941",
       "facilityName": "Alice Ando Goli",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-21T16:02:52.974Z",
-      "facilityId": "102843",
-      "facilityName": "Bairdmore Child Care",
       "ageGroup": "preschool",
       "oldValue": 1,
       "newValue": 0,
@@ -2892,15 +2397,6 @@
     },
     {
       "detectedAt": "2026-09-21T16:02:52.974Z",
-      "facilityId": "102865",
-      "facilityName": "Katungi Vikokolaki",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-21T16:02:52.974Z",
       "facilityId": "102841",
       "facilityName": "Kindheart Childcare",
       "ageGroup": "infant",
@@ -2916,15 +2412,6 @@
       "oldValue": 0,
       "newValue": 1,
       "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-21T16:02:52.974Z",
-      "facilityId": "102904",
-      "facilityName": "Little One's Learning Centre Inc.",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
     },
     {
       "detectedAt": "2026-09-21T16:02:52.974Z",
@@ -2969,24 +2456,6 @@
       "ageGroup": "preschool",
       "oldValue": 2,
       "newValue": 8,
-      "changeType": "VACANCY_INCREASED"
-    },
-    {
-      "detectedAt": "2026-09-21T16:02:52.974Z",
-      "facilityId": "103294",
-      "facilityName": "River Heights Child Care",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 12,
-      "changeType": "VACANCY_INCREASED"
-    },
-    {
-      "detectedAt": "2026-09-21T16:02:52.974Z",
-      "facilityId": "103195",
-      "facilityName": "River Park Play Place",
-      "ageGroup": "schoolAge",
-      "oldValue": 1,
-      "newValue": 2,
       "changeType": "VACANCY_INCREASED"
     },
     {
@@ -3135,24 +2604,6 @@
     },
     {
       "detectedAt": "2026-09-16T12:50:21.508Z",
-      "facilityId": "102865",
-      "facilityName": "Katungi Vikokolaki",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-16T12:50:21.508Z",
-      "facilityId": "102865",
-      "facilityName": "Katungi Vikokolaki",
-      "ageGroup": "schoolAge",
-      "oldValue": 1,
-      "newValue": 3,
-      "changeType": "VACANCY_INCREASED"
-    },
-    {
-      "detectedAt": "2026-09-16T12:50:21.508Z",
       "facilityId": "103121",
       "facilityName": "Little Star Child Care",
       "ageGroup": "schoolAge",
@@ -3195,483 +2646,6 @@
       "oldValue": 0,
       "newValue": 1,
       "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-15T00:38:40.660Z",
-      "facilityId": "103192",
-      "facilityName": "Lani De Lara",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-14T21:49:53.814Z",
-      "facilityId": "5808",
-      "facilityName": "Linda Ainley",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 2,
-      "changeType": "VACANCY_INCREASED"
-    },
-    {
-      "detectedAt": "2026-09-14T19:37:49.282Z",
-      "facilityId": "100249",
-      "facilityName": "Bairdmore Before and After School Program",
-      "ageGroup": "schoolAge",
-      "oldValue": 11,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-14T19:37:49.282Z",
-      "facilityId": "9318",
-      "facilityName": "Chancellor Before and After School Program",
-      "ageGroup": "schoolAge",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-14T19:37:49.282Z",
-      "facilityId": "102490",
-      "facilityName": "Duenas Family Daycare",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-14T19:37:49.282Z",
-      "facilityId": "102490",
-      "facilityName": "Duenas Family Daycare",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-14T19:37:49.282Z",
-      "facilityId": "102490",
-      "facilityName": "Duenas Family Daycare",
-      "ageGroup": "schoolAge",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-14T19:37:49.282Z",
-      "facilityId": "102836",
-      "facilityName": "Sunrise Sunset -Munroe",
-      "ageGroup": "schoolAge",
-      "oldValue": 6,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-14T19:37:49.282Z",
-      "facilityId": "80204",
-      "facilityName": "Sunrise Sunset ChildCare Inc",
-      "ageGroup": "nursery",
-      "oldValue": 3,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-14T19:37:49.282Z",
-      "facilityId": "102541",
-      "facilityName": "YMCA-YWCA of Winnipeg Linden Meadows",
-      "ageGroup": "schoolAge",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-14T18:05:07.728Z",
-      "facilityId": "2176",
-      "facilityName": "Angus McKay Nursery School Incorporated",
-      "ageGroup": "nursery",
-      "oldValue": 0,
-      "newValue": 10,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-14T18:05:07.728Z",
-      "facilityId": "3084",
-      "facilityName": "Central Park Child Care Inc.",
-      "ageGroup": "preschool",
-      "oldValue": 2,
-      "newValue": 1,
-      "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-09-14T18:05:07.728Z",
-      "facilityId": "102040",
-      "facilityName": "Corazon Family Home Child Care",
-      "ageGroup": "schoolAge",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-14T18:05:07.728Z",
-      "facilityId": "101879",
-      "facilityName": "Cynthia Ofori",
-      "ageGroup": "schoolAge",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-14T18:05:07.728Z",
-      "facilityId": "102793",
-      "facilityName": "Feliciana Cruz",
-      "ageGroup": "schoolAge",
-      "oldValue": 0,
-      "newValue": 2,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-14T18:05:07.728Z",
-      "facilityId": "102201",
-      "facilityName": "Grace's Place Child Care",
-      "ageGroup": "schoolAge",
-      "oldValue": 0,
-      "newValue": 3,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-14T18:05:07.728Z",
-      "facilityId": "102257",
-      "facilityName": "Happy Tots Home Day Care",
-      "ageGroup": "schoolAge",
-      "oldValue": 0,
-      "newValue": 2,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-14T18:05:07.728Z",
-      "facilityId": "5535",
-      "facilityName": "Jacqueline Childs",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-14T18:05:07.728Z",
-      "facilityId": "5535",
-      "facilityName": "Jacqueline Childs",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-14T18:05:07.728Z",
-      "facilityId": "102767",
-      "facilityName": "Le P'tit Paradis - Ages Scolaires",
-      "ageGroup": "schoolAge",
-      "oldValue": 2,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-14T18:05:07.728Z",
-      "facilityId": "102795",
-      "facilityName": "Lee Home Daycare",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-14T18:05:07.728Z",
-      "facilityId": "102795",
-      "facilityName": "Lee Home Daycare",
-      "ageGroup": "schoolAge",
-      "oldValue": 3,
-      "newValue": 1,
-      "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-09-14T18:05:07.728Z",
-      "facilityId": "101896",
-      "facilityName": "Mantsangassa Blanche Loubila",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-14T18:05:07.728Z",
-      "facilityId": "2151",
-      "facilityName": "McLeod Nursery Incorporated",
-      "ageGroup": "preschool",
-      "oldValue": 5,
-      "newValue": 10,
-      "changeType": "VACANCY_INCREASED"
-    },
-    {
-      "detectedAt": "2026-09-14T18:05:07.728Z",
-      "facilityId": "102798",
-      "facilityName": "Melanie Power",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-14T18:05:07.728Z",
-      "facilityId": "103135",
-      "facilityName": "Nathya Home Day Care",
-      "ageGroup": "schoolAge",
-      "oldValue": 1,
-      "newValue": 2,
-      "changeType": "VACANCY_INCREASED"
-    },
-    {
-      "detectedAt": "2026-09-14T18:05:07.728Z",
-      "facilityId": "3094",
-      "facilityName": "Poplar Avenue Kids Care Inc.",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 4,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-14T18:05:07.728Z",
-      "facilityId": "103310",
-      "facilityName": "Richmond Montessori School - Samborski",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 16,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-14T18:05:07.728Z",
-      "facilityId": "103310",
-      "facilityName": "Richmond Montessori School - Samborski",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 40,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-14T18:05:07.728Z",
-      "facilityId": "9238",
-      "facilityName": "Yours and Ours Day Care Inc.",
-      "ageGroup": "schoolAge",
-      "oldValue": 1,
-      "newValue": 9,
-      "changeType": "VACANCY_INCREASED"
-    },
-    {
-      "detectedAt": "2026-09-14T14:26:23.182Z",
-      "facilityId": "102092",
-      "facilityName": "Afshan Noreen",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-14T14:26:23.182Z",
-      "facilityId": "103259",
-      "facilityName": "Analyse Parchment",
-      "ageGroup": "infant",
-      "oldValue": 2,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-14T14:26:23.182Z",
-      "facilityId": "103259",
-      "facilityName": "Analyse Parchment",
-      "ageGroup": "preschool",
-      "oldValue": 2,
-      "newValue": 1,
-      "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-09-14T14:26:23.182Z",
-      "facilityId": "103259",
-      "facilityName": "Analyse Parchment",
-      "ageGroup": "schoolAge",
-      "oldValue": 2,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-14T14:26:23.182Z",
-      "facilityId": "103024",
-      "facilityName": "B&H Giant Family Child Care Home",
-      "ageGroup": "schoolAge",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-14T14:26:23.182Z",
-      "facilityId": "102843",
-      "facilityName": "Bairdmore Child Care",
-      "ageGroup": "schoolAge",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-14T14:26:23.182Z",
-      "facilityId": "102956",
-      "facilityName": "Chouchou Malenga",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-14T14:26:23.182Z",
-      "facilityId": "102768",
-      "facilityName": "Green Valley Child Care",
-      "ageGroup": "schoolAge",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-14T14:26:23.182Z",
-      "facilityId": "102717",
-      "facilityName": "Happy Bear Montessori",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 2,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-14T14:26:23.182Z",
-      "facilityId": "102766",
-      "facilityName": "Leonila Paras Reyes",
-      "ageGroup": "schoolAge",
-      "oldValue": 0,
-      "newValue": 3,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-14T14:26:23.182Z",
-      "facilityId": "102904",
-      "facilityName": "Little One's Learning Centre Inc.",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-14T14:26:23.182Z",
-      "facilityId": "102445",
-      "facilityName": "Loving Yoya Child Care",
-      "ageGroup": "schoolAge",
-      "oldValue": 1,
-      "newValue": 2,
-      "changeType": "VACANCY_INCREASED"
-    },
-    {
-      "detectedAt": "2026-09-14T14:26:23.182Z",
-      "facilityId": "9180",
-      "facilityName": "Ma Mawi Wi Chi Itata Centre Inc. - Child Development Centre",
-      "ageGroup": "infant",
-      "oldValue": 2,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-14T14:26:23.182Z",
-      "facilityId": "103003",
-      "facilityName": "Maryam Abaei",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-14T14:26:23.182Z",
-      "facilityId": "102936",
-      "facilityName": "Mauricia Delmo Aco",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-14T14:26:23.182Z",
-      "facilityId": "102741",
-      "facilityName": "Nonila Sanque",
-      "ageGroup": "schoolAge",
-      "oldValue": 1,
-      "newValue": 2,
-      "changeType": "VACANCY_INCREASED"
-    },
-    {
-      "detectedAt": "2026-09-14T14:26:23.182Z",
-      "facilityId": "102859",
-      "facilityName": "Palwinder Kaur",
-      "ageGroup": "schoolAge",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-14T14:26:23.182Z",
-      "facilityId": "102660",
-      "facilityName": "River East Montessori School Inc.",
-      "ageGroup": "preschool",
-      "oldValue": 4,
-      "newValue": 2,
-      "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-09-14T14:26:23.182Z",
-      "facilityId": "103195",
-      "facilityName": "River Park Play Place",
-      "ageGroup": "schoolAge",
-      "oldValue": 2,
-      "newValue": 1,
-      "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-09-14T14:26:23.182Z",
-      "facilityId": "103038",
-      "facilityName": "Tanveer Dhillon",
-      "ageGroup": "preschool",
-      "oldValue": 3,
-      "newValue": 2,
-      "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-09-14T14:26:23.182Z",
-      "facilityId": "3063",
-      "facilityName": "Victoria Albert Day Care Inc.",
-      "ageGroup": "schoolAge",
-      "oldValue": 0,
-      "newValue": 14,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-14T14:26:23.182Z",
-      "facilityId": "102376",
-      "facilityName": "Vipon Walia",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 2,
-      "changeType": "VACANCY_INCREASED"
-    },
-    {
-      "detectedAt": "2026-09-14T14:26:23.182Z",
-      "facilityId": "2165",
-      "facilityName": "Windsor Community Centre Tiny Tots",
-      "ageGroup": "nursery",
-      "oldValue": 1,
-      "newValue": 2,
-      "changeType": "VACANCY_INCREASED"
     }
   ]
 }
