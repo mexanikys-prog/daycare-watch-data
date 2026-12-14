@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T13:45:43.924Z",
+  "generatedAt": "2026-12-14T14:30:44.285Z",
   "changes": [
     {
       "detectedAt": "2026-12-10T16:31:06.837Z",
@@ -72,15 +72,6 @@
       "oldValue": 1,
       "newValue": 0,
       "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-12-07T18:31:03.162Z",
-      "facilityId": "102683",
-      "facilityName": "Gurpreet Kaur",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
     },
     {
       "detectedAt": "2026-12-07T18:31:03.162Z",
@@ -159,15 +150,6 @@
       "facilityId": "102680",
       "facilityName": "Patience Omokaro",
       "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-12-07T12:30:59.207Z",
-      "facilityId": "103101",
-      "facilityName": "Precious Hand Family Home Childcare",
-      "ageGroup": "preschool",
       "oldValue": 1,
       "newValue": 0,
       "changeType": "VACANCY_CLOSED"
@@ -731,15 +713,6 @@
       "changeType": "VACANCY_CLOSED"
     },
     {
-      "detectedAt": "2026-11-16T16:30:34.142Z",
-      "facilityId": "3022",
-      "facilityName": "Riverview-Ashland Child Care Centre Inc.",
-      "ageGroup": "nursery",
-      "oldValue": 1,
-      "newValue": 2,
-      "changeType": "VACANCY_INCREASED"
-    },
-    {
       "detectedAt": "2026-11-16T14:30:30.076Z",
       "facilityId": "102040",
       "facilityName": "Corazon Family Home Child Care",
@@ -804,15 +777,6 @@
     },
     {
       "detectedAt": "2026-11-16T14:30:30.076Z",
-      "facilityId": "102499",
-      "facilityName": "Irene Ilagan",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-11-16T14:30:30.076Z",
       "facilityId": "103132",
       "facilityName": "Lilies Learning Home",
       "ageGroup": "infant",
@@ -825,15 +789,6 @@
       "facilityId": "103132",
       "facilityName": "Lilies Learning Home",
       "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-11-16T14:30:30.076Z",
-      "facilityId": "50257",
-      "facilityName": "Maria Camara",
-      "ageGroup": "schoolAge",
       "oldValue": 1,
       "newValue": 0,
       "changeType": "VACANCY_CLOSED"
@@ -855,24 +810,6 @@
       "oldValue": 18,
       "newValue": 12,
       "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-11-16T14:30:30.076Z",
-      "facilityId": "80204",
-      "facilityName": "Sunrise Sunset ChildCare Inc",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-11-16T14:30:30.076Z",
-      "facilityId": "80204",
-      "facilityName": "Sunrise Sunset ChildCare Inc",
-      "ageGroup": "schoolAge",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
     },
     {
       "detectedAt": "2026-11-16T12:30:37.899Z",
@@ -900,24 +837,6 @@
       "oldValue": 2,
       "newValue": 1,
       "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-11-16T12:30:37.899Z",
-      "facilityId": "103101",
-      "facilityName": "Precious Hand Family Home Childcare",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-11-16T12:30:37.899Z",
-      "facilityId": "103101",
-      "facilityName": "Precious Hand Family Home Childcare",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
     },
     {
       "detectedAt": "2026-11-13T14:31:10.196Z",
@@ -1038,15 +957,6 @@
     },
     {
       "detectedAt": "2026-11-09T14:30:22.361Z",
-      "facilityId": "102499",
-      "facilityName": "Irene Ilagan",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-11-09T14:30:22.361Z",
       "facilityId": "9180",
       "facilityName": "Ma Mawi Wi Chi Itata Centre Inc. - Child Development Centre",
       "ageGroup": "infant",
@@ -1059,33 +969,6 @@
       "facilityId": "9345",
       "facilityName": "Maria Cordeiro",
       "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-11-09T14:30:22.361Z",
-      "facilityId": "103101",
-      "facilityName": "Precious Hand Family Home Childcare",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-11-09T14:30:22.361Z",
-      "facilityId": "103101",
-      "facilityName": "Precious Hand Family Home Childcare",
-      "ageGroup": "schoolAge",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-11-09T14:30:22.361Z",
-      "facilityId": "102862",
-      "facilityName": "St.Norbert Home Daycare",
-      "ageGroup": "schoolAge",
       "oldValue": 1,
       "newValue": 0,
       "changeType": "VACANCY_CLOSED"
@@ -1473,33 +1356,6 @@
       "facilityId": "9180",
       "facilityName": "Ma Mawi Wi Chi Itata Centre Inc. - Child Development Centre",
       "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-10-26T14:31:16.772Z",
-      "facilityId": "80204",
-      "facilityName": "Sunrise Sunset ChildCare Inc",
-      "ageGroup": "nursery",
-      "oldValue": 4,
-      "newValue": 6,
-      "changeType": "VACANCY_INCREASED"
-    },
-    {
-      "detectedAt": "2026-10-26T14:31:16.772Z",
-      "facilityId": "80204",
-      "facilityName": "Sunrise Sunset ChildCare Inc",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-10-26T14:31:16.772Z",
-      "facilityId": "103266",
-      "facilityName": "Sunrise Sunset- Tudor",
-      "ageGroup": "schoolAge",
       "oldValue": 0,
       "newValue": 1,
       "changeType": "VACANCY_OPENED"
@@ -2496,15 +2352,6 @@
     },
     {
       "detectedAt": "2026-09-21T16:02:52.974Z",
-      "facilityId": "80204",
-      "facilityName": "Sunrise Sunset ChildCare Inc",
-      "ageGroup": "nursery",
-      "oldValue": 0,
-      "newValue": 4,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-21T16:02:52.974Z",
       "facilityId": "103184",
       "facilityName": "The Tiny Turtle Early Learning & Child Care Centre",
       "ageGroup": "preschool",
@@ -2520,15 +2367,6 @@
       "oldValue": 14,
       "newValue": 10,
       "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-09-21T16:02:52.974Z",
-      "facilityId": "102191",
-      "facilityName": "We Care Family Child Care",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
     },
     {
       "detectedAt": "2026-09-21T16:02:52.974Z",
@@ -2627,24 +2465,6 @@
       "ageGroup": "schoolAge",
       "oldValue": 0,
       "newValue": 2,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-15T14:05:50.539Z",
-      "facilityId": "102191",
-      "facilityName": "We Care Family Child Care",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-15T14:05:50.539Z",
-      "facilityId": "102191",
-      "facilityName": "We Care Family Child Care",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
       "changeType": "VACANCY_OPENED"
     }
   ]
