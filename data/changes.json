@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T16:30:45.418Z",
+  "generatedAt": "2026-12-14T18:30:44.628Z",
   "changes": [
     {
       "detectedAt": "2026-12-10T16:31:06.837Z",
@@ -173,15 +173,6 @@
       "changeType": "VACANCY_OPENED"
     },
     {
-      "detectedAt": "2026-12-02T20:30:57.212Z",
-      "facilityId": "2334",
-      "facilityName": "The Little Years School Inc.",
-      "ageGroup": "nursery",
-      "oldValue": 6,
-      "newValue": 5,
-      "changeType": "VACANCY_DECREASED"
-    },
-    {
       "detectedAt": "2026-12-01T22:30:42.329Z",
       "facilityId": "7100",
       "facilityName": "Annabelle Gomez",
@@ -270,15 +261,6 @@
       "oldValue": 1,
       "newValue": 0,
       "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-11-30T14:31:11.570Z",
-      "facilityId": "101829",
-      "facilityName": "Manilene De Guzman",
-      "ageGroup": "schoolAge",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
     },
     {
       "detectedAt": "2026-11-30T14:31:11.570Z",
@@ -1047,15 +1029,6 @@
     },
     {
       "detectedAt": "2026-11-02T16:30:45.670Z",
-      "facilityId": "1043",
-      "facilityName": "Discovery Children's Centre Inc.",
-      "ageGroup": "nursery",
-      "oldValue": 12,
-      "newValue": 10,
-      "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-11-02T16:30:45.670Z",
       "facilityId": "102382",
       "facilityName": "Little Angels Home Daycare",
       "ageGroup": "preschool",
@@ -1424,15 +1397,6 @@
       "changeType": "VACANCY_CLOSED"
     },
     {
-      "detectedAt": "2026-10-13T18:48:18.382Z",
-      "facilityId": "2334",
-      "facilityName": "The Little Years School Inc.",
-      "ageGroup": "nursery",
-      "oldValue": 5,
-      "newValue": 6,
-      "changeType": "VACANCY_INCREASED"
-    },
-    {
       "detectedAt": "2026-10-13T12:34:31.001Z",
       "facilityId": "1189",
       "facilityName": "Learning and Growing Day Care Inc.",
@@ -1650,15 +1614,6 @@
     },
     {
       "detectedAt": "2026-10-05T12:31:11.282Z",
-      "facilityId": "103142",
-      "facilityName": "CB Family Home Day Care",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-10-05T12:31:11.282Z",
       "facilityId": "101757",
       "facilityName": "Charlene Lemoine",
       "ageGroup": "schoolAge",
@@ -1764,24 +1719,6 @@
       "oldValue": 3,
       "newValue": 2,
       "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-09-28T18:31:17.367Z",
-      "facilityId": "103142",
-      "facilityName": "CB Family Home Day Care",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-28T18:31:17.367Z",
-      "facilityId": "103142",
-      "facilityName": "CB Family Home Day Care",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
     },
     {
       "detectedAt": "2026-09-28T18:31:17.367Z",
@@ -2010,15 +1947,6 @@
     },
     {
       "detectedAt": "2026-09-21T18:12:30.870Z",
-      "facilityId": "2334",
-      "facilityName": "The Little Years School Inc.",
-      "ageGroup": "nursery",
-      "oldValue": 4,
-      "newValue": 5,
-      "changeType": "VACANCY_INCREASED"
-    },
-    {
-      "detectedAt": "2026-09-21T18:12:30.870Z",
       "facilityId": "9531",
       "facilityName": "Whyte Ridge Before and After School Program",
       "ageGroup": "schoolAge",
@@ -2030,15 +1958,6 @@
       "detectedAt": "2026-09-21T16:02:52.974Z",
       "facilityId": "101941",
       "facilityName": "Alice Ando Goli",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-21T16:02:52.974Z",
-      "facilityId": "3084",
-      "facilityName": "Central Park Child Care Inc.",
       "ageGroup": "preschool",
       "oldValue": 1,
       "newValue": 0,
@@ -2162,15 +2081,6 @@
       "changeType": "VACANCY_DECREASED"
     },
     {
-      "detectedAt": "2026-09-17T23:06:04.253Z",
-      "facilityId": "103142",
-      "facilityName": "CB Family Home Day Care",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
       "detectedAt": "2026-09-16T16:56:02.207Z",
       "facilityId": "2249",
       "facilityName": "St. James Assiniboia Montessori School Inc.",
@@ -2231,15 +2141,6 @@
       "ageGroup": "infant",
       "oldValue": 0,
       "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-15T16:59:17.466Z",
-      "facilityId": "1206",
-      "facilityName": "St. Anne's Day Nursery Inc.",
-      "ageGroup": "schoolAge",
-      "oldValue": 0,
-      "newValue": 2,
       "changeType": "VACANCY_OPENED"
     }
   ]
