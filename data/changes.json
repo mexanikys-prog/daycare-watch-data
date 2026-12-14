@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T14:30:44.285Z",
+  "generatedAt": "2026-12-14T16:30:45.418Z",
   "changes": [
     {
       "detectedAt": "2026-12-10T16:31:06.837Z",
@@ -255,15 +255,6 @@
     },
     {
       "detectedAt": "2026-11-30T16:31:12.094Z",
-      "facilityId": "102260",
-      "facilityName": "Alpa Lazo's Family Child Care Home",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-11-30T16:31:12.094Z",
       "facilityId": "101850",
       "facilityName": "Bambini Montessori Preschool Inc.",
       "ageGroup": "preschool",
@@ -317,24 +308,6 @@
       "changeType": "VACANCY_OPENED"
     },
     {
-      "detectedAt": "2026-11-30T12:31:08.900Z",
-      "facilityId": "103259",
-      "facilityName": "Analyse Parchment",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-11-30T12:31:08.900Z",
-      "facilityId": "103259",
-      "facilityName": "Analyse Parchment",
-      "ageGroup": "schoolAge",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
       "detectedAt": "2026-11-28T00:30:23.483Z",
       "facilityId": "102680",
       "facilityName": "Patience Omokaro",
@@ -342,15 +315,6 @@
       "oldValue": 0,
       "newValue": 1,
       "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-11-26T18:30:40.696Z",
-      "facilityId": "3128",
-      "facilityName": "General Vanier Children's Center Inc.",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
     },
     {
       "detectedAt": "2026-11-25T18:30:44.702Z",
@@ -374,24 +338,6 @@
       "detectedAt": "2026-11-24T18:30:40.660Z",
       "facilityId": "102675",
       "facilityName": "Abi Family Childcare",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-11-24T18:30:40.660Z",
-      "facilityId": "102610",
-      "facilityName": "Time 2 Play Early Learning Centre",
-      "ageGroup": "preschool",
-      "oldValue": 3,
-      "newValue": 2,
-      "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-11-24T16:30:48.145Z",
-      "facilityId": "102260",
-      "facilityName": "Alpa Lazo's Family Child Care Home",
       "ageGroup": "infant",
       "oldValue": 0,
       "newValue": 1,
@@ -495,15 +441,6 @@
       "oldValue": 0,
       "newValue": 1,
       "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-11-23T16:30:47.756Z",
-      "facilityId": "2146",
-      "facilityName": "Lord Wolseley Nursery School Incorporated",
-      "ageGroup": "preschool",
-      "oldValue": 34,
-      "newValue": 32,
-      "changeType": "VACANCY_DECREASED"
     },
     {
       "detectedAt": "2026-11-23T16:30:47.756Z",
@@ -929,15 +866,6 @@
       "changeType": "VACANCY_DECREASED"
     },
     {
-      "detectedAt": "2026-11-09T18:30:37.985Z",
-      "facilityId": "102610",
-      "facilityName": "Time 2 Play Early Learning Centre",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 3,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
       "detectedAt": "2026-11-09T14:30:22.361Z",
       "facilityId": "101894",
       "facilityName": "Antonette's Family Child Care",
@@ -1344,15 +1272,6 @@
     },
     {
       "detectedAt": "2026-10-26T14:31:16.772Z",
-      "facilityId": "3128",
-      "facilityName": "General Vanier Children's Center Inc.",
-      "ageGroup": "preschool",
-      "oldValue": 2,
-      "newValue": 1,
-      "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-10-26T14:31:16.772Z",
       "facilityId": "9180",
       "facilityName": "Ma Mawi Wi Chi Itata Centre Inc. - Child Development Centre",
       "ageGroup": "infant",
@@ -1386,24 +1305,6 @@
       "oldValue": 1,
       "newValue": 2,
       "changeType": "VACANCY_INCREASED"
-    },
-    {
-      "detectedAt": "2026-10-21T16:30:25.413Z",
-      "facilityId": "100842",
-      "facilityName": "Governor Semple Children's Place",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 4,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-10-21T16:30:25.413Z",
-      "facilityId": "101412",
-      "facilityName": "Roots & Wings Early Learning Centre",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 3,
-      "changeType": "VACANCY_OPENED"
     },
     {
       "detectedAt": "2026-10-20T18:30:33.198Z",
@@ -1604,24 +1505,6 @@
       "changeType": "VACANCY_CLOSED"
     },
     {
-      "detectedAt": "2026-10-07T20:31:24.085Z",
-      "facilityId": "101896",
-      "facilityName": "Mantsangassa Blanche Loubila",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-10-07T14:31:51.271Z",
-      "facilityId": "103183",
-      "facilityName": "Zanelle's Little Champs",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
       "detectedAt": "2026-10-06T22:31:06.364Z",
       "facilityId": "102652",
       "facilityName": "Stephanie Stachowich",
@@ -1785,15 +1668,6 @@
     },
     {
       "detectedAt": "2026-10-05T12:31:11.282Z",
-      "facilityId": "102841",
-      "facilityName": "Kindheart Childcare",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-10-05T12:31:11.282Z",
       "facilityId": "103184",
       "facilityName": "The Tiny Turtle Early Learning & Child Care Centre",
       "ageGroup": "preschool",
@@ -1854,15 +1728,6 @@
       "oldValue": 0,
       "newValue": 1,
       "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-29T14:31:06.011Z",
-      "facilityId": "2146",
-      "facilityName": "Lord Wolseley Nursery School Incorporated",
-      "ageGroup": "preschool",
-      "oldValue": 35,
-      "newValue": 34,
-      "changeType": "VACANCY_DECREASED"
     },
     {
       "detectedAt": "2026-09-29T12:31:24.154Z",
@@ -2019,15 +1884,6 @@
     },
     {
       "detectedAt": "2026-09-28T14:31:32.110Z",
-      "facilityId": "2026",
-      "facilityName": "Children's House",
-      "ageGroup": "nursery",
-      "oldValue": 0,
-      "newValue": 10,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-28T14:31:32.110Z",
       "facilityId": "102257",
       "facilityName": "Happy Tots Home Day Care",
       "ageGroup": "schoolAge",
@@ -2061,24 +1917,6 @@
       "oldValue": 28,
       "newValue": 22,
       "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-09-28T12:31:25.695Z",
-      "facilityId": "103259",
-      "facilityName": "Analyse Parchment",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-28T12:31:25.695Z",
-      "facilityId": "101896",
-      "facilityName": "Mantsangassa Blanche Loubila",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
     },
     {
       "detectedAt": "2026-09-25T18:31:22.307Z",
@@ -2153,15 +1991,6 @@
       "changeType": "VACANCY_CLOSED"
     },
     {
-      "detectedAt": "2026-09-21T20:31:21.644Z",
-      "facilityId": "2029",
-      "facilityName": "Seven Oaks Sadok Inc.",
-      "ageGroup": "nursery",
-      "oldValue": 2,
-      "newValue": 3,
-      "changeType": "VACANCY_INCREASED"
-    },
-    {
       "detectedAt": "2026-09-21T18:12:30.870Z",
       "facilityId": "9318",
       "facilityName": "Chancellor Before and After School Program",
@@ -2178,15 +2007,6 @@
       "oldValue": 0,
       "newValue": 3,
       "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-21T18:12:30.870Z",
-      "facilityId": "2146",
-      "facilityName": "Lord Wolseley Nursery School Incorporated",
-      "ageGroup": "preschool",
-      "oldValue": 36,
-      "newValue": 35,
-      "changeType": "VACANCY_DECREASED"
     },
     {
       "detectedAt": "2026-09-21T18:12:30.870Z",
@@ -2253,15 +2073,6 @@
     },
     {
       "detectedAt": "2026-09-21T16:02:52.974Z",
-      "facilityId": "102841",
-      "facilityName": "Kindheart Childcare",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-21T16:02:52.974Z",
       "facilityId": "102382",
       "facilityName": "Little Angels Home Daycare",
       "ageGroup": "preschool",
@@ -2271,26 +2082,8 @@
     },
     {
       "detectedAt": "2026-09-21T16:02:52.974Z",
-      "facilityId": "2146",
-      "facilityName": "Lord Wolseley Nursery School Incorporated",
-      "ageGroup": "preschool",
-      "oldValue": 33,
-      "newValue": 36,
-      "changeType": "VACANCY_INCREASED"
-    },
-    {
-      "detectedAt": "2026-09-21T16:02:52.974Z",
       "facilityId": "9180",
       "facilityName": "Ma Mawi Wi Chi Itata Centre Inc. - Child Development Centre",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-21T16:02:52.974Z",
-      "facilityId": "101896",
-      "facilityName": "Mantsangassa Blanche Loubila",
       "ageGroup": "infant",
       "oldValue": 0,
       "newValue": 1,
@@ -2367,24 +2160,6 @@
       "oldValue": 14,
       "newValue": 10,
       "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-09-21T16:02:52.974Z",
-      "facilityId": "103183",
-      "facilityName": "Zanelle's Little Champs",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-18T18:24:18.056Z",
-      "facilityId": "2134",
-      "facilityName": "Mission Gardens Play Centre Inc.",
-      "ageGroup": "nursery",
-      "oldValue": 4,
-      "newValue": 8,
-      "changeType": "VACANCY_INCREASED"
     },
     {
       "detectedAt": "2026-09-17T23:06:04.253Z",
