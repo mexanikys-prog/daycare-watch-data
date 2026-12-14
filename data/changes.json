@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T20:30:49.046Z",
+  "generatedAt": "2026-12-14T22:30:47.500Z",
   "changes": [
     {
       "detectedAt": "2026-12-10T16:31:06.837Z",
@@ -54,24 +54,6 @@
       "oldValue": 2,
       "newValue": 1,
       "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-12-07T18:31:03.162Z",
-      "facilityId": "100845",
-      "facilityName": "Enoe Benjamin",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-12-07T18:31:03.162Z",
-      "facilityId": "100845",
-      "facilityName": "Enoe Benjamin",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
     },
     {
       "detectedAt": "2026-12-07T18:31:03.162Z",
@@ -813,24 +795,6 @@
     },
     {
       "detectedAt": "2026-11-09T14:30:22.361Z",
-      "facilityId": "101894",
-      "facilityName": "Antonette's Family Child Care",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-11-09T14:30:22.361Z",
-      "facilityId": "100845",
-      "facilityName": "Enoe Benjamin",
-      "ageGroup": "schoolAge",
-      "oldValue": 2,
-      "newValue": 1,
-      "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-11-09T14:30:22.361Z",
       "facilityId": "9180",
       "facilityName": "Ma Mawi Wi Chi Itata Centre Inc. - Child Development Centre",
       "ageGroup": "infant",
@@ -873,24 +837,6 @@
       "oldValue": 2,
       "newValue": 0,
       "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-11-03T22:30:34.487Z",
-      "facilityId": "100845",
-      "facilityName": "Enoe Benjamin",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-11-03T22:30:34.487Z",
-      "facilityId": "100845",
-      "facilityName": "Enoe Benjamin",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
     },
     {
       "detectedAt": "2026-11-03T16:30:38.605Z",
@@ -1164,24 +1110,6 @@
     },
     {
       "detectedAt": "2026-10-26T14:31:16.772Z",
-      "facilityId": "100845",
-      "facilityName": "Enoe Benjamin",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-10-26T14:31:16.772Z",
-      "facilityId": "100845",
-      "facilityName": "Enoe Benjamin",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-10-26T14:31:16.772Z",
       "facilityId": "9180",
       "facilityName": "Ma Mawi Wi Chi Itata Centre Inc. - Child Development Centre",
       "ageGroup": "infant",
@@ -1344,15 +1272,6 @@
     },
     {
       "detectedAt": "2026-10-12T20:30:33.030Z",
-      "facilityId": "100845",
-      "facilityName": "Enoe Benjamin",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-10-12T20:30:33.030Z",
       "facilityId": "9040",
       "facilityName": "Heather Burke",
       "ageGroup": "preschool",
@@ -1442,15 +1361,6 @@
       "changeType": "VACANCY_DECREASED"
     },
     {
-      "detectedAt": "2026-10-05T18:31:24.525Z",
-      "facilityId": "100845",
-      "facilityName": "Enoe Benjamin",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
       "detectedAt": "2026-10-05T16:31:51.722Z",
       "facilityId": "5535",
       "facilityName": "Jacqueline Childs",
@@ -1530,15 +1440,6 @@
       "oldValue": 1,
       "newValue": 0,
       "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-10-05T12:31:11.282Z",
-      "facilityId": "101757",
-      "facilityName": "Charlene Lemoine",
-      "ageGroup": "schoolAge",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
     },
     {
       "detectedAt": "2026-10-05T12:31:11.282Z",
