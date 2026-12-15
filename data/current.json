@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T20:30:47.817Z",
+  "generatedAt": "2026-12-15T22:30:46.616Z",
   "countryCode": "ca",
   "provinceCode": "mb",
   "cityCode": "winnipeg",
@@ -7,12 +7,12 @@
   "sourceKey": "manitoba-child-care-search",
   "source": "Manitoba Child Care Search",
   "city": "Winnipeg",
-  "facilityCount": 380,
+  "facilityCount": 376,
   "summary": {
     "infant": 19,
     "nursery": 23,
     "preschool": 60,
-    "schoolAge": 69
+    "schoolAge": 68
   },
   "facilities": [
     {
@@ -4491,31 +4491,6 @@
       }
     },
     {
-      "sourceId": "103121",
-      "displayName": "Little Star Child Care",
-      "facilityType": "HOME",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "165 Tackaberry Way",
-      "city": "Winnipeg",
-      "postalCode": "R3W 0L1",
-      "neighbourhood": "REGENT",
-      "region": "WINNIPEG",
-      "latitude": 49.902343,
-      "longitude": -97.037297,
-      "hideLocation": false,
-      "phone": "(204) 296-9136",
-      "email": "littlestarschildcare1502@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-10-13T00:11:43.7917651",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 2
-      }
-    },
-    {
       "sourceId": "102472",
       "displayName": "Little Stars",
       "facilityType": "HOME",
@@ -5366,31 +5341,6 @@
       }
     },
     {
-      "sourceId": "9307",
-      "displayName": "Morrow Early Learning & Child Development (Glenwood School)",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "51 Blenheim Street",
-      "city": "Winnipeg",
-      "postalCode": "R2M 0H9",
-      "neighbourhood": "GLENWOOD",
-      "region": "WINNIPEG",
-      "latitude": 49.865373,
-      "longitude": -97.107781,
-      "hideLocation": false,
-      "phone": null,
-      "email": "bonnieash@maccpf.ca",
-      "website": "http://www.maccpf.ca",
-      "sourceLastModified": "2023-10-23T14:59:56.9615518",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "1290",
       "displayName": "Morrow Early Learning & Child Development (Hastings School)",
       "facilityType": "CENTRE",
@@ -5416,31 +5366,6 @@
       }
     },
     {
-      "sourceId": "3133",
-      "displayName": "Morrow Early Learning & Child Development (Marie-Anne Gaboury School)",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "95 Pulberry Street",
-      "city": "Winnipeg",
-      "postalCode": "R2M 3X5",
-      "neighbourhood": "PULBERRY",
-      "region": "WINNIPEG",
-      "latitude": 49.836804,
-      "longitude": -97.1188,
-      "hideLocation": false,
-      "phone": null,
-      "email": "bonnieash@maccpf.ca",
-      "website": "http://www.maccpf.ca",
-      "sourceLastModified": "2023-03-01T19:18:09.1651506",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "101497",
       "displayName": "Morrow Early Learning & Child Development (Salvation Army)",
       "facilityType": "CENTRE",
@@ -5458,31 +5383,6 @@
       "email": "bonnieash@maccpf.ca",
       "website": "http://www.maccpf.ca",
       "sourceLastModified": "2023-10-23T15:00:50.1140013",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "9096",
-      "displayName": "Morrow Early Learning & Child Development (Victor H. L. Wyatt)",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "485  Meadowood Drive",
-      "city": "Winnipeg",
-      "postalCode": "R2M 5C1",
-      "neighbourhood": "MEADOWOOD",
-      "region": "WINNIPEG",
-      "latitude": 49.832991,
-      "longitude": -97.093795,
-      "hideLocation": false,
-      "phone": null,
-      "email": "bonnieash@maccpf.ca",
-      "website": "http://www.maccpf.ca",
-      "sourceLastModified": "2023-10-23T15:01:00.1570519",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
