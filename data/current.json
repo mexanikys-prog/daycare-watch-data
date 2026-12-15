@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T22:30:47.500Z",
+  "generatedAt": "2026-12-15T00:30:42.499Z",
   "countryCode": "ca",
   "provinceCode": "mb",
   "cityCode": "winnipeg",
@@ -7,12 +7,12 @@
   "sourceKey": "manitoba-child-care-search",
   "source": "Manitoba Child Care Search",
   "city": "Winnipeg",
-  "facilityCount": 410,
+  "facilityCount": 405,
   "summary": {
     "infant": 24,
     "nursery": 24,
     "preschool": 67,
-    "schoolAge": 76
+    "schoolAge": 74
   },
   "facilities": [
     {
@@ -2366,31 +2366,6 @@
       }
     },
     {
-      "sourceId": "101395",
-      "displayName": "Festival Early Learning and Child Care Centre - Morgan Site",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "305 Morgan Crescent",
-      "city": "Winnipeg",
-      "postalCode": "R2Y 0C9",
-      "neighbourhood": "CRESTVIEW",
-      "region": "WINNIPEG",
-      "latitude": 49.889628,
-      "longitude": -97.303546,
-      "hideLocation": false,
-      "phone": null,
-      "email": "director@festivalelcc.com",
-      "website": null,
-      "sourceLastModified": "2026-12-08T16:17:21.6103888",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "102555",
       "displayName": "Festival Early Learning and Child Care Centre Inc. - Buchanan site",
       "facilityType": "CENTRE",
@@ -3641,31 +3616,6 @@
       }
     },
     {
-      "sourceId": "102200",
-      "displayName": "Joyful Hearts Family Child Care",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "1005  Banning Street",
-      "city": "Winnipeg",
-      "postalCode": "R3E 2J1",
-      "neighbourhood": "DANIEL MCINTYRE",
-      "region": "WINNIPEG",
-      "latitude": 49.904524,
-      "longitude": -97.170917,
-      "hideLocation": false,
-      "phone": "(204) 421-5373",
-      "email": null,
-      "website": null,
-      "sourceLastModified": "2026-06-08T12:52:35.2613855",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "103084",
       "displayName": "K.I.D.S Inc Prairie Roots",
       "facilityType": "CENTRE",
@@ -4438,31 +4388,6 @@
         "nursery": 0,
         "preschool": 0,
         "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "102766",
-      "displayName": "Leonila Paras Reyes",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "1176 Dominion Street",
-      "city": "Winnipeg",
-      "postalCode": "R3E 2P7",
-      "neighbourhood": "WESTON",
-      "region": "WINNIPEG",
-      "latitude": 49.901364,
-      "longitude": -97.177373,
-      "hideLocation": false,
-      "phone": "(204) 599-4121",
-      "email": null,
-      "website": null,
-      "sourceLastModified": "2026-12-07T11:48:38.3939603",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 3
       }
     },
     {
@@ -5913,31 +5838,6 @@
         "nursery": 4,
         "preschool": 48,
         "schoolAge": 3
-      }
-    },
-    {
-      "sourceId": "102248",
-      "displayName": "Moreno Family Child Care",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "26  Manorview Close",
-      "city": "Winnipeg",
-      "postalCode": "R2P 0B3",
-      "neighbourhood": "THE MAPLES",
-      "region": "WINNIPEG",
-      "latitude": 49.944401,
-      "longitude": -97.163283,
-      "hideLocation": false,
-      "phone": "(204) 960-3008",
-      "email": null,
-      "website": null,
-      "sourceLastModified": "2026-12-07T18:29:20.7009164",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 1
       }
     },
     {
@@ -8658,31 +8558,6 @@
       "email": "waitlist@sugarnspicedaycare.ca",
       "website": "http://www.sugarnspicedaycare.ca",
       "sourceLastModified": "2026-10-26T16:15:11.6541437",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "102500",
-      "displayName": "Sumaira's Family Child Care",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "71 Lark Ridge Way",
-      "city": "Winnipeg",
-      "postalCode": "R3Y 0V1",
-      "neighbourhood": "WAVERLEY WEST",
-      "region": "WINNIPEG",
-      "latitude": 49.881933,
-      "longitude": -97.0721,
-      "hideLocation": false,
-      "phone": "(204) 998-5166",
-      "email": null,
-      "website": null,
-      "sourceLastModified": "2026-12-09T01:33:16.295771",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
