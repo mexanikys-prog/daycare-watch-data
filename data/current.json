@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T18:30:43.386Z",
+  "generatedAt": "2026-12-15T20:30:47.817Z",
   "countryCode": "ca",
   "provinceCode": "mb",
   "cityCode": "winnipeg",
@@ -7,12 +7,12 @@
   "sourceKey": "manitoba-child-care-search",
   "source": "Manitoba Child Care Search",
   "city": "Winnipeg",
-  "facilityCount": 384,
+  "facilityCount": 380,
   "summary": {
     "infant": 19,
     "nursery": 23,
-    "preschool": 61,
-    "schoolAge": 70
+    "preschool": 60,
+    "schoolAge": 69
   },
   "facilities": [
     {
@@ -287,31 +287,6 @@
         "infant": 0,
         "nursery": 0,
         "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "102186",
-      "displayName": "Amazing Kids Family Child Care",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "306 Sage Creek  Boulevard (Blvd)",
-      "city": "Winnipeg",
-      "postalCode": "R3X 0H1",
-      "neighbourhood": "SAGE CREEK",
-      "region": "WINNIPEG",
-      "latitude": 49.832953,
-      "longitude": -97.034735,
-      "hideLocation": false,
-      "phone": null,
-      "email": "limozhen@yahoo.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T13:28:25.6050082",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 2,
         "schoolAge": 0
       }
     },
@@ -4591,31 +4566,6 @@
       }
     },
     {
-      "sourceId": "103296",
-      "displayName": "Little Sunshine Daycare",
-      "facilityType": "HOME",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "255 Castlebury Meadows Drive",
-      "city": "Winnipeg",
-      "postalCode": "R2R 0T1",
-      "neighbourhood": "TYNDALL PARK",
-      "region": "WINNIPEG",
-      "latitude": 49.9592,
-      "longitude": -97.2161,
-      "hideLocation": false,
-      "phone": "(431) 276-4281",
-      "email": null,
-      "website": null,
-      "sourceLastModified": "2026-12-07T17:34:57.6854378",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 2
-      }
-    },
-    {
       "sourceId": "103112",
       "displayName": "Little Treasure Daycare",
       "facilityType": "HOME",
@@ -5458,31 +5408,6 @@
       "email": "bonnieash@maccpf.ca",
       "website": "http://www.maccpf.ca",
       "sourceLastModified": "2023-10-23T15:00:12.3158578",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "3134",
-      "displayName": "Morrow Early Learning & Child Development (Lavallee West)",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "505   St. Anne's Road",
-      "city": "Winnipeg",
-      "postalCode": "R2M 3E5",
-      "neighbourhood": "LAVALLEE",
-      "region": "WINNIPEG",
-      "latitude": 49.842245,
-      "longitude": -97.093046,
-      "hideLocation": false,
-      "phone": null,
-      "email": "bonnieash@maccpf.ca",
-      "website": "http://www.maccpf.ca",
-      "sourceLastModified": "2023-10-23T15:00:21.8608776",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -8533,31 +8458,6 @@
       "email": "udcwaitlist@gmail.com",
       "website": "http://myudc.net",
       "sourceLastModified": "2026-12-07T12:56:39.2446579",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "3028",
-      "displayName": "Valley Gardens N.A.S.P.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "218  Antrim Road",
-      "city": "Winnipeg",
-      "postalCode": "R2K 3L2",
-      "neighbourhood": "VALLEY GARDENS",
-      "region": "WINNIPEG",
-      "latitude": 49.919873,
-      "longitude": -97.070967,
-      "hideLocation": false,
-      "phone": null,
-      "email": "goodkids@mymts.net",
-      "website": null,
-      "sourceLastModified": "2026-07-20T13:40:05.6917678",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
