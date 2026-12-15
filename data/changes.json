@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T14:30:44.081Z",
+  "generatedAt": "2026-12-15T16:30:57.045Z",
   "changes": [
     {
       "detectedAt": "2026-12-10T16:31:06.837Z",
@@ -144,15 +144,6 @@
       "oldValue": 4,
       "newValue": 3,
       "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-12-04T20:31:13.958Z",
-      "facilityId": "102886",
-      "facilityName": "Little Blessing Home Childcare",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
     },
     {
       "detectedAt": "2026-12-01T22:30:42.329Z",
@@ -648,15 +639,6 @@
       "oldValue": 1,
       "newValue": 0,
       "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-11-12T16:33:57.599Z",
-      "facilityId": "102886",
-      "facilityName": "Little Blessing Home Childcare",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 2,
-      "changeType": "VACANCY_OPENED"
     },
     {
       "detectedAt": "2026-11-12T16:33:57.599Z",
