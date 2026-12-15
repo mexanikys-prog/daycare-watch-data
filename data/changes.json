@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T16:30:57.045Z",
+  "generatedAt": "2026-12-15T18:30:43.386Z",
   "changes": [
     {
       "detectedAt": "2026-12-10T16:31:06.837Z",
@@ -957,24 +957,6 @@
     },
     {
       "detectedAt": "2026-10-26T16:31:16.738Z",
-      "facilityId": "102195",
-      "facilityName": "Fun Kids Family Child Care",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-10-26T16:31:16.738Z",
-      "facilityId": "102195",
-      "facilityName": "Fun Kids Family Child Care",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 2,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-10-26T16:31:16.738Z",
       "facilityId": "3063",
       "facilityName": "Victoria Albert Day Care Inc.",
       "ageGroup": "schoolAge",
@@ -1127,15 +1109,6 @@
       "changeType": "VACANCY_CLOSED"
     },
     {
-      "detectedAt": "2026-10-13T12:34:31.001Z",
-      "facilityId": "1189",
-      "facilityName": "Learning and Growing Day Care Inc.",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
       "detectedAt": "2026-10-12T22:30:32.319Z",
       "facilityId": "102857",
       "facilityName": "Olabisi Oladunjoye",
@@ -1254,15 +1227,6 @@
     },
     {
       "detectedAt": "2026-10-05T14:31:35.219Z",
-      "facilityId": "1189",
-      "facilityName": "Learning and Growing Day Care Inc.",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-10-05T14:31:35.219Z",
       "facilityId": "103132",
       "facilityName": "Lilies Learning Home",
       "ageGroup": "infant",
@@ -1287,15 +1251,6 @@
       "oldValue": 6,
       "newValue": 10,
       "changeType": "VACANCY_INCREASED"
-    },
-    {
-      "detectedAt": "2026-10-05T12:31:11.282Z",
-      "facilityId": "101941",
-      "facilityName": "Alice Ando Goli",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
     },
     {
       "detectedAt": "2026-10-05T12:31:11.282Z",
@@ -1470,15 +1425,6 @@
     },
     {
       "detectedAt": "2026-09-28T14:31:32.110Z",
-      "facilityId": "101941",
-      "facilityName": "Alice Ando Goli",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-28T14:31:32.110Z",
       "facilityId": "101124",
       "facilityName": "Anne Perera",
       "ageGroup": "preschool",
@@ -1605,15 +1551,6 @@
     },
     {
       "detectedAt": "2026-09-21T16:02:52.974Z",
-      "facilityId": "101941",
-      "facilityName": "Alice Ando Goli",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-21T16:02:52.974Z",
       "facilityId": "102784",
       "facilityName": "Faila Yuma",
       "ageGroup": "infant",
@@ -1728,15 +1665,6 @@
       "oldValue": 14,
       "newValue": 10,
       "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-09-16T16:56:02.207Z",
-      "facilityId": "2249",
-      "facilityName": "St. James Assiniboia Montessori School Inc.",
-      "ageGroup": "nursery",
-      "oldValue": 8,
-      "newValue": 15,
-      "changeType": "VACANCY_INCREASED"
     }
   ]
 }

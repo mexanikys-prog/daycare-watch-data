@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T16:30:57.045Z",
+  "generatedAt": "2026-12-15T18:30:43.386Z",
   "countryCode": "ca",
   "provinceCode": "mb",
   "cityCode": "winnipeg",
@@ -7,11 +7,11 @@
   "sourceKey": "manitoba-child-care-search",
   "source": "Manitoba Child Care Search",
   "city": "Winnipeg",
-  "facilityCount": 391,
+  "facilityCount": 384,
   "summary": {
-    "infant": 20,
+    "infant": 19,
     "nursery": 23,
-    "preschool": 62,
+    "preschool": 61,
     "schoolAge": 70
   },
   "facilities": [
@@ -237,31 +237,6 @@
         "infant": 0,
         "nursery": 0,
         "preschool": 4,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "101941",
-      "displayName": "Alice Ando Goli",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "158 Snowberry Circle",
-      "city": "Winnipeg",
-      "postalCode": "R3X 0M3",
-      "neighbourhood": "SAGE CREEK",
-      "region": "WINNIPEG",
-      "latitude": 49.839952,
-      "longitude": -97.032497,
-      "hideLocation": false,
-      "phone": null,
-      "email": "alicenestcare@outlook.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T12:33:33.9589605",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
         "schoolAge": 0
       }
     },
@@ -2566,31 +2541,6 @@
       }
     },
     {
-      "sourceId": "102195",
-      "displayName": "Fun Kids Family Child Care",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "1229 Boyd Avenue",
-      "city": "Winnipeg",
-      "postalCode": "R2X 1A6",
-      "neighbourhood": "SHAUGHNESSY PARK",
-      "region": "WINNIPEG",
-      "latitude": 49.930855,
-      "longitude": -97.169893,
-      "hideLocation": false,
-      "phone": "(204) 899-1178",
-      "email": null,
-      "website": null,
-      "sourceLastModified": "2026-11-30T12:07:52.818881",
-      "vacancies": {
-        "infant": 1,
-        "nursery": 0,
-        "preschool": 2,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "103165",
       "displayName": "G & J Kiddies Care",
       "facilityType": "HOME",
@@ -3063,56 +3013,6 @@
         "nursery": 0,
         "preschool": 0,
         "schoolAge": 3
-      }
-    },
-    {
-      "sourceId": "3038",
-      "displayName": "Harrow Co-operative Children's Centre Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "550 Harrow Street",
-      "city": "Winnipeg",
-      "postalCode": "R3M 3A2",
-      "neighbourhood": "GRANT PARK",
-      "region": "WINNIPEG",
-      "latitude": 49.858102,
-      "longitude": -97.156336,
-      "hideLocation": false,
-      "phone": null,
-      "email": "Harrowdaycare@mymts.net",
-      "website": "http://www.harrowdaycare.ca",
-      "sourceLastModified": "2026-07-22T13:38:38.8330461",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "101459",
-      "displayName": "Harrow Co-operative Children's Centre Inc. Infant & Preschool",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "611 Guelph Street",
-      "city": "Winnipeg",
-      "postalCode": "R3M 2B6",
-      "neighbourhood": "GRANT PARK",
-      "region": "WINNIPEG",
-      "latitude": 49.85803,
-      "longitude": -97.158193,
-      "hideLocation": false,
-      "phone": null,
-      "email": "harrowdaycare@mymts.net",
-      "website": "http://www.harrowdaycare.ca",
-      "sourceLastModified": "2026-07-22T13:38:52.042386",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
       }
     },
     {
@@ -4091,31 +3991,6 @@
       }
     },
     {
-      "sourceId": "1189",
-      "displayName": "Learning and Growing Day Care Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "3659 Roblin Boulevard",
-      "city": "Winnipeg",
-      "postalCode": "R3R 0E1",
-      "neighbourhood": "VIALOUX",
-      "region": "WINNIPEG",
-      "latitude": 49.868728,
-      "longitude": -97.261276,
-      "hideLocation": false,
-      "phone": null,
-      "email": "lgdinfo@shaw.ca",
-      "website": null,
-      "sourceLastModified": "2026-12-01T14:04:13.4107256",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "102795",
       "displayName": "Lee Home Daycare",
       "facilityType": "HOME",
@@ -4412,31 +4287,6 @@
         "infant": 0,
         "nursery": 0,
         "preschool": 1,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "1070",
-      "displayName": "Little Bo-Peep Early Learning Centre Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "906 Cottonwood Road",
-      "city": "Winnipeg",
-      "postalCode": "R2J 1G2",
-      "neighbourhood": "WINDSOR PARK",
-      "region": "WINNIPEG",
-      "latitude": 49.86048,
-      "longitude": -97.079808,
-      "hideLocation": false,
-      "phone": null,
-      "email": "littlebo@mts.net",
-      "website": null,
-      "sourceLastModified": "2025-05-20T14:57:57.922877",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
         "schoolAge": 0
       }
     },
@@ -5558,31 +5408,6 @@
       "email": "bonnieash@maccpf.ca",
       "website": "http://www.maccpf.ca",
       "sourceLastModified": "2023-10-23T14:59:19.9193989",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "100259",
-      "displayName": "Morrow Early Learning & Child Development (Dr. D. W. Penner School)",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "121 Hazelwood Crescent",
-      "city": "Winnipeg",
-      "postalCode": "R2M 4E4",
-      "neighbourhood": "MEADOWOOD",
-      "region": "WINNIPEG",
-      "latitude": 49.82424,
-      "longitude": -97.1088,
-      "hideLocation": false,
-      "phone": null,
-      "email": "bonnieash@maccpf.ca",
-      "website": "http://www.maccpf.ca",
-      "sourceLastModified": "2023-10-23T14:59:39.1013138",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
