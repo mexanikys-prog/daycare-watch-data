@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T02:30:46.374Z",
+  "generatedAt": "2026-12-15T12:30:44.114Z",
   "changes": [
     {
       "detectedAt": "2026-12-10T16:31:06.837Z",
@@ -192,15 +192,6 @@
     },
     {
       "detectedAt": "2026-11-30T20:31:07.744Z",
-      "facilityId": "5535",
-      "facilityName": "Jacqueline Childs",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-11-30T20:31:07.744Z",
       "facilityId": "101527",
       "facilityName": "Nova Montessori Preschool Inc.",
       "ageGroup": "preschool",
@@ -327,15 +318,6 @@
     },
     {
       "detectedAt": "2026-11-23T22:30:46.901Z",
-      "facilityId": "102775",
-      "facilityName": "Les Bourgeons",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-11-23T22:30:46.901Z",
       "facilityId": "2023",
       "facilityName": "Winakwa Nursery School Inc.",
       "ageGroup": "preschool",
@@ -359,15 +341,6 @@
       "ageGroup": "nursery",
       "oldValue": 0,
       "newValue": 2,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-11-23T16:30:47.756Z",
-      "facilityId": "5535",
-      "facilityName": "Jacqueline Childs",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
       "changeType": "VACANCY_OPENED"
     },
     {
@@ -560,24 +533,6 @@
       "changeType": "VACANCY_CLOSED"
     },
     {
-      "detectedAt": "2026-11-16T16:30:34.142Z",
-      "facilityId": "102775",
-      "facilityName": "Les Bourgeons",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-11-16T16:30:34.142Z",
-      "facilityId": "102775",
-      "facilityName": "Les Bourgeons",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
       "detectedAt": "2026-11-16T14:30:30.076Z",
       "facilityId": "102040",
       "facilityName": "Corazon Family Home Child Care",
@@ -693,15 +648,6 @@
       "oldValue": 0,
       "newValue": 6,
       "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-11-16T12:30:37.899Z",
-      "facilityId": "102198",
-      "facilityName": "Hapi Haus Family Child Care",
-      "ageGroup": "schoolAge",
-      "oldValue": 2,
-      "newValue": 1,
-      "changeType": "VACANCY_DECREASED"
     },
     {
       "detectedAt": "2026-11-13T14:31:10.196Z",
@@ -884,24 +830,6 @@
       "changeType": "VACANCY_OPENED"
     },
     {
-      "detectedAt": "2026-11-02T20:30:40.659Z",
-      "facilityId": "5535",
-      "facilityName": "Jacqueline Childs",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-11-02T20:30:40.659Z",
-      "facilityId": "5535",
-      "facilityName": "Jacqueline Childs",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
       "detectedAt": "2026-11-02T18:30:42.300Z",
       "facilityId": "3063",
       "facilityName": "Victoria Albert Day Care Inc.",
@@ -1080,15 +1008,6 @@
       "oldValue": 0,
       "newValue": 2,
       "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-10-26T16:31:16.738Z",
-      "facilityId": "102768",
-      "facilityName": "Green Valley Child Care",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 2,
-      "changeType": "VACANCY_INCREASED"
     },
     {
       "detectedAt": "2026-10-26T16:31:16.738Z",
@@ -1353,24 +1272,6 @@
     },
     {
       "detectedAt": "2026-10-05T16:31:51.722Z",
-      "facilityId": "5535",
-      "facilityName": "Jacqueline Childs",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-10-05T16:31:51.722Z",
-      "facilityId": "5535",
-      "facilityName": "Jacqueline Childs",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-10-05T16:31:51.722Z",
       "facilityId": "102073",
       "facilityName": "Jay, Jay & Jay's Family Child Care",
       "ageGroup": "preschool",
@@ -1485,15 +1386,6 @@
       "oldValue": 1,
       "newValue": 0,
       "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-30T00:31:04.847Z",
-      "facilityId": "102775",
-      "facilityName": "Les Bourgeons",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
     },
     {
       "detectedAt": "2026-09-29T12:31:24.154Z",

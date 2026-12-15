@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T02:30:46.374Z",
+  "generatedAt": "2026-12-15T12:30:44.114Z",
   "countryCode": "ca",
   "provinceCode": "mb",
   "cityCode": "winnipeg",
@@ -7,12 +7,12 @@
   "sourceKey": "manitoba-child-care-search",
   "source": "Manitoba Child Care Search",
   "city": "Winnipeg",
-  "facilityCount": 404,
+  "facilityCount": 398,
   "summary": {
-    "infant": 23,
+    "infant": 21,
     "nursery": 24,
-    "preschool": 66,
-    "schoolAge": 73
+    "preschool": 63,
+    "schoolAge": 71
   },
   "facilities": [
     {
@@ -1008,31 +1008,6 @@
       "email": "info@brightlingacademy.ca",
       "website": "https://www.brightlingacademy.ca/",
       "sourceLastModified": "2026-10-16T19:15:50.3541624",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "102891",
-      "displayName": "Bumble Bee Early Learning Centre Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "1770 King Edward  Street",
-      "city": "Winnipeg",
-      "postalCode": "R2R 0N1",
-      "neighbourhood": "BROOKLANDS",
-      "region": "WINNIPEG",
-      "latitude": null,
-      "longitude": null,
-      "hideLocation": false,
-      "phone": "(204) 221-0024",
-      "email": "elc@bumble-b.ca",
-      "website": null,
-      "sourceLastModified": "2026-12-07T12:27:10.9952842",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -2991,31 +2966,6 @@
       }
     },
     {
-      "sourceId": "102768",
-      "displayName": "Green Valley Child Care",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "1558 Pritchard Avenue",
-      "city": "Winnipeg",
-      "postalCode": "R2X 0H7",
-      "neighbourhood": "BURROWS - KEEWATIN",
-      "region": "WINNIPEG",
-      "latitude": 49.881933,
-      "longitude": -97.0721,
-      "hideLocation": false,
-      "phone": "(204) 999-5807",
-      "email": "greenvalleychildcare1@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T12:45:33.8713341",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 2,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "2219",
       "displayName": "Greendell Tiny Tots Nursery School",
       "facilityType": "NURSERY",
@@ -3113,31 +3063,6 @@
         "nursery": 0,
         "preschool": 0,
         "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "102198",
-      "displayName": "Hapi Haus Family Child Care",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "2142 Manitoba Avenue",
-      "city": "Winnipeg",
-      "postalCode": "R2R 1N8",
-      "neighbourhood": "TYNDALL PARK",
-      "region": "WINNIPEG",
-      "latitude": 49.934304,
-      "longitude": -97.21401,
-      "hideLocation": false,
-      "phone": null,
-      "email": "pocholo0408@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T17:18:32.9913526",
-      "vacancies": {
-        "infant": 2,
-        "nursery": 0,
-        "preschool": 1,
-        "schoolAge": 1
       }
     },
     {
@@ -3562,31 +3487,6 @@
         "infant": 0,
         "nursery": 0,
         "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "5535",
-      "displayName": "Jacqueline Childs",
-      "facilityType": "HOME",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "595 Adsum Drive",
-      "city": "Winnipeg",
-      "postalCode": "R2P 1J2",
-      "neighbourhood": "MANDALAY WEST",
-      "region": "WINNIPEG",
-      "latitude": 49.955516,
-      "longitude": -97.182165,
-      "hideLocation": false,
-      "phone": null,
-      "email": "jackiechilds17@shaw.ca",
-      "website": null,
-      "sourceLastModified": "2026-12-07T21:38:50.70036",
-      "vacancies": {
-        "infant": 1,
-        "nursery": 0,
-        "preschool": 1,
         "schoolAge": 0
       }
     },
@@ -4388,31 +4288,6 @@
         "nursery": 0,
         "preschool": 0,
         "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "102775",
-      "displayName": "Les Bourgeons",
-      "facilityType": "HOME",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "117 Wayfarer's Haven",
-      "city": "Winnipeg",
-      "postalCode": "R3X 1Z3",
-      "neighbourhood": "ISLAND LAKES",
-      "region": "WINNIPEG",
-      "latitude": 49.833211,
-      "longitude": -97.060213,
-      "hideLocation": false,
-      "phone": "(204) 583-1552",
-      "email": null,
-      "website": null,
-      "sourceLastModified": "2026-12-07T19:16:29.8421247",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 3
       }
     },
     {
@@ -6758,31 +6633,6 @@
       "email": "nsousa919@gmail.com",
       "website": null,
       "sourceLastModified": "2026-12-07T21:26:31.6718169",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "3103",
-      "displayName": "Pacific Junction School Age Centre Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "15-715 Cathcart Street",
-      "city": "Winnipeg",
-      "postalCode": "R3R 3M7",
-      "neighbourhood": "ELMHURST",
-      "region": "WINNIPEG",
-      "latitude": 49.850855,
-      "longitude": -97.253841,
-      "hideLocation": false,
-      "phone": "(204) 228-6796",
-      "email": "purplej@mts.net",
-      "website": null,
-      "sourceLastModified": "2026-09-18T20:59:56.1276574",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
