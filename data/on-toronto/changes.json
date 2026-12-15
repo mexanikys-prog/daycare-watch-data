@@ -1,6 +1,78 @@
 {
-  "generatedAt": "2026-12-14T13:30:44.567Z",
+  "generatedAt": "2026-12-15T13:30:46.179Z",
   "changes": [
+    {
+      "detectedAt": "2026-12-15T13:30:46.179Z",
+      "facilityId": "toronto:837099",
+      "facilityName": "Fraser School - Community Day Care Centre",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-15T13:30:46.179Z",
+      "facilityId": "toronto:837099",
+      "facilityName": "Fraser School - Community Day Care Centre",
+      "ageGroup": "schoolAge",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-15T13:30:46.179Z",
+      "facilityId": "toronto:30079804",
+      "facilityName": "Garderie Rayon De Soleil",
+      "ageGroup": "nursery",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-15T13:30:46.179Z",
+      "facilityId": "toronto:566907",
+      "facilityName": "Muppets Preschool Centre (Victoria Village)",
+      "ageGroup": "preschool",
+      "oldValue": 0,
+      "newValue": 1,
+      "changeType": "VACANCY_OPENED"
+    },
+    {
+      "detectedAt": "2026-12-15T13:30:46.179Z",
+      "facilityId": "toronto:561844",
+      "facilityName": "North York Jr Ymca",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-15T13:30:46.179Z",
+      "facilityId": "toronto:9487216",
+      "facilityName": "Petit Pearson Child Care",
+      "ageGroup": "schoolAge",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-15T13:30:46.179Z",
+      "facilityId": "toronto:8929147",
+      "facilityName": "Pride In Heritage Children's Centre",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
+    {
+      "detectedAt": "2026-12-15T13:30:46.179Z",
+      "facilityId": "toronto:20231832",
+      "facilityName": "York Mills Child Care Centre",
+      "ageGroup": "preschool",
+      "oldValue": 1,
+      "newValue": 0,
+      "changeType": "VACANCY_CLOSED"
+    },
     {
       "detectedAt": "2026-12-14T13:30:44.567Z",
       "facilityId": "toronto:307066",
@@ -6819,15 +6891,6 @@
       "facilityId": "toronto:574232",
       "facilityName": "Westown Early Learning And Child Care Centre",
       "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-15T16:55:05.336Z",
-      "facilityId": "toronto:13967930",
-      "facilityName": "Rawlinson Early Learning & Child Care Centre",
-      "ageGroup": "nursery",
       "oldValue": 1,
       "newValue": 0,
       "changeType": "VACANCY_CLOSED"
