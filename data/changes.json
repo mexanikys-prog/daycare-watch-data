@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T12:30:44.114Z",
+  "generatedAt": "2026-12-15T14:30:44.081Z",
   "changes": [
     {
       "detectedAt": "2026-12-10T16:31:06.837Z",
@@ -324,15 +324,6 @@
       "oldValue": 10,
       "newValue": 8,
       "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-11-23T16:30:47.756Z",
-      "facilityId": "101375",
-      "facilityName": "Asili Isse Home Day Care",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
     },
     {
       "detectedAt": "2026-11-23T16:30:47.756Z",
@@ -891,15 +882,6 @@
       "oldValue": 1,
       "newValue": 0,
       "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-10-30T20:30:32.352Z",
-      "facilityId": "101375",
-      "facilityName": "Asili Isse Home Day Care",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
     },
     {
       "detectedAt": "2026-10-30T14:30:31.819Z",
@@ -1550,15 +1532,6 @@
       "changeType": "VACANCY_CLOSED"
     },
     {
-      "detectedAt": "2026-09-28T14:31:32.110Z",
-      "facilityId": "2335",
-      "facilityName": "Winnipeg Military Family Resource Centre – Nursery School",
-      "ageGroup": "nursery",
-      "oldValue": 28,
-      "newValue": 22,
-      "changeType": "VACANCY_DECREASED"
-    },
-    {
       "detectedAt": "2026-09-24T19:58:48.532Z",
       "facilityId": "103118",
       "facilityName": "Rainbow Child Care Center Inc.",
@@ -1782,51 +1755,6 @@
       "oldValue": 8,
       "newValue": 15,
       "changeType": "VACANCY_INCREASED"
-    },
-    {
-      "detectedAt": "2026-09-16T12:50:21.508Z",
-      "facilityId": "103161",
-      "facilityName": "Dimpal Surati",
-      "ageGroup": "infant",
-      "oldValue": 3,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-16T12:50:21.508Z",
-      "facilityId": "103161",
-      "facilityName": "Dimpal Surati",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-16T12:50:21.508Z",
-      "facilityId": "103161",
-      "facilityName": "Dimpal Surati",
-      "ageGroup": "schoolAge",
-      "oldValue": 2,
-      "newValue": 1,
-      "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-09-16T12:50:21.508Z",
-      "facilityId": "102672",
-      "facilityName": "Fatoumata Doumbia",
-      "ageGroup": "schoolAge",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-16T12:50:21.508Z",
-      "facilityId": "103121",
-      "facilityName": "Little Star Child Care",
-      "ageGroup": "schoolAge",
-      "oldValue": 0,
-      "newValue": 2,
-      "changeType": "VACANCY_OPENED"
     }
   ]
 }

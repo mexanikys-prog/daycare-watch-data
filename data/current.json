@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T12:30:44.114Z",
+  "generatedAt": "2026-12-15T14:30:44.081Z",
   "countryCode": "ca",
   "provinceCode": "mb",
   "cityCode": "winnipeg",
@@ -7,12 +7,12 @@
   "sourceKey": "manitoba-child-care-search",
   "source": "Manitoba Child Care Search",
   "city": "Winnipeg",
-  "facilityCount": 398,
+  "facilityCount": 392,
   "summary": {
     "infant": 21,
-    "nursery": 24,
+    "nursery": 23,
     "preschool": 63,
-    "schoolAge": 71
+    "schoolAge": 70
   },
   "facilities": [
     {
@@ -488,31 +488,6 @@
         "nursery": 0,
         "preschool": 0,
         "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "101375",
-      "displayName": "Asili Isse Home Day Care",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "561  Agnes Street",
-      "city": "Winnipeg",
-      "postalCode": "R3G 1N7",
-      "neighbourhood": "ST. MATTHEWS",
-      "region": "WINNIPEG",
-      "latitude": 49.881358,
-      "longitude": -97.072094,
-      "hideLocation": false,
-      "phone": "(204) 582-0119",
-      "email": "asiliisse@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T15:53:17.5043759",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 3
       }
     },
     {
@@ -1966,31 +1941,6 @@
       }
     },
     {
-      "sourceId": "102490",
-      "displayName": "Duenas Family Daycare",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "451  Melbourne Avenue",
-      "city": "Winnipeg",
-      "postalCode": "R2K 1B3",
-      "neighbourhood": "MUNROE WEST",
-      "region": "WINNIPEG",
-      "latitude": 49.922166,
-      "longitude": -97.094916,
-      "hideLocation": false,
-      "phone": null,
-      "email": "duenas.lourdes@ymail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-02T21:20:53.3171692",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "101810",
       "displayName": "E. Gloria Ramirez",
       "facilityType": "HOME",
@@ -2258,31 +2208,6 @@
       "email": "cexplorers@shaw.ca",
       "website": null,
       "sourceLastModified": "2026-12-09T15:33:24.9874969",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "100087",
-      "displayName": "Ezzy's Day Care",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "14  Kowall Bay",
-      "city": "Winnipeg",
-      "postalCode": "R2P 1A6",
-      "neighbourhood": "THE MAPLES",
-      "region": "WINNIPEG",
-      "latitude": 49.952591,
-      "longitude": -97.179985,
-      "hideLocation": false,
-      "phone": "(204) 697-3910",
-      "email": "emoura@shaw.ca",
-      "website": null,
-      "sourceLastModified": "2026-12-07T15:03:03.8750034",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -4462,31 +4387,6 @@
         "infant": 0,
         "nursery": 0,
         "preschool": 2,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "100930",
-      "displayName": "Linden Meadows Child Care",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "335  Lindenwood Drive E",
-      "city": "Winnipeg",
-      "postalCode": "R3P 2H1",
-      "neighbourhood": "LINDENWOODS",
-      "region": "WINNIPEG",
-      "latitude": 49.829571,
-      "longitude": -97.193114,
-      "hideLocation": false,
-      "phone": null,
-      "email": "lindenmeadowscc@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-08T12:54:58.4929645",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
         "schoolAge": 0
       }
     },
@@ -8466,31 +8366,6 @@
       }
     },
     {
-      "sourceId": "7032",
-      "displayName": "Taking Care!",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "276 Colony Street",
-      "city": "Winnipeg",
-      "postalCode": "R3C 1W3",
-      "neighbourhood": "WEST BROADWAY",
-      "region": "WINNIPEG",
-      "latitude": 49.888631,
-      "longitude": -97.15142,
-      "hideLocation": false,
-      "phone": "(204) 925-1692",
-      "email": "Agreenhalgh@takingcharge.org",
-      "website": "https://takingcharge.org/",
-      "sourceLastModified": "2026-12-07T13:21:18.4331033",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "102852",
       "displayName": "Teacher Nanay's Home Daycare",
       "facilityType": "HOME",
@@ -9361,31 +9236,6 @@
       "vacancies": {
         "infant": 0,
         "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "2335",
-      "displayName": "Winnipeg Military Family Resource Centre – Nursery School",
-      "facilityType": "NURSERY",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "642  Wihuri Road",
-      "city": "Winnipeg",
-      "postalCode": "R3N 1W8",
-      "neighbourhood": "JAMESWOOD",
-      "region": "WINNIPEG",
-      "latitude": 49.892341,
-      "longitude": -97.257986,
-      "hideLocation": false,
-      "phone": "(204) 833-2500",
-      "email": "corinne.reyes@winnipegmfrc.ca",
-      "website": "https://cfmws.ca/winnipeg/mfrc-nursery-school",
-      "sourceLastModified": "2026-09-28T13:00:15.79711",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 22,
         "preschool": 0,
         "schoolAge": 0
       }
