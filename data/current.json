@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T14:30:53.079Z",
+  "generatedAt": "2026-12-16T16:30:44.738Z",
   "countryCode": "ca",
   "provinceCode": "mb",
   "cityCode": "winnipeg",
@@ -7,10 +7,10 @@
   "sourceKey": "manitoba-child-care-search",
   "source": "Manitoba Child Care Search",
   "city": "Winnipeg",
-  "facilityCount": 369,
+  "facilityCount": 364,
   "summary": {
-    "infant": 18,
-    "nursery": 23,
+    "infant": 19,
+    "nursery": 21,
     "preschool": 59,
     "schoolAge": 67
   },
@@ -286,31 +286,6 @@
       "vacancies": {
         "infant": 0,
         "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "2176",
-      "displayName": "Angus McKay Nursery School Incorporated",
-      "facilityType": "NURSERY",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "850  Woodvale Street",
-      "city": "Winnipeg",
-      "postalCode": "R2K 2G8",
-      "neighbourhood": "KILDONAN DRIVE",
-      "region": "WINNIPEG",
-      "latitude": 49.930904,
-      "longitude": -97.106199,
-      "hideLocation": false,
-      "phone": null,
-      "email": "angusnursery@gmail.com",
-      "website": "http://www.angusmckaynursery.com",
-      "sourceLastModified": "2026-12-07T14:45:57.3106018",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 10,
         "preschool": 0,
         "schoolAge": 0
       }
@@ -2541,6 +2516,31 @@
       }
     },
     {
+      "sourceId": "102354",
+      "displayName": "Garderie Chez Hope",
+      "facilityType": "HOME",
+      "businessType": "For-Profit",
+      "fundingType": "Funded",
+      "address": "103  Larry Vickar Drive E",
+      "city": "Winnipeg",
+      "postalCode": "R3W 0J9",
+      "neighbourhood": "RADISSON",
+      "region": "WINNIPEG",
+      "latitude": 49.900555,
+      "longitude": -97.043334,
+      "hideLocation": false,
+      "phone": null,
+      "email": "garderiehope@gmail.com",
+      "website": null,
+      "sourceLastModified": "2026-12-16T15:55:14.9996926",
+      "vacancies": {
+        "infant": 1,
+        "nursery": 0,
+        "preschool": 0,
+        "schoolAge": 0
+      }
+    },
+    {
       "sourceId": "101003",
       "displayName": "Garderie familiale Chez Chantal",
       "facilityType": "HOME",
@@ -3641,31 +3641,6 @@
       }
     },
     {
-      "sourceId": "103004",
-      "displayName": "Kirandeep Kaur Dhillon",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Non Funded",
-      "address": "35 Ritchie Street",
-      "city": "Winnipeg",
-      "postalCode": "R2P 2B1",
-      "neighbourhood": "MANDALAY WEST",
-      "region": "WINNIPEG",
-      "latitude": null,
-      "longitude": null,
-      "hideLocation": false,
-      "phone": null,
-      "email": "kirandeepdhillon814@yahoo.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T15:25:28.5436291",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "2009",
       "displayName": "Kirkfield-Westwood Nursery School",
       "facilityType": "NURSERY",
@@ -4716,31 +4691,6 @@
       }
     },
     {
-      "sourceId": "101731",
-      "displayName": "Manalo Family Child Care Home",
-      "facilityType": "HOME",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "428  Dalton Street",
-      "city": "Winnipeg",
-      "postalCode": "R2X 2C6",
-      "neighbourhood": "ROBERTSON",
-      "region": "WINNIPEG",
-      "latitude": 49.931447,
-      "longitude": -97.161044,
-      "hideLocation": false,
-      "phone": null,
-      "email": "AidaNovillamanalo@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T12:54:41.83073",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "1278",
       "displayName": "Manidoo Gi Miini Gonaan/R.B. Russell Infant Centre Inc.",
       "facilityType": "CENTRE",
@@ -5238,56 +5188,6 @@
         "nursery": 4,
         "preschool": 48,
         "schoolAge": 3
-      }
-    },
-    {
-      "sourceId": "100530",
-      "displayName": "Morrow Early Learning & Child Development (Centre 24/7)",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "533  St. Anne's Road",
-      "city": "Winnipeg",
-      "postalCode": "R2M 3E8",
-      "neighbourhood": "LAVALLEE",
-      "region": "WINNIPEG",
-      "latitude": 49.839797,
-      "longitude": -97.092986,
-      "hideLocation": false,
-      "phone": null,
-      "email": "bonnieash@maccpf.ca",
-      "website": "http://www.maccpf.ca",
-      "sourceLastModified": "2023-10-23T14:59:19.9193989",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "1290",
-      "displayName": "Morrow Early Learning & Child Development (Hastings School)",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "50 Hastings Boulevard",
-      "city": "Winnipeg",
-      "postalCode": "R2M 2E3",
-      "neighbourhood": "PULBERRY",
-      "region": "WINNIPEG",
-      "latitude": 49.8369,
-      "longitude": -97.116582,
-      "hideLocation": false,
-      "phone": null,
-      "email": "bonnieash@maccpf.ca",
-      "website": "http://www.maccpf.ca",
-      "sourceLastModified": "2023-10-23T15:00:12.3158578",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
       }
     },
     {
@@ -8562,31 +8462,6 @@
         "infant": 0,
         "nursery": 0,
         "preschool": 8,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "2165",
-      "displayName": "Windsor Community Centre Tiny Tots",
-      "facilityType": "NURSERY",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "99  Springside Drive",
-      "city": "Winnipeg",
-      "postalCode": "R2M 5A7",
-      "neighbourhood": "ELM PARK",
-      "region": "WINNIPEG",
-      "latitude": 49.853625,
-      "longitude": -97.120121,
-      "hideLocation": false,
-      "phone": null,
-      "email": "tinytots@windsorcc.ca",
-      "website": "http://www.windsorcc.ca",
-      "sourceLastModified": "2026-11-16T13:41:27.7448422",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 2,
-        "preschool": 0,
         "schoolAge": 0
       }
     },
