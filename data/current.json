@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T00:30:48.509Z",
+  "generatedAt": "2026-12-16T02:30:44.695Z",
   "countryCode": "ca",
   "provinceCode": "mb",
   "cityCode": "winnipeg",
@@ -7,7 +7,7 @@
   "sourceKey": "manitoba-child-care-search",
   "source": "Manitoba Child Care Search",
   "city": "Winnipeg",
-  "facilityCount": 374,
+  "facilityCount": 372,
   "summary": {
     "infant": 18,
     "nursery": 23,
@@ -766,31 +766,6 @@
       }
     },
     {
-      "sourceId": "103076",
-      "displayName": "Blessed Child Home Daycare",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "1195 Polson  Avenue",
-      "city": "Winnipeg",
-      "postalCode": "R2X 1N1",
-      "neighbourhood": "SHAUGHNESSY PARK",
-      "region": "WINNIPEG",
-      "latitude": 49.939426,
-      "longitude": -97.16385,
-      "hideLocation": false,
-      "phone": null,
-      "email": "celynpapa@yahoo.com",
-      "website": null,
-      "sourceLastModified": "2026-12-12T05:00:58.2703351",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "103129",
       "displayName": "Blooming Blossoms Learning Centre Inc.",
       "facilityType": "HOME",
@@ -1158,31 +1133,6 @@
       "email": "cyi@mymts.net",
       "website": null,
       "sourceLastModified": "2026-07-20T12:26:51.1893581",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "9007",
-      "displayName": "Carpy Lopez & Fabian Albarran",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "346 Larsen Avenue",
-      "city": "Winnipeg",
-      "postalCode": "R2K 1R2",
-      "neighbourhood": "CHALMERS",
-      "region": "WINNIPEG",
-      "latitude": 49.915852,
-      "longitude": -97.10728,
-      "hideLocation": false,
-      "phone": null,
-      "email": "carpyc@shaw.ca",
-      "website": null,
-      "sourceLastModified": "2026-12-07T12:21:32.7544804",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
