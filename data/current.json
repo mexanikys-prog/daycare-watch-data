@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T18:30:44.961Z",
+  "generatedAt": "2026-12-16T20:30:45.688Z",
   "countryCode": "ca",
   "provinceCode": "mb",
   "cityCode": "winnipeg",
@@ -7,7 +7,7 @@
   "sourceKey": "manitoba-child-care-search",
   "source": "Manitoba Child Care Search",
   "city": "Winnipeg",
-  "facilityCount": 361,
+  "facilityCount": 360,
   "summary": {
     "infant": 19,
     "nursery": 21,
@@ -332,7 +332,7 @@
       "phone": "(204) 786-1375",
       "email": null,
       "website": null,
-      "sourceLastModified": "2026-12-07T13:14:44.1454552",
+      "sourceLastModified": "2026-12-16T19:18:00.8240645",
       "vacancies": {
         "infant": 1,
         "nursery": 0,
@@ -2962,31 +2962,6 @@
         "infant": 0,
         "nursery": 0,
         "preschool": 1,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "102965",
-      "displayName": "Heritage Park Children's Programs Inc. - Athlone",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "110 Athlone Drive",
-      "city": "Winnipeg",
-      "postalCode": "R3J 3L4",
-      "neighbourhood": "BRUCE PARK",
-      "region": "WINNIPEG",
-      "latitude": 49.895422,
-      "longitude": -97.138515,
-      "hideLocation": false,
-      "phone": null,
-      "email": "hpcpexecutivedirector@shaw.ca",
-      "website": "http://www.HeritageParkChildrensPrograms.com",
-      "sourceLastModified": "2026-12-07T12:26:55.1711667",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
         "schoolAge": 0
       }
     },
