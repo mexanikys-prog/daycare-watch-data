@@ -1,17 +1,16 @@
 {
   "version": 1,
-  "publicationGeneratedAt": "2026-12-15T13:30:46.179Z",
+  "publicationGeneratedAt": "2026-12-16T13:30:47.753Z",
   "data": {
     "status": "OK",
-    "updatedAt": "2026-12-15T13:30:46.179Z"
+    "updatedAt": "2026-12-16T13:30:47.753Z"
   },
   "enrichment": {
-    "status": "DEGRADED",
-    "updatedAt": "2026-12-15T13:30:46.179Z",
-    "detail": "Toronto postal sources failed. FeatureServer: The operation was aborted due to timeout; MapServer: The operation was aborted due to timeout"
+    "status": "OK",
+    "updatedAt": "2026-12-16T13:30:47.753Z"
   },
   "alerts": {
-    "status": "OK",
-    "updatedAt": "2026-12-15T13:45:47Z"
+    "status": "PENDING",
+    "updatedAt": "2026-12-16T13:30:47.753Z"
   }
 }
