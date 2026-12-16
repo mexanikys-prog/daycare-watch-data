@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:30:44.738Z",
+  "generatedAt": "2026-12-16T18:30:44.961Z",
   "changes": [
     {
       "detectedAt": "2026-12-10T16:31:06.837Z",
@@ -650,15 +650,6 @@
       "changeType": "VACANCY_OPENED"
     },
     {
-      "detectedAt": "2026-11-09T14:30:22.361Z",
-      "facilityId": "9345",
-      "facilityName": "Maria Cordeiro",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
       "detectedAt": "2026-11-09T12:30:27.358Z",
       "facilityId": "101345",
       "facilityName": "Milagros E Gatpayat",
@@ -1019,15 +1010,6 @@
       "changeType": "VACANCY_INCREASED"
     },
     {
-      "detectedAt": "2026-10-13T20:36:19.892Z",
-      "facilityId": "9345",
-      "facilityName": "Maria Cordeiro",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
       "detectedAt": "2026-10-12T22:30:32.319Z",
       "facilityId": "102857",
       "facilityName": "Olabisi Oladunjoye",
@@ -1179,33 +1161,6 @@
       "oldValue": 2,
       "newValue": 0,
       "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-10-01T20:31:37.387Z",
-      "facilityId": "9345",
-      "facilityName": "Maria Cordeiro",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-10-01T20:31:37.387Z",
-      "facilityId": "9345",
-      "facilityName": "Maria Cordeiro",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-10-01T20:31:37.387Z",
-      "facilityId": "9345",
-      "facilityName": "Maria Cordeiro",
-      "ageGroup": "schoolAge",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
     },
     {
       "detectedAt": "2026-10-01T20:31:37.387Z",
