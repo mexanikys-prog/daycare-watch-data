@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T22:30:46.616Z",
+  "generatedAt": "2026-12-16T00:30:48.509Z",
   "changes": [
     {
       "detectedAt": "2026-12-10T16:31:06.837Z",
@@ -290,24 +290,6 @@
       "changeType": "VACANCY_OPENED"
     },
     {
-      "detectedAt": "2026-11-23T16:30:47.756Z",
-      "facilityId": "102376",
-      "facilityName": "Vipon Walia",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 2,
-      "changeType": "VACANCY_INCREASED"
-    },
-    {
-      "detectedAt": "2026-11-23T16:30:47.756Z",
-      "facilityId": "102376",
-      "facilityName": "Vipon Walia",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
       "detectedAt": "2026-11-23T14:30:47.768Z",
       "facilityId": "1001",
       "facilityName": "Aleph-Bet Child Life Enrichment Program Inc.",
@@ -461,15 +443,6 @@
       "changeType": "VACANCY_OPENED"
     },
     {
-      "detectedAt": "2026-11-17T02:30:30.954Z",
-      "facilityId": "102376",
-      "facilityName": "Vipon Walia",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
       "detectedAt": "2026-11-17T00:30:28.876Z",
       "facilityId": "103226",
       "facilityName": "Bright Origins Daycare",
@@ -609,15 +582,6 @@
       "facilityId": "9238",
       "facilityName": "Yours and Ours Day Care Inc.",
       "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-11-10T14:30:31.665Z",
-      "facilityId": "102376",
-      "facilityName": "Vipon Walia",
-      "ageGroup": "infant",
       "oldValue": 0,
       "newValue": 1,
       "changeType": "VACANCY_OPENED"
@@ -891,15 +855,6 @@
       "oldValue": 0,
       "newValue": 1,
       "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-10-27T02:31:16.499Z",
-      "facilityId": "102376",
-      "facilityName": "Vipon Walia",
-      "ageGroup": "preschool",
-      "oldValue": 2,
-      "newValue": 1,
-      "changeType": "VACANCY_DECREASED"
     },
     {
       "detectedAt": "2026-10-27T00:31:13.548Z",

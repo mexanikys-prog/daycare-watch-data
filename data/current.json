@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T22:30:46.616Z",
+  "generatedAt": "2026-12-16T00:30:48.509Z",
   "countryCode": "ca",
   "provinceCode": "mb",
   "cityCode": "winnipeg",
@@ -7,11 +7,11 @@
   "sourceKey": "manitoba-child-care-search",
   "source": "Manitoba Child Care Search",
   "city": "Winnipeg",
-  "facilityCount": 376,
+  "facilityCount": 374,
   "summary": {
-    "infant": 19,
+    "infant": 18,
     "nursery": 23,
-    "preschool": 60,
+    "preschool": 59,
     "schoolAge": 68
   },
   "facilities": [
@@ -7141,31 +7141,6 @@
       }
     },
     {
-      "sourceId": "1051",
-      "displayName": "Shepherd's Care Day Nursery Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "1188 Jefferson Avenue",
-      "city": "Winnipeg",
-      "postalCode": "R2P 0C7",
-      "neighbourhood": "THE MAPLES",
-      "region": "WINNIPEG",
-      "latitude": 49.950028,
-      "longitude": -97.169256,
-      "hideLocation": false,
-      "phone": null,
-      "email": "scdn@scdndaycare.ca",
-      "website": "https://www.scdndaycare.ca",
-      "sourceLastModified": "2026-12-07T13:07:03.2493366",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "102983",
       "displayName": "Sheryl Gardiola",
       "facilityType": "HOME",
@@ -8562,31 +8537,6 @@
         "infant": 0,
         "nursery": 0,
         "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "102376",
-      "displayName": "Vipon Walia",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "14  Roshni Bay",
-      "city": "Winnipeg",
-      "postalCode": "R2P 1R1",
-      "neighbourhood": "AMBER TRAILS",
-      "region": "WINNIPEG",
-      "latitude": 49.962795,
-      "longitude": -97.180257,
-      "hideLocation": false,
-      "phone": "(431) 999-0141",
-      "email": null,
-      "website": null,
-      "sourceLastModified": "2026-12-08T23:20:58.222734",
-      "vacancies": {
-        "infant": 2,
-        "nursery": 0,
-        "preschool": 1,
         "schoolAge": 0
       }
     },
