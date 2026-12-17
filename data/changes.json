@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:30:42.124Z",
+  "generatedAt": "2026-12-17T14:30:45.372Z",
   "changes": [
     {
       "detectedAt": "2026-12-10T16:31:06.837Z",
@@ -135,15 +135,6 @@
       "oldValue": 1,
       "newValue": 0,
       "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-12-01T20:30:41.472Z",
-      "facilityId": "2016",
-      "facilityName": "Richmond Kings Nursery School Inc.",
-      "ageGroup": "nursery",
-      "oldValue": 8,
-      "newValue": 7,
-      "changeType": "VACANCY_DECREASED"
     },
     {
       "detectedAt": "2026-11-30T20:31:07.744Z",
@@ -1037,15 +1028,6 @@
       "changeType": "VACANCY_DECREASED"
     },
     {
-      "detectedAt": "2026-10-09T22:31:27.218Z",
-      "facilityId": "102043",
-      "facilityName": "Good Fortune Home Day Care",
-      "ageGroup": "schoolAge",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
       "detectedAt": "2026-10-08T00:31:08.736Z",
       "facilityId": "102895",
       "facilityName": "Star Smiles Daycare",
@@ -1199,15 +1181,6 @@
       "changeType": "VACANCY_OPENED"
     },
     {
-      "detectedAt": "2026-09-29T02:30:53.314Z",
-      "facilityId": "2016",
-      "facilityName": "Richmond Kings Nursery School Inc.",
-      "ageGroup": "nursery",
-      "oldValue": 0,
-      "newValue": 8,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
       "detectedAt": "2026-09-28T20:31:07.758Z",
       "facilityId": "103233",
       "facilityName": "Leila Bagheri",
@@ -1224,15 +1197,6 @@
       "oldValue": 0,
       "newValue": 1,
       "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-28T18:31:17.367Z",
-      "facilityId": "102043",
-      "facilityName": "Good Fortune Home Day Care",
-      "ageGroup": "schoolAge",
-      "oldValue": 3,
-      "newValue": 1,
-      "changeType": "VACANCY_DECREASED"
     },
     {
       "detectedAt": "2026-09-28T18:31:17.367Z",
@@ -1404,15 +1368,6 @@
       "oldValue": 1,
       "newValue": 0,
       "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-21T18:12:30.870Z",
-      "facilityId": "102043",
-      "facilityName": "Good Fortune Home Day Care",
-      "ageGroup": "schoolAge",
-      "oldValue": 0,
-      "newValue": 3,
-      "changeType": "VACANCY_OPENED"
     },
     {
       "detectedAt": "2026-09-21T18:12:30.870Z",

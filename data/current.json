@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:30:42.124Z",
+  "generatedAt": "2026-12-17T14:30:45.372Z",
   "countryCode": "ca",
   "provinceCode": "mb",
   "cityCode": "winnipeg",
@@ -7,10 +7,10 @@
   "sourceKey": "manitoba-child-care-search",
   "source": "Manitoba Child Care Search",
   "city": "Winnipeg",
-  "facilityCount": 360,
+  "facilityCount": 358,
   "summary": {
     "infant": 19,
-    "nursery": 21,
+    "nursery": 20,
     "preschool": 58,
     "schoolAge": 66
   },
@@ -2658,31 +2658,6 @@
       "email": "gerconnors@live.ca",
       "website": null,
       "sourceLastModified": "2026-10-21T13:13:13.4490975",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "102043",
-      "displayName": "Good Fortune Home Day Care",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "557 Johnson Avenue east",
-      "city": "Winnipeg",
-      "postalCode": "R2L 1A9",
-      "neighbourhood": "EAST ELMWOOD",
-      "region": "WINNIPEG",
-      "latitude": 49.908106,
-      "longitude": -97.095088,
-      "hideLocation": false,
-      "phone": "(204) 219-7118",
-      "email": null,
-      "website": null,
-      "sourceLastModified": "2026-12-07T15:23:18.3465217",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -6338,31 +6313,6 @@
         "nursery": 0,
         "preschool": 0,
         "schoolAge": 2
-      }
-    },
-    {
-      "sourceId": "2016",
-      "displayName": "Richmond Kings Nursery School Inc.",
-      "facilityType": "NURSERY",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "933 Summerside Avenue",
-      "city": "Winnipeg",
-      "postalCode": "R3T 4Y1",
-      "neighbourhood": "FORT RICHMOND",
-      "region": "WINNIPEG",
-      "latitude": 49.7919,
-      "longitude": -97.154937,
-      "hideLocation": false,
-      "phone": "(204) 275-6239",
-      "email": null,
-      "website": "https://www.rkns.ca/",
-      "sourceLastModified": "2026-12-08T14:46:49.1378066",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 7,
-        "preschool": 0,
-        "schoolAge": 0
       }
     },
     {
