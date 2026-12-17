@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T14:30:45.372Z",
+  "generatedAt": "2026-12-17T16:30:45.636Z",
   "countryCode": "ca",
   "provinceCode": "mb",
   "cityCode": "winnipeg",
@@ -7,7 +7,7 @@
   "sourceKey": "manitoba-child-care-search",
   "source": "Manitoba Child Care Search",
   "city": "Winnipeg",
-  "facilityCount": 358,
+  "facilityCount": 356,
   "summary": {
     "infant": 19,
     "nursery": 20,
@@ -558,31 +558,6 @@
       "email": "ross_lynx05@yahoo.com",
       "website": null,
       "sourceLastModified": "2026-12-07T23:09:05.9211269",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "3096",
-      "displayName": "Beaumont Day Care Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "5880  Betsworth Avenue",
-      "city": "Winnipeg",
-      "postalCode": "R3R 0J7",
-      "neighbourhood": "BETSWORTH",
-      "region": "WINNIPEG",
-      "latitude": 49.853242,
-      "longitude": -97.301064,
-      "hideLocation": false,
-      "phone": null,
-      "email": "beaumont@mymts.net",
-      "website": "https://beaumontdaycare.ca",
-      "sourceLastModified": "2026-07-20T18:27:17.5047358",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -7933,31 +7908,6 @@
       "email": "i.berdnikova@theuwsa.ca",
       "website": null,
       "sourceLastModified": "2025-04-29T15:02:03.2152099",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "1060",
-      "displayName": "Universal Day Care Centre Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "20 Donnelly Street",
-      "city": "Winnipeg",
-      "postalCode": "R3T 0S4",
-      "neighbourhood": "MAYBANK",
-      "region": "WINNIPEG",
-      "latitude": 49.836477,
-      "longitude": -97.159264,
-      "hideLocation": false,
-      "phone": null,
-      "email": "udcwaitlist@gmail.com",
-      "website": "http://myudc.net",
-      "sourceLastModified": "2026-12-07T12:56:39.2446579",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
