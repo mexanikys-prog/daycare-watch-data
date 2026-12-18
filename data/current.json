@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T16:30:27.908Z",
+  "generatedAt": "2026-12-18T18:30:31.253Z",
   "countryCode": "ca",
   "provinceCode": "mb",
   "cityCode": "winnipeg",
@@ -7,7 +7,7 @@
   "sourceKey": "manitoba-child-care-search",
   "source": "Manitoba Child Care Search",
   "city": "Winnipeg",
-  "facilityCount": 352,
+  "facilityCount": 351,
   "summary": {
     "infant": 19,
     "nursery": 20,
@@ -5333,31 +5333,6 @@
       "email": "tkrulicki@norwestcoop.ca",
       "website": "http://www.norwestcoop.ca",
       "sourceLastModified": "2025-11-17T15:09:29.5861167",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "100171",
-      "displayName": "North Kildonan Little Thinkers Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "71-B Burnett Avenue",
-      "city": "Winnipeg",
-      "postalCode": "R2G 1C2",
-      "neighbourhood": "MCLEOD INDUSTRIAL",
-      "region": "WINNIPEG",
-      "latitude": 49.931711,
-      "longitude": -97.062861,
-      "hideLocation": false,
-      "phone": null,
-      "email": "nklittlethinkers@gmail.com",
-      "website": "https://nklittlethinkers.childcare.link",
-      "sourceLastModified": "2026-12-07T16:53:36.0404311",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
