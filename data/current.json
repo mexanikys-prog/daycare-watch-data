@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T14:30:29.920Z",
+  "generatedAt": "2026-12-18T16:30:27.908Z",
   "countryCode": "ca",
   "provinceCode": "mb",
   "cityCode": "winnipeg",
@@ -7,7 +7,7 @@
   "sourceKey": "manitoba-child-care-search",
   "source": "Manitoba Child Care Search",
   "city": "Winnipeg",
-  "facilityCount": 355,
+  "facilityCount": 352,
   "summary": {
     "infant": 19,
     "nursery": 20,
@@ -6141,31 +6141,6 @@
       }
     },
     {
-      "sourceId": "9470",
-      "displayName": "Rainbow Day Nursery Inc. (Phase 2)",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "445 Island Shore Boulevard",
-      "city": "Winnipeg",
-      "postalCode": "R3X 2B4",
-      "neighbourhood": "ISLAND LAKES",
-      "region": "WINNIPEG",
-      "latitude": 49.829901,
-      "longitude": -97.064651,
-      "hideLocation": false,
-      "phone": null,
-      "email": "info@rainbowdaynursery.ca",
-      "website": "http://www.rainbowdaynursery.ca",
-      "sourceLastModified": "2026-06-15T13:23:28.6018421",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "100426",
       "displayName": "Rainbow Day Nursery Inc. (phase 3-B)",
       "facilityType": "CENTRE",
@@ -6208,56 +6183,6 @@
       "email": "info@rainbowdaynursery.ca",
       "website": "http://www.rainbowdaynursery.ca",
       "sourceLastModified": "2026-06-15T13:23:18.2911632",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "100926",
-      "displayName": "Rainbow Day Nursery Phase 3C",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "90 115 Vermillion Road",
-      "city": "Winnipeg",
-      "postalCode": "R2J 2Z8",
-      "neighbourhood": "SOUTHDALE",
-      "region": "WINNIPEG",
-      "latitude": 49.854515,
-      "longitude": -97.071293,
-      "hideLocation": false,
-      "phone": null,
-      "email": "info@rainbowdaynursery.ca",
-      "website": "http://www.rainbowdaynursery.ca",
-      "sourceLastModified": "2026-06-15T13:26:30.1476912",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "100927",
-      "displayName": "Rainbow Day Nursery Phase 4",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "255  Vermillion Road",
-      "city": "Winnipeg",
-      "postalCode": "R2J 3Z7",
-      "neighbourhood": "SOUTHDALE",
-      "region": "WINNIPEG",
-      "latitude": 49.854034,
-      "longitude": -97.070002,
-      "hideLocation": false,
-      "phone": null,
-      "email": "info@rainbowdaynursery.ca",
-      "website": "http://www.rainbowdaynursery.ca",
-      "sourceLastModified": "2026-06-15T13:26:03.2636934",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
