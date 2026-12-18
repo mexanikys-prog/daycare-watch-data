@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:30:31.253Z",
+  "generatedAt": "2026-12-18T20:30:30.421Z",
   "countryCode": "ca",
   "provinceCode": "mb",
   "cityCode": "winnipeg",
@@ -7,7 +7,7 @@
   "sourceKey": "manitoba-child-care-search",
   "source": "Manitoba Child Care Search",
   "city": "Winnipeg",
-  "facilityCount": 351,
+  "facilityCount": 350,
   "summary": {
     "infant": 19,
     "nursery": 20,
@@ -5516,56 +5516,6 @@
       }
     },
     {
-      "sourceId": "3013",
-      "displayName": "O.K. Before and After School Child Care Centres Inc.- Elwick",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "30  Maberley Road",
-      "city": "Winnipeg",
-      "postalCode": "R2P 0E2",
-      "neighbourhood": "THE MAPLES",
-      "region": "WINNIPEG",
-      "latitude": 49.944975,
-      "longitude": -97.16603,
-      "hideLocation": false,
-      "phone": "(204) 632-5115",
-      "email": "info@okbeforeandafter.com",
-      "website": null,
-      "sourceLastModified": "2026-12-08T14:48:08.6102466",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "102603",
-      "displayName": "O.K. Before and After School Child Care Centres Inc.-Templeton",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "Unit 1-1310   Templeton Avenue",
-      "city": "Winnipeg",
-      "postalCode": "R2P 0G2",
-      "neighbourhood": "TEMPLETON - SINCLAIR",
-      "region": "WINNIPEG",
-      "latitude": 49.951594,
-      "longitude": -97.127737,
-      "hideLocation": false,
-      "phone": "(204) 632-5115",
-      "email": "info@okbeforeandafter.com",
-      "website": null,
-      "sourceLastModified": "2026-10-05T13:51:13.8872109",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "102287",
       "displayName": "O'Neills",
       "facilityType": "HOME",
@@ -6988,6 +6938,31 @@
         "nursery": 0,
         "preschool": 0,
         "schoolAge": 2
+      }
+    },
+    {
+      "sourceId": "103256",
+      "displayName": "St. Anne's Day Nursery Site 2",
+      "facilityType": "CENTRE",
+      "businessType": "Non-Profit",
+      "fundingType": "Funded",
+      "address": "419 St. Anne's Rd",
+      "city": "Winnipeg",
+      "postalCode": "R2M 3C4",
+      "neighbourhood": "LAVALLEE",
+      "region": "WINNIPEG",
+      "latitude": 49.846456,
+      "longitude": -97.097128,
+      "hideLocation": false,
+      "phone": null,
+      "email": "leefoon@hotmail.com",
+      "website": null,
+      "sourceLastModified": "2026-12-18T18:31:13.8003182",
+      "vacancies": {
+        "infant": 0,
+        "nursery": 0,
+        "preschool": 0,
+        "schoolAge": 0
       }
     },
     {
