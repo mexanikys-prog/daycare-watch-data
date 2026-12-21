@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T02:30:24.344Z",
+  "generatedAt": "2026-12-21T12:30:27.735Z",
   "changes": [
     {
       "detectedAt": "2026-12-10T16:31:06.837Z",
@@ -93,33 +93,6 @@
     },
     {
       "detectedAt": "2026-12-07T12:30:59.207Z",
-      "facilityId": "103208",
-      "facilityName": "Les Doudous Mignons",
-      "ageGroup": "infant",
-      "oldValue": 3,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-12-07T12:30:59.207Z",
-      "facilityId": "103208",
-      "facilityName": "Les Doudous Mignons",
-      "ageGroup": "preschool",
-      "oldValue": 2,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-12-07T12:30:59.207Z",
-      "facilityId": "102680",
-      "facilityName": "Patience Omokaro",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-12-07T12:30:59.207Z",
       "facilityId": "2019",
       "facilityName": "Southdale Nursery School Inc.",
       "ageGroup": "nursery",
@@ -197,15 +170,6 @@
       "ageGroup": "preschool",
       "oldValue": 0,
       "newValue": 12,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-11-28T00:30:23.483Z",
-      "facilityId": "102680",
-      "facilityName": "Patience Omokaro",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
       "changeType": "VACANCY_OPENED"
     },
     {
@@ -468,15 +432,6 @@
       "oldValue": 1,
       "newValue": 0,
       "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-11-16T14:30:30.076Z",
-      "facilityId": "102920",
-      "facilityName": "Dolly's Daycare",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
     },
     {
       "detectedAt": "2026-11-16T14:30:30.076Z",
@@ -1145,42 +1100,6 @@
       "changeType": "VACANCY_CLOSED"
     },
     {
-      "detectedAt": "2026-10-01T20:31:37.387Z",
-      "facilityId": "101989",
-      "facilityName": "Narsin Shamloo",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-10-01T20:31:37.387Z",
-      "facilityId": "101989",
-      "facilityName": "Narsin Shamloo",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-29T12:31:24.154Z",
-      "facilityId": "101989",
-      "facilityName": "Narsin Shamloo",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-29T12:31:24.154Z",
-      "facilityId": "101989",
-      "facilityName": "Narsin Shamloo",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
       "detectedAt": "2026-09-28T20:31:07.758Z",
       "facilityId": "103233",
       "facilityName": "Leila Bagheri",
@@ -1260,15 +1179,6 @@
       "oldValue": 1,
       "newValue": 0,
       "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-28T14:31:32.110Z",
-      "facilityId": "101124",
-      "facilityName": "Anne Perera",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
     },
     {
       "detectedAt": "2026-09-28T14:31:32.110Z",
@@ -1359,141 +1269,6 @@
       "oldValue": 1,
       "newValue": 0,
       "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-21T18:12:30.870Z",
-      "facilityId": "9318",
-      "facilityName": "Chancellor Before and After School Program",
-      "ageGroup": "schoolAge",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-21T18:12:30.870Z",
-      "facilityId": "9531",
-      "facilityName": "Whyte Ridge Before and After School Program",
-      "ageGroup": "schoolAge",
-      "oldValue": 10,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-21T16:02:52.974Z",
-      "facilityId": "102784",
-      "facilityName": "Faila Yuma",
-      "ageGroup": "infant",
-      "oldValue": 3,
-      "newValue": 2,
-      "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-09-21T16:02:52.974Z",
-      "facilityId": "102784",
-      "facilityName": "Faila Yuma",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-21T16:02:52.974Z",
-      "facilityId": "102784",
-      "facilityName": "Faila Yuma",
-      "ageGroup": "schoolAge",
-      "oldValue": 2,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-21T16:02:52.974Z",
-      "facilityId": "102382",
-      "facilityName": "Little Angels Home Daycare",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-21T16:02:52.974Z",
-      "facilityId": "9180",
-      "facilityName": "Ma Mawi Wi Chi Itata Centre Inc. - Child Development Centre",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-21T16:02:52.974Z",
-      "facilityId": "102741",
-      "facilityName": "Nonila Sanque",
-      "ageGroup": "schoolAge",
-      "oldValue": 2,
-      "newValue": 3,
-      "changeType": "VACANCY_INCREASED"
-    },
-    {
-      "detectedAt": "2026-09-21T16:02:52.974Z",
-      "facilityId": "102660",
-      "facilityName": "River East Montessori School Inc.",
-      "ageGroup": "preschool",
-      "oldValue": 2,
-      "newValue": 8,
-      "changeType": "VACANCY_INCREASED"
-    },
-    {
-      "detectedAt": "2026-09-21T16:02:52.974Z",
-      "facilityId": "101245",
-      "facilityName": "Rowena Memita",
-      "ageGroup": "schoolAge",
-      "oldValue": 1,
-      "newValue": 3,
-      "changeType": "VACANCY_INCREASED"
-    },
-    {
-      "detectedAt": "2026-09-21T16:02:52.974Z",
-      "facilityId": "102253",
-      "facilityName": "Sehar's Family Day Care",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-21T16:02:52.974Z",
-      "facilityId": "102253",
-      "facilityName": "Sehar's Family Day Care",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-21T16:02:52.974Z",
-      "facilityId": "2249",
-      "facilityName": "St. James Assiniboia Montessori School Inc.",
-      "ageGroup": "nursery",
-      "oldValue": 15,
-      "newValue": 18,
-      "changeType": "VACANCY_INCREASED"
-    },
-    {
-      "detectedAt": "2026-09-21T16:02:52.974Z",
-      "facilityId": "103184",
-      "facilityName": "The Tiny Turtle Early Learning & Child Care Centre",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 2,
-      "changeType": "VACANCY_INCREASED"
-    },
-    {
-      "detectedAt": "2026-09-21T16:02:52.974Z",
-      "facilityId": "3063",
-      "facilityName": "Victoria Albert Day Care Inc.",
-      "ageGroup": "schoolAge",
-      "oldValue": 14,
-      "newValue": 10,
-      "changeType": "VACANCY_DECREASED"
     }
   ]
 }
