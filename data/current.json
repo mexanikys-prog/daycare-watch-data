@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T16:30:29.104Z",
+  "generatedAt": "2026-12-21T18:30:25.363Z",
   "countryCode": "ca",
   "provinceCode": "mb",
   "cityCode": "winnipeg",
@@ -7,12 +7,12 @@
   "sourceKey": "manitoba-child-care-search",
   "source": "Manitoba Child Care Search",
   "city": "Winnipeg",
-  "facilityCount": 313,
+  "facilityCount": 309,
   "summary": {
-    "infant": 15,
+    "infant": 14,
     "nursery": 20,
-    "preschool": 50,
-    "schoolAge": 54
+    "preschool": 48,
+    "schoolAge": 52
   },
   "facilities": [
     {
@@ -591,31 +591,6 @@
       }
     },
     {
-      "sourceId": "103006",
-      "displayName": "Bridgwater Montessori",
-      "facilityType": "CENTRE",
-      "businessType": "For-Profit",
-      "fundingType": "Non Funded",
-      "address": "Unit 10  70- Park East Drive",
-      "city": "Winnipeg",
-      "postalCode": "R3Y 0Y4",
-      "neighbourhood": "WAVERLEY WEST",
-      "region": "WINNIPEG",
-      "latitude": 49.796353,
-      "longitude": -97.197498,
-      "hideLocation": false,
-      "phone": null,
-      "email": "info@bmacademy.ca",
-      "website": "https://www.bmacademy.ca",
-      "sourceLastModified": "2026-11-02T13:19:36.4056522",
-      "vacancies": {
-        "infant": 1,
-        "nursery": 0,
-        "preschool": 1,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "100814",
       "displayName": "Bright Beginnings for Kids INC.",
       "facilityType": "CENTRE",
@@ -663,31 +638,6 @@
         "nursery": 0,
         "preschool": 1,
         "schoolAge": 3
-      }
-    },
-    {
-      "sourceId": "102899",
-      "displayName": "Bright Scholars Montessori",
-      "facilityType": "CENTRE",
-      "businessType": "For-Profit",
-      "fundingType": "Non Funded",
-      "address": "325 North Town Road",
-      "city": "Winnipeg",
-      "postalCode": "R3Y 0Y4",
-      "neighbourhood": "WAVERLEY WEST",
-      "region": "WINNIPEG",
-      "latitude": 49.7994,
-      "longitude": -97.19468,
-      "hideLocation": false,
-      "phone": "(431) 807-9000",
-      "email": "director@brightscholarsmontessori.ca",
-      "website": "http://www.brightscholarsmontessori.ca",
-      "sourceLastModified": "2025-05-12T20:03:10.7785908",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 20,
-        "schoolAge": 0
       }
     },
     {
@@ -3991,31 +3941,6 @@
       }
     },
     {
-      "sourceId": "102472",
-      "displayName": "Little Stars",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Non Funded",
-      "address": "357  Oakview Avenue",
-      "city": "Winnipeg",
-      "postalCode": "R2K 0S4",
-      "neighbourhood": "ROSSMERE - B",
-      "region": "WINNIPEG",
-      "latitude": 49.93153,
-      "longitude": -97.107701,
-      "hideLocation": false,
-      "phone": null,
-      "email": "vericaboskovska@yahoo.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T13:52:58.2991691",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 1
-      }
-    },
-    {
       "sourceId": "101974",
       "displayName": "Little Stars PLAYhouse",
       "facilityType": "CENTRE",
@@ -5563,31 +5488,6 @@
         "nursery": 0,
         "preschool": 0,
         "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "102910",
-      "displayName": "Rajwinder Kaur",
-      "facilityType": "HOME",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "39 Sheilagh Ball Cove",
-      "city": "Winnipeg",
-      "postalCode": "R3W 0P2",
-      "neighbourhood": "MISSION GARDENS",
-      "region": "WINNIPEG",
-      "latitude": 49.907357,
-      "longitude": -97.03852,
-      "hideLocation": false,
-      "phone": null,
-      "email": "rajwinder111@yahoo.co.in",
-      "website": null,
-      "sourceLastModified": "2026-12-15T16:26:05.3291693",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 2
       }
     },
     {
