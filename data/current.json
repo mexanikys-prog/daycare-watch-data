@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T18:30:25.363Z",
+  "generatedAt": "2026-12-21T20:30:29.386Z",
   "countryCode": "ca",
   "provinceCode": "mb",
   "cityCode": "winnipeg",
@@ -9,10 +9,10 @@
   "city": "Winnipeg",
   "facilityCount": 309,
   "summary": {
-    "infant": 14,
+    "infant": 15,
     "nursery": 20,
-    "preschool": 48,
-    "schoolAge": 52
+    "preschool": 49,
+    "schoolAge": 53
   },
   "facilities": [
     {
@@ -3716,6 +3716,31 @@
       }
     },
     {
+      "sourceId": "103267",
+      "displayName": "Little Blessings",
+      "facilityType": "HOME",
+      "businessType": "For-Profit",
+      "fundingType": "Non Funded",
+      "address": "27 Madera Crescent",
+      "city": "Winnipeg",
+      "postalCode": "R2P 0C6",
+      "neighbourhood": "THE MAPLES",
+      "region": "WINNIPEG",
+      "latitude": 49.947612,
+      "longitude": -97.170843,
+      "hideLocation": false,
+      "phone": null,
+      "email": "littleblessingsdaycare1@gmail.com",
+      "website": null,
+      "sourceLastModified": "2026-12-21T19:08:00.4061341",
+      "vacancies": {
+        "infant": 2,
+        "nursery": 0,
+        "preschool": 3,
+        "schoolAge": 2
+      }
+    },
+    {
       "sourceId": "9297",
       "displayName": "Little Dipper Montessori Nursery School/Collicutt Before & After School Program",
       "facilityType": "CENTRE",
@@ -6633,31 +6658,6 @@
       "email": "childcare@szwinnipeg.ca",
       "website": "https://www.szwinnipeg.ca/childcare-centre-about-us",
       "sourceLastModified": "2026-06-22T15:03:05.4602393",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "2256",
-      "displayName": "Thrive Child Care",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "100-475 Sargent Street",
-      "city": "Winnipeg",
-      "postalCode": "R3B 1V7",
-      "neighbourhood": "SPENCE",
-      "region": "WINNIPEG",
-      "latitude": 49.896508,
-      "longitude": -97.15285,
-      "hideLocation": false,
-      "phone": null,
-      "email": "karenbryce@thrivewpg.com",
-      "website": "https://thrivecommunitysupportcircle.com/childcare/",
-      "sourceLastModified": "2026-02-09T21:32:11.8576767",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
