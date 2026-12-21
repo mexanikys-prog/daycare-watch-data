@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T20:30:29.386Z",
+  "generatedAt": "2026-12-21T22:30:29.173Z",
   "countryCode": "ca",
   "provinceCode": "mb",
   "cityCode": "winnipeg",
@@ -7,12 +7,12 @@
   "sourceKey": "manitoba-child-care-search",
   "source": "Manitoba Child Care Search",
   "city": "Winnipeg",
-  "facilityCount": 309,
+  "facilityCount": 306,
   "summary": {
     "infant": 15,
     "nursery": 20,
-    "preschool": 49,
-    "schoolAge": 53
+    "preschool": 48,
+    "schoolAge": 52
   },
   "facilities": [
     {
@@ -3166,31 +3166,6 @@
       }
     },
     {
-      "sourceId": "103088",
-      "displayName": "Kids Bee Montessori",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "22 Red Wing Cove",
-      "city": "Winnipeg",
-      "postalCode": "R3Y 0V3",
-      "neighbourhood": "MATHERS",
-      "region": "WINNIPEG",
-      "latitude": 49.8844,
-      "longitude": -97.14704,
-      "hideLocation": false,
-      "phone": null,
-      "email": "kidsbeemontessori@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-01T02:10:47.3309483",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 1,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "2008",
       "displayName": "Kids Centre Co-op Inc.",
       "facilityType": "NURSERY",
@@ -6133,56 +6108,6 @@
       "email": "sfriesen@springs.ca",
       "website": null,
       "sourceLastModified": "2026-12-07T14:40:00.4408946",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "1206",
-      "displayName": "St. Anne's Day Nursery Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "425  St. Anne's Road",
-      "city": "Winnipeg",
-      "postalCode": "R2M 1S8",
-      "neighbourhood": "ST. GEORGE",
-      "region": "WINNIPEG",
-      "latitude": 49.846158,
-      "longitude": -97.097107,
-      "hideLocation": false,
-      "phone": null,
-      "email": "leefoon@hotmail.com",
-      "website": "http://www.stannesdaynursery.ca",
-      "sourceLastModified": "2026-12-07T16:09:45.1484214",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 2
-      }
-    },
-    {
-      "sourceId": "103256",
-      "displayName": "St. Anne's Day Nursery Site 2",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "419 St. Anne's Rd",
-      "city": "Winnipeg",
-      "postalCode": "R2M 3C4",
-      "neighbourhood": "LAVALLEE",
-      "region": "WINNIPEG",
-      "latitude": 49.846456,
-      "longitude": -97.097128,
-      "hideLocation": false,
-      "phone": null,
-      "email": "leefoon@hotmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-18T18:31:13.8003182",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
