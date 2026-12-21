@@ -1,24 +1,6 @@
 {
-  "generatedAt": "2026-12-21T12:30:27.735Z",
+  "generatedAt": "2026-12-21T14:30:52.146Z",
   "changes": [
-    {
-      "detectedAt": "2026-12-10T16:31:06.837Z",
-      "facilityId": "103065",
-      "facilityName": "Baljinder Cheema",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 2,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-12-10T16:31:06.837Z",
-      "facilityId": "103065",
-      "facilityName": "Baljinder Cheema",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
     {
       "detectedAt": "2026-12-09T14:31:07.733Z",
       "facilityId": "102784",
@@ -56,15 +38,6 @@
       "changeType": "VACANCY_DECREASED"
     },
     {
-      "detectedAt": "2026-12-07T18:31:03.162Z",
-      "facilityId": "3063",
-      "facilityName": "Victoria Albert Day Care Inc.",
-      "ageGroup": "schoolAge",
-      "oldValue": 10,
-      "newValue": 6,
-      "changeType": "VACANCY_DECREASED"
-    },
-    {
       "detectedAt": "2026-12-07T14:31:03.222Z",
       "facilityId": "102472",
       "facilityName": "Little Stars",
@@ -79,15 +52,6 @@
       "facilityName": "Ma Mawi Wi Chi Itata Centre Inc. - Child Development Centre",
       "ageGroup": "infant",
       "oldValue": 3,
-      "newValue": 4,
-      "changeType": "VACANCY_INCREASED"
-    },
-    {
-      "detectedAt": "2026-12-07T14:31:03.222Z",
-      "facilityId": "102660",
-      "facilityName": "River East Montessori School Inc.",
-      "ageGroup": "preschool",
-      "oldValue": 2,
       "newValue": 4,
       "changeType": "VACANCY_INCREASED"
     },
@@ -164,15 +128,6 @@
       "changeType": "VACANCY_OPENED"
     },
     {
-      "detectedAt": "2026-11-30T14:31:11.570Z",
-      "facilityId": "103114",
-      "facilityName": "Splash Mino Pimatisiwin Children's Centre",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 12,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
       "detectedAt": "2026-11-25T02:30:44.095Z",
       "facilityId": "101245",
       "facilityName": "Rowena Memita",
@@ -197,15 +152,6 @@
       "ageGroup": "infant",
       "oldValue": 1,
       "newValue": 3,
-      "changeType": "VACANCY_INCREASED"
-    },
-    {
-      "detectedAt": "2026-11-24T16:30:48.145Z",
-      "facilityId": "3063",
-      "facilityName": "Victoria Albert Day Care Inc.",
-      "ageGroup": "schoolAge",
-      "oldValue": 9,
-      "newValue": 10,
       "changeType": "VACANCY_INCREASED"
     },
     {
@@ -279,24 +225,6 @@
       "oldValue": 0,
       "newValue": 1,
       "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-11-23T14:30:47.768Z",
-      "facilityId": "102660",
-      "facilityName": "River East Montessori School Inc.",
-      "ageGroup": "preschool",
-      "oldValue": 3,
-      "newValue": 2,
-      "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-11-23T14:30:47.768Z",
-      "facilityId": "102834",
-      "facilityName": "River East Montessori second site",
-      "ageGroup": "preschool",
-      "oldValue": 4,
-      "newValue": 3,
-      "changeType": "VACANCY_DECREASED"
     },
     {
       "detectedAt": "2026-11-23T14:30:47.768Z",
@@ -515,15 +443,6 @@
       "changeType": "VACANCY_OPENED"
     },
     {
-      "detectedAt": "2026-11-13T14:31:10.196Z",
-      "facilityId": "103065",
-      "facilityName": "Baljinder Cheema",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
       "detectedAt": "2026-11-12T16:33:57.599Z",
       "facilityId": "9238",
       "facilityName": "Yours and Ours Day Care Inc.",
@@ -605,15 +524,6 @@
       "changeType": "VACANCY_OPENED"
     },
     {
-      "detectedAt": "2026-11-06T02:30:34.728Z",
-      "facilityId": "103137",
-      "facilityName": "ABC Day Care",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
       "detectedAt": "2026-11-04T00:30:36.896Z",
       "facilityId": "101345",
       "facilityName": "Milagros E Gatpayat",
@@ -668,46 +578,10 @@
       "changeType": "VACANCY_OPENED"
     },
     {
-      "detectedAt": "2026-11-02T18:30:42.300Z",
-      "facilityId": "3063",
-      "facilityName": "Victoria Albert Day Care Inc.",
-      "ageGroup": "schoolAge",
-      "oldValue": 7,
-      "newValue": 9,
-      "changeType": "VACANCY_INCREASED"
-    },
-    {
       "detectedAt": "2026-11-02T16:30:45.670Z",
       "facilityId": "102382",
       "facilityName": "Little Angels Home Daycare",
       "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-11-02T14:30:41.733Z",
-      "facilityId": "103021",
-      "facilityName": "Bisco Day Care",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-11-02T14:30:41.733Z",
-      "facilityId": "103021",
-      "facilityName": "Bisco Day Care",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-11-02T14:30:41.733Z",
-      "facilityId": "103021",
-      "facilityName": "Bisco Day Care",
-      "ageGroup": "schoolAge",
       "oldValue": 0,
       "newValue": 1,
       "changeType": "VACANCY_OPENED"
@@ -812,15 +686,6 @@
       "changeType": "VACANCY_DECREASED"
     },
     {
-      "detectedAt": "2026-10-26T16:31:16.738Z",
-      "facilityId": "3063",
-      "facilityName": "Victoria Albert Day Care Inc.",
-      "ageGroup": "schoolAge",
-      "oldValue": 10,
-      "newValue": 7,
-      "changeType": "VACANCY_DECREASED"
-    },
-    {
       "detectedAt": "2026-10-26T14:31:16.772Z",
       "facilityId": "9180",
       "facilityName": "Ma Mawi Wi Chi Itata Centre Inc. - Child Development Centre",
@@ -875,15 +740,6 @@
       "changeType": "VACANCY_CLOSED"
     },
     {
-      "detectedAt": "2026-10-20T12:30:32.725Z",
-      "facilityId": "102858",
-      "facilityName": "Oluwakemi Adeyele",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
       "detectedAt": "2026-10-20T00:30:32.741Z",
       "facilityId": "2164",
       "facilityName": "Tuxedo Preschool Education Centre",
@@ -909,24 +765,6 @@
       "oldValue": 0,
       "newValue": 2,
       "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-10-19T20:30:29.894Z",
-      "facilityId": "102660",
-      "facilityName": "River East Montessori School Inc.",
-      "ageGroup": "preschool",
-      "oldValue": 8,
-      "newValue": 3,
-      "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-10-19T20:30:29.894Z",
-      "facilityId": "102834",
-      "facilityName": "River East Montessori second site",
-      "ageGroup": "preschool",
-      "oldValue": 10,
-      "newValue": 4,
-      "changeType": "VACANCY_DECREASED"
     },
     {
       "detectedAt": "2026-10-19T12:30:29.155Z",
@@ -992,15 +830,6 @@
       "changeType": "VACANCY_CLOSED"
     },
     {
-      "detectedAt": "2026-10-06T22:31:06.364Z",
-      "facilityId": "102652",
-      "facilityName": "Stephanie Stachowich",
-      "ageGroup": "schoolAge",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
       "detectedAt": "2026-10-06T12:31:47.905Z",
       "facilityId": "102895",
       "facilityName": "Star Smiles Daycare",
@@ -1056,15 +885,6 @@
     },
     {
       "detectedAt": "2026-10-05T14:31:35.219Z",
-      "facilityId": "103065",
-      "facilityName": "Baljinder Cheema",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-10-05T14:31:35.219Z",
       "facilityId": "103132",
       "facilityName": "Lilies Learning Home",
       "ageGroup": "infant",
@@ -1080,15 +900,6 @@
       "oldValue": 0,
       "newValue": 1,
       "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-10-05T14:31:35.219Z",
-      "facilityId": "3063",
-      "facilityName": "Victoria Albert Day Care Inc.",
-      "ageGroup": "schoolAge",
-      "oldValue": 6,
-      "newValue": 10,
-      "changeType": "VACANCY_INCREASED"
     },
     {
       "detectedAt": "2026-10-05T12:31:11.282Z",
@@ -1136,15 +947,6 @@
       "changeType": "VACANCY_CLOSED"
     },
     {
-      "detectedAt": "2026-09-28T18:31:17.367Z",
-      "facilityId": "3063",
-      "facilityName": "Victoria Albert Day Care Inc.",
-      "ageGroup": "schoolAge",
-      "oldValue": 10,
-      "newValue": 6,
-      "changeType": "VACANCY_DECREASED"
-    },
-    {
       "detectedAt": "2026-09-28T16:31:16.446Z",
       "facilityId": "102040",
       "facilityName": "Corazon Family Home Child Care",
@@ -1190,24 +992,6 @@
       "changeType": "VACANCY_INCREASED"
     },
     {
-      "detectedAt": "2026-09-28T14:31:32.110Z",
-      "facilityId": "9139",
-      "facilityName": "Shelley Hintz",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-28T14:31:32.110Z",
-      "facilityId": "9139",
-      "facilityName": "Shelley Hintz",
-      "ageGroup": "schoolAge",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
       "detectedAt": "2026-09-24T19:58:48.532Z",
       "facilityId": "103118",
       "facilityName": "Rainbow Child Care Center Inc.",
@@ -1249,24 +1033,6 @@
       "facilityName": "Playmaternelle",
       "ageGroup": "schoolAge",
       "oldValue": 4,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-22T15:30:32.508Z",
-      "facilityId": "102834",
-      "facilityName": "River East Montessori second site",
-      "ageGroup": "preschool",
-      "oldValue": 4,
-      "newValue": 10,
-      "changeType": "VACANCY_INCREASED"
-    },
-    {
-      "detectedAt": "2026-09-22T13:27:19.570Z",
-      "facilityId": "102857",
-      "facilityName": "Olabisi Oladunjoye",
-      "ageGroup": "infant",
-      "oldValue": 1,
       "newValue": 0,
       "changeType": "VACANCY_CLOSED"
     }
