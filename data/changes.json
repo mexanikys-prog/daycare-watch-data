@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:30:29.677Z",
+  "generatedAt": "2026-12-22T02:30:29.990Z",
   "changes": [
     {
       "detectedAt": "2026-12-09T14:31:07.733Z",
@@ -153,15 +153,6 @@
       "oldValue": 9,
       "newValue": 6,
       "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-11-24T02:30:53.973Z",
-      "facilityId": "102859",
-      "facilityName": "Palwinder Kaur",
-      "ageGroup": "schoolAge",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
     },
     {
       "detectedAt": "2026-11-23T22:30:46.901Z",
