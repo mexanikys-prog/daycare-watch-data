@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T18:30:24.526Z",
+  "generatedAt": "2026-12-22T20:30:30.502Z",
   "changes": [
     {
       "detectedAt": "2026-12-09T14:31:07.733Z",
@@ -927,15 +927,6 @@
       "oldValue": 0,
       "newValue": 4,
       "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-23T19:10:17.714Z",
-      "facilityId": "2219",
-      "facilityName": "Greendell Tiny Tots Nursery School",
-      "ageGroup": "nursery",
-      "oldValue": 12,
-      "newValue": 11,
-      "changeType": "VACANCY_DECREASED"
     }
   ]
 }
