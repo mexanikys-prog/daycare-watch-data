@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T14:30:46.476Z",
+  "generatedAt": "2026-12-22T16:30:34.932Z",
   "changes": [
     {
       "detectedAt": "2026-12-09T14:31:07.733Z",
@@ -309,15 +309,6 @@
     },
     {
       "detectedAt": "2026-11-16T14:30:30.076Z",
-      "facilityId": "102040",
-      "facilityName": "Corazon Family Home Child Care",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-11-16T14:30:30.076Z",
       "facilityId": "103161",
       "facilityName": "Dimpal Surati",
       "ageGroup": "infant",
@@ -473,15 +464,6 @@
       "detectedAt": "2026-11-03T16:30:38.605Z",
       "facilityId": "103122",
       "facilityName": "Hadassah Kids Care",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-11-03T12:30:36.812Z",
-      "facilityId": "102040",
-      "facilityName": "Corazon Family Home Child Care",
       "ageGroup": "infant",
       "oldValue": 0,
       "newValue": 1,
@@ -879,15 +861,6 @@
       "facilityId": "102253",
       "facilityName": "Sehar's Family Day Care",
       "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-28T16:31:16.446Z",
-      "facilityId": "102040",
-      "facilityName": "Corazon Family Home Child Care",
-      "ageGroup": "schoolAge",
       "oldValue": 1,
       "newValue": 0,
       "changeType": "VACANCY_CLOSED"
