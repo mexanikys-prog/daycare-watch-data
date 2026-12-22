@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T20:30:30.502Z",
+  "generatedAt": "2026-12-22T22:30:28.444Z",
   "changes": [
     {
       "detectedAt": "2026-12-09T14:31:07.733Z",
@@ -117,15 +117,6 @@
       "oldValue": 0,
       "newValue": 4,
       "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-11-25T02:30:44.095Z",
-      "facilityId": "101245",
-      "facilityName": "Rowena Memita",
-      "ageGroup": "schoolAge",
-      "oldValue": 2,
-      "newValue": 1,
-      "changeType": "VACANCY_DECREASED"
     },
     {
       "detectedAt": "2026-11-24T16:30:48.145Z",
@@ -785,15 +776,6 @@
       "changeType": "VACANCY_CLOSED"
     },
     {
-      "detectedAt": "2026-10-05T21:46:02.948Z",
-      "facilityId": "101245",
-      "facilityName": "Rowena Memita",
-      "ageGroup": "schoolAge",
-      "oldValue": 3,
-      "newValue": 2,
-      "changeType": "VACANCY_DECREASED"
-    },
-    {
       "detectedAt": "2026-10-05T16:31:51.722Z",
       "facilityId": "102073",
       "facilityName": "Jay, Jay & Jay's Family Child Care",
@@ -908,24 +890,6 @@
       "ageGroup": "preschool",
       "oldValue": 0,
       "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-23T20:32:13.548Z",
-      "facilityId": "102694",
-      "facilityName": "Richmond Montessori School Inc",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 2,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-23T20:32:13.548Z",
-      "facilityId": "102694",
-      "facilityName": "Richmond Montessori School Inc",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 4,
       "changeType": "VACANCY_OPENED"
     }
   ]

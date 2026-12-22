@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T20:30:30.502Z",
+  "generatedAt": "2026-12-22T22:30:28.444Z",
   "countryCode": "ca",
   "provinceCode": "mb",
   "cityCode": "winnipeg",
@@ -7,12 +7,12 @@
   "sourceKey": "manitoba-child-care-search",
   "source": "Manitoba Child Care Search",
   "city": "Winnipeg",
-  "facilityCount": 301,
+  "facilityCount": 299,
   "summary": {
     "infant": 14,
     "nursery": 20,
     "preschool": 48,
-    "schoolAge": 52
+    "schoolAge": 51
   },
   "facilities": [
     {
@@ -4441,31 +4441,6 @@
       }
     },
     {
-      "sourceId": "9018",
-      "displayName": "Nadine Sargent",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "81 Vince Leah Drive",
-      "city": "Winnipeg",
-      "postalCode": "R2V 3Z3",
-      "neighbourhood": "RIVERBEND",
-      "region": "WINNIPEG",
-      "latitude": 49.963117,
-      "longitude": -97.097896,
-      "hideLocation": false,
-      "phone": null,
-      "email": "nsargent@mymts.net",
-      "website": null,
-      "sourceLastModified": "2026-07-20T11:55:41.9751519",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "101058",
       "displayName": "Nancy Hardy",
       "facilityType": "HOME",
@@ -5563,31 +5538,6 @@
         "nursery": 0,
         "preschool": 0,
         "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "101245",
-      "displayName": "Rowena Memita",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "875 Atlantic Avenue",
-      "city": "Winnipeg",
-      "postalCode": "R2X 1L3",
-      "neighbourhood": "INKSTER - FARADAY",
-      "region": "WINNIPEG",
-      "latitude": 49.935046,
-      "longitude": -97.153368,
-      "hideLocation": false,
-      "phone": null,
-      "email": "rowenamemita02@gmail.com",
-      "website": "http://www.childcareonlinemb.ca",
-      "sourceLastModified": "2026-12-07T21:16:42.0996968",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 1
       }
     },
     {
