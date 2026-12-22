@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T12:30:31.984Z",
+  "generatedAt": "2026-12-22T14:30:46.476Z",
   "countryCode": "ca",
   "provinceCode": "mb",
   "cityCode": "winnipeg",
@@ -7,7 +7,7 @@
   "sourceKey": "manitoba-child-care-search",
   "source": "Manitoba Child Care Search",
   "city": "Winnipeg",
-  "facilityCount": 304,
+  "facilityCount": 303,
   "summary": {
     "infant": 14,
     "nursery": 20,
@@ -1008,31 +1008,6 @@
       "email": "torahtots@chabadwinnipeg.org",
       "website": null,
       "sourceLastModified": "2024-05-13T16:37:42.0469274",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "9521",
-      "displayName": "Cindy Coughlin",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "633  Dunrobin Avenue",
-      "city": "Winnipeg",
-      "postalCode": "R2K 0V3",
-      "neighbourhood": "ROSSMERE - B",
-      "region": "WINNIPEG",
-      "latitude": 49.923161,
-      "longitude": -97.084691,
-      "hideLocation": false,
-      "phone": "(204) 654-9354",
-      "email": "ccough@mymts.net",
-      "website": null,
-      "sourceLastModified": "2026-07-13T12:48:15.0659571",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
