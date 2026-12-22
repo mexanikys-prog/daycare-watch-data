@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T16:30:34.932Z",
+  "generatedAt": "2026-12-22T18:30:24.526Z",
   "changes": [
     {
       "detectedAt": "2026-12-09T14:31:07.733Z",
@@ -936,15 +936,6 @@
       "oldValue": 12,
       "newValue": 11,
       "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-09-23T16:37:01.913Z",
-      "facilityId": "103080",
-      "facilityName": "Playmaternelle",
-      "ageGroup": "schoolAge",
-      "oldValue": 4,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T16:30:34.932Z",
+  "generatedAt": "2026-12-22T18:30:24.526Z",
   "countryCode": "ca",
   "provinceCode": "mb",
   "cityCode": "winnipeg",
@@ -12,7 +12,7 @@
     "infant": 14,
     "nursery": 20,
     "preschool": 48,
-    "schoolAge": 51
+    "schoolAge": 52
   },
   "facilities": [
     {
@@ -1708,31 +1708,6 @@
       "email": "admin@explorediscover.ca",
       "website": null,
       "sourceLastModified": "2026-11-30T17:24:03.0486184",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "1053",
-      "displayName": "Explorer's Children's Centre Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "1466 William Avenue W",
-      "city": "Winnipeg",
-      "postalCode": "R3E 1A5",
-      "neighbourhood": "WESTON",
-      "region": "WINNIPEG",
-      "latitude": 49.91537,
-      "longitude": -97.189225,
-      "hideLocation": false,
-      "phone": null,
-      "email": "cexplorers@shaw.ca",
-      "website": null,
-      "sourceLastModified": "2026-12-09T15:33:24.9874969",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -7538,6 +7513,31 @@
         "nursery": 0,
         "preschool": 0,
         "schoolAge": 0
+      }
+    },
+    {
+      "sourceId": "103183",
+      "displayName": "Zanelle's Little Champs",
+      "facilityType": "HOME",
+      "businessType": "For-Profit",
+      "fundingType": "Non Funded",
+      "address": "88 Kenville Crescent",
+      "city": "Winnipeg",
+      "postalCode": "R2P 0X7",
+      "neighbourhood": "MANDALAY WEST",
+      "region": "WINNIPEG",
+      "latitude": 49.957227,
+      "longitude": -97.179039,
+      "hideLocation": false,
+      "phone": "(204) 960-2414",
+      "email": "danielledemesa20@gmail.com",
+      "website": null,
+      "sourceLastModified": "2026-12-22T16:59:09.6797579",
+      "vacancies": {
+        "infant": 0,
+        "nursery": 0,
+        "preschool": 0,
+        "schoolAge": 3
       }
     }
   ]
