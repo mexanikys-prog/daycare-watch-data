@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T16:30:29.688Z",
+  "generatedAt": "2026-12-23T18:30:24.804Z",
   "changes": [
     {
       "detectedAt": "2026-12-09T14:31:07.733Z",
@@ -36,15 +36,6 @@
       "oldValue": 2,
       "newValue": 1,
       "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-12-07T14:31:03.222Z",
-      "facilityId": "9180",
-      "facilityName": "Ma Mawi Wi Chi Itata Centre Inc. - Child Development Centre",
-      "ageGroup": "infant",
-      "oldValue": 3,
-      "newValue": 4,
-      "changeType": "VACANCY_INCREASED"
     },
     {
       "detectedAt": "2026-12-07T12:30:59.207Z",
@@ -126,15 +117,6 @@
       "oldValue": 0,
       "newValue": 1,
       "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-11-24T16:30:48.145Z",
-      "facilityId": "9180",
-      "facilityName": "Ma Mawi Wi Chi Itata Centre Inc. - Child Development Centre",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 3,
-      "changeType": "VACANCY_INCREASED"
     },
     {
       "detectedAt": "2026-11-24T16:30:48.145Z",
@@ -425,15 +407,6 @@
       "changeType": "VACANCY_CLOSED"
     },
     {
-      "detectedAt": "2026-11-09T14:30:22.361Z",
-      "facilityId": "9180",
-      "facilityName": "Ma Mawi Wi Chi Itata Centre Inc. - Child Development Centre",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
       "detectedAt": "2026-11-09T12:30:27.358Z",
       "facilityId": "101345",
       "facilityName": "Milagros E Gatpayat",
@@ -504,15 +477,6 @@
       "oldValue": 0,
       "newValue": 1,
       "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-11-02T14:30:41.733Z",
-      "facilityId": "9180",
-      "facilityName": "Ma Mawi Wi Chi Itata Centre Inc. - Child Development Centre",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
     },
     {
       "detectedAt": "2026-10-30T14:30:31.819Z",
@@ -594,15 +558,6 @@
       "oldValue": 3,
       "newValue": 2,
       "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-10-26T14:31:16.772Z",
-      "facilityId": "9180",
-      "facilityName": "Ma Mawi Wi Chi Itata Centre Inc. - Child Development Centre",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
     },
     {
       "detectedAt": "2026-10-23T00:31:11.584Z",
@@ -828,15 +783,6 @@
       "oldValue": 0,
       "newValue": 1,
       "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-28T18:31:17.367Z",
-      "facilityId": "9180",
-      "facilityName": "Ma Mawi Wi Chi Itata Centre Inc. - Child Development Centre",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
     },
     {
       "detectedAt": "2026-09-28T18:31:17.367Z",
