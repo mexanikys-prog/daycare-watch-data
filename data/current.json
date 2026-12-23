@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T18:30:24.804Z",
+  "generatedAt": "2026-12-23T20:30:30.830Z",
   "countryCode": "ca",
   "provinceCode": "mb",
   "cityCode": "winnipeg",
@@ -7,12 +7,12 @@
   "sourceKey": "manitoba-child-care-search",
   "source": "Manitoba Child Care Search",
   "city": "Winnipeg",
-  "facilityCount": 293,
+  "facilityCount": 292,
   "summary": {
-    "infant": 13,
+    "infant": 12,
     "nursery": 20,
     "preschool": 48,
-    "schoolAge": 51
+    "schoolAge": 50
   },
   "facilities": [
     {
@@ -2188,31 +2188,6 @@
         "nursery": 0,
         "preschool": 8,
         "schoolAge": 2
-      }
-    },
-    {
-      "sourceId": "103122",
-      "displayName": "Hadassah Kids Care",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Non Funded",
-      "address": "31 Thornewood Ave",
-      "city": "Winnipeg",
-      "postalCode": "R2N 1M4",
-      "neighbourhood": "RIVER PARK SOUTH",
-      "region": "WINNIPEG",
-      "latitude": 49.814028,
-      "longitude": -97.098995,
-      "hideLocation": false,
-      "phone": null,
-      "email": "hadassahkidscare@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-11-26T14:28:27.4132552",
-      "vacancies": {
-        "infant": 1,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 3
       }
     },
     {

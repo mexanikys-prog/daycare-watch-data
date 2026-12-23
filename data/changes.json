@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T18:30:24.804Z",
+  "generatedAt": "2026-12-23T20:30:30.830Z",
   "changes": [
     {
       "detectedAt": "2026-12-09T14:31:07.733Z",
@@ -107,15 +107,6 @@
       "ageGroup": "schoolAge",
       "oldValue": 0,
       "newValue": 4,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-11-24T16:30:48.145Z",
-      "facilityId": "103122",
-      "facilityName": "Hadassah Kids Care",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
       "changeType": "VACANCY_OPENED"
     },
     {
@@ -300,15 +291,6 @@
     },
     {
       "detectedAt": "2026-11-16T14:30:30.076Z",
-      "facilityId": "103122",
-      "facilityName": "Hadassah Kids Care",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-11-16T14:30:30.076Z",
       "facilityId": "103132",
       "facilityName": "Lilies Learning Home",
       "ageGroup": "infant",
@@ -423,15 +405,6 @@
       "oldValue": 2,
       "newValue": 0,
       "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-11-03T16:30:38.605Z",
-      "facilityId": "103122",
-      "facilityName": "Hadassah Kids Care",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
     },
     {
       "detectedAt": "2026-11-03T12:30:36.812Z",
@@ -828,15 +801,6 @@
       "oldValue": 2,
       "newValue": 3,
       "changeType": "VACANCY_INCREASED"
-    },
-    {
-      "detectedAt": "2026-09-24T19:58:48.532Z",
-      "facilityId": "103118",
-      "facilityName": "Rainbow Child Care Center Inc.",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
     }
   ]
 }
