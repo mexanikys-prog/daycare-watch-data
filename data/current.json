@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T14:31:13.884Z",
+  "generatedAt": "2026-12-24T16:31:14.496Z",
   "countryCode": "ca",
   "provinceCode": "mb",
   "cityCode": "winnipeg",
@@ -7,7 +7,7 @@
   "sourceKey": "manitoba-child-care-search",
   "source": "Manitoba Child Care Search",
   "city": "Winnipeg",
-  "facilityCount": 292,
+  "facilityCount": 304,
   "summary": {
     "infant": 12,
     "nursery": 20,
@@ -4616,6 +4616,31 @@
       }
     },
     {
+      "sourceId": "9490",
+      "displayName": "Nurturing Roots Children's Centre",
+      "facilityType": "CENTRE",
+      "businessType": "Non-Profit",
+      "fundingType": "Funded",
+      "address": "6691  Rannock Avenue",
+      "city": "Winnipeg",
+      "postalCode": "R3R 1Z3",
+      "neighbourhood": "WESTDALE",
+      "region": "WINNIPEG",
+      "latitude": 49.850072,
+      "longitude": -97.304142,
+      "hideLocation": false,
+      "phone": null,
+      "email": "nurturingrootscc@gmail.com",
+      "website": null,
+      "sourceLastModified": "2026-12-24T16:16:56.528793",
+      "vacancies": {
+        "infant": 0,
+        "nursery": 0,
+        "preschool": 0,
+        "schoolAge": 0
+      }
+    },
+    {
       "sourceId": "3019",
       "displayName": "O.K. Before and After School Child Care Centres Inc. - O.V. Jewitt",
       "facilityType": "CENTRE",
@@ -6591,6 +6616,31 @@
       }
     },
     {
+      "sourceId": "3032",
+      "displayName": "Westgrove Children's Centre Inc.",
+      "facilityType": "CENTRE",
+      "businessType": "Non-Profit",
+      "fundingType": "Funded",
+      "address": "50  Westgrove Way",
+      "city": "Winnipeg",
+      "postalCode": "R3R 1R7",
+      "neighbourhood": "WESTDALE",
+      "region": "WINNIPEG",
+      "latitude": 49.860573,
+      "longitude": -97.31584,
+      "hideLocation": false,
+      "phone": null,
+      "email": "westgrovechildrenscentre@gmail.com",
+      "website": null,
+      "sourceLastModified": "2026-12-24T16:20:23.0660475",
+      "vacancies": {
+        "infant": 0,
+        "nursery": 0,
+        "preschool": 0,
+        "schoolAge": 0
+      }
+    },
+    {
       "sourceId": "3035",
       "displayName": "Westwood Community Child Care Inc.",
       "facilityType": "CENTRE",
@@ -6816,6 +6866,31 @@
       }
     },
     {
+      "sourceId": "101755",
+      "displayName": "YWinnipeg Child Care Centre  Tyndall Park Community School",
+      "facilityType": "CENTRE",
+      "businessType": "Non-Profit",
+      "fundingType": "Funded",
+      "address": "2221  King Edward Street",
+      "city": "Winnipeg",
+      "postalCode": "R2R 1M5",
+      "neighbourhood": "TYNDALL PARK",
+      "region": "WINNIPEG",
+      "latitude": 49.881358,
+      "longitude": -97.072094,
+      "hideLocation": false,
+      "phone": null,
+      "email": "tyndallparksacc@ymanitoba.ca",
+      "website": "https://www.ywinnipeg.ca/child-care-programs/school-age-care",
+      "sourceLastModified": "2026-12-24T15:18:32.355962",
+      "vacancies": {
+        "infant": 0,
+        "nursery": 0,
+        "preschool": 0,
+        "schoolAge": 0
+      }
+    },
+    {
       "sourceId": "100249",
       "displayName": "YWinnipeg Child Care Centre Bairdmore School",
       "facilityType": "CENTRE",
@@ -6891,6 +6966,31 @@
       }
     },
     {
+      "sourceId": "101939",
+      "displayName": "YWinnipeg Child Care Centre Darwin School",
+      "facilityType": "CENTRE",
+      "businessType": "Non-Profit",
+      "fundingType": "Funded",
+      "address": "175  Darwin Street",
+      "city": "Winnipeg",
+      "postalCode": "R2M 4A9",
+      "neighbourhood": "ST. VITAL CENTRE",
+      "region": "WINNIPEG",
+      "latitude": 49.826192,
+      "longitude": -97.119712,
+      "hideLocation": false,
+      "phone": null,
+      "email": "kayla.henning@ymanitoba.ca",
+      "website": "http://www.ywinnipeg.ca/programs/child-care/",
+      "sourceLastModified": "2026-12-24T15:38:44.257473",
+      "vacancies": {
+        "infant": 0,
+        "nursery": 0,
+        "preschool": 0,
+        "schoolAge": 0
+      }
+    },
+    {
       "sourceId": "9320",
       "displayName": "YWinnipeg Child Care Centre Downtown",
       "facilityType": "CENTRE",
@@ -6913,6 +7013,31 @@
         "nursery": 0,
         "preschool": 0,
         "schoolAge": 7
+      }
+    },
+    {
+      "sourceId": "9529",
+      "displayName": "YWinnipeg Child Care Centre École Crane School",
+      "facilityType": "CENTRE",
+      "businessType": "Non-Profit",
+      "fundingType": "Funded",
+      "address": "888 Crane Avenue",
+      "city": "Winnipeg",
+      "postalCode": "R3T 1T9",
+      "neighbourhood": "CRESCENT PARK",
+      "region": "WINNIPEG",
+      "latitude": 49.836905,
+      "longitude": -97.145327,
+      "hideLocation": false,
+      "phone": null,
+      "email": "kayla.henning@ymanitoba.ca",
+      "website": "http://www.ywinnipeg.ca/programs/child-care/",
+      "sourceLastModified": "2026-12-24T15:39:07.9735051",
+      "vacancies": {
+        "infant": 0,
+        "nursery": 0,
+        "preschool": 0,
+        "schoolAge": 0
       }
     },
     {
@@ -6983,6 +7108,56 @@
       "email": "laurasecordsacc@ymanitoba.ca",
       "website": null,
       "sourceLastModified": "2026-11-19T18:27:52.9425896",
+      "vacancies": {
+        "infant": 0,
+        "nursery": 0,
+        "preschool": 0,
+        "schoolAge": 0
+      }
+    },
+    {
+      "sourceId": "102148",
+      "displayName": "YWinnipeg Child Care Centre École Riverview School",
+      "facilityType": "CENTRE",
+      "businessType": "Non-Profit",
+      "fundingType": "Funded",
+      "address": "253 Maplewood Avenue",
+      "city": "Winnipeg",
+      "postalCode": "R3L 2L4",
+      "neighbourhood": "RIVERVIEW",
+      "region": "WINNIPEG",
+      "latitude": 49.865814,
+      "longitude": -97.127401,
+      "hideLocation": false,
+      "phone": null,
+      "email": "heather.seniuk@ymanitoba.ca",
+      "website": "https://www.ywinnipeg.ca/child-care-locations/waitlist",
+      "sourceLastModified": "2026-12-24T15:39:54.3197978",
+      "vacancies": {
+        "infant": 0,
+        "nursery": 0,
+        "preschool": 0,
+        "schoolAge": 0
+      }
+    },
+    {
+      "sourceId": "102147",
+      "displayName": "YWinnipeg Child Care Centre École Robert Browning School",
+      "facilityType": "CENTRE",
+      "businessType": "Non-Profit",
+      "fundingType": "Funded",
+      "address": "130  Browning Boulevard",
+      "city": "Winnipeg",
+      "postalCode": "R3K 0L8",
+      "neighbourhood": "WESTWOOD",
+      "region": "WINNIPEG",
+      "latitude": 49.872598,
+      "longitude": -97.304205,
+      "hideLocation": false,
+      "phone": "(204) 889-8642",
+      "email": "ludmila.kurochkin@ymanitoba.ca",
+      "website": "http://www.ywinnipeg.ca",
+      "sourceLastModified": "2026-12-24T15:40:09.7975793",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -7107,7 +7282,7 @@
       "phone": null,
       "email": "kara.kreutzer@ymanitoba.ca",
       "website": "https://www.ywinnipeg.ca",
-      "sourceLastModified": "2026-11-19T19:54:22.0536359",
+      "sourceLastModified": "2026-12-24T15:32:57.0922169",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -7141,6 +7316,31 @@
       }
     },
     {
+      "sourceId": "102323",
+      "displayName": "YWinnipeg Child Care Centre Little Bluestem School",
+      "facilityType": "CENTRE",
+      "businessType": "Non-Profit",
+      "fundingType": "Funded",
+      "address": "511  Clifton Street",
+      "city": "Winnipeg",
+      "postalCode": "R3G 2X3",
+      "neighbourhood": "WOLSELEY",
+      "region": "WINNIPEG",
+      "latitude": 49.881683,
+      "longitude": -97.185485,
+      "hideLocation": false,
+      "phone": null,
+      "email": "littlebluestemcc@ymanitoba.ca",
+      "website": "https://www.ywinnipeg.ca/child-care-programs",
+      "sourceLastModified": "2026-12-24T15:32:09.1386129",
+      "vacancies": {
+        "infant": 0,
+        "nursery": 0,
+        "preschool": 0,
+        "schoolAge": 0
+      }
+    },
+    {
       "sourceId": "102146",
       "displayName": "YWinnipeg Child Care Centre Lord Nelson School",
       "facilityType": "CENTRE",
@@ -7166,6 +7366,31 @@
       }
     },
     {
+      "sourceId": "9294",
+      "displayName": "YWinnipeg Child Care Centre Neil Campbell School",
+      "facilityType": "CENTRE",
+      "businessType": "Non-Profit",
+      "fundingType": "Funded",
+      "address": "845 Golspie street",
+      "city": "Winnipeg",
+      "postalCode": "R2K 2V5",
+      "neighbourhood": "ROSSMERE - B",
+      "region": "WINNIPEG",
+      "latitude": 49.927567,
+      "longitude": -97.102481,
+      "hideLocation": false,
+      "phone": null,
+      "email": "heather.seniuk@ymanitoba.ca",
+      "website": "https://www.ywinnipeg.ca/child-care-locations/waitlist",
+      "sourceLastModified": "2026-12-24T15:35:48.8733669",
+      "vacancies": {
+        "infant": 0,
+        "nursery": 0,
+        "preschool": 0,
+        "schoolAge": 0
+      }
+    },
+    {
       "sourceId": "101854",
       "displayName": "YWinnipeg Child Care Centre North Kildonan Community Centre",
       "facilityType": "CENTRE",
@@ -7183,6 +7408,31 @@
       "email": "jen.heslop@ymanitoba.ca",
       "website": "https://www.ywinnipeg.ca/child-care-locations/nursery-kindergarten",
       "sourceLastModified": "2026-11-19T18:29:39.2157915",
+      "vacancies": {
+        "infant": 0,
+        "nursery": 0,
+        "preschool": 0,
+        "schoolAge": 0
+      }
+    },
+    {
+      "sourceId": "101693",
+      "displayName": "YWinnipeg Child Care Centre Princess Margaret School",
+      "facilityType": "CENTRE",
+      "businessType": "Non-Profit",
+      "fundingType": "Funded",
+      "address": "367  Hawthorne Avenue",
+      "city": "Winnipeg",
+      "postalCode": "R2G 0H6",
+      "neighbourhood": "RIVER EAST",
+      "region": "WINNIPEG",
+      "latitude": 49.895136,
+      "longitude": -97.138374,
+      "hideLocation": false,
+      "phone": "(431) 999-1100",
+      "email": "heather.seniuk@ymanitoba.ca",
+      "website": "https://www.ywinnipeg.ca/child-care-locations/waitlist",
+      "sourceLastModified": "2026-12-24T15:36:25.1112135",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -7258,6 +7508,56 @@
       "email": "alanna.newman@ymanitoba.ca",
       "website": "http://www.ywinnipeg.ca/program/south-y-preschool-2-5-yrs/",
       "sourceLastModified": "2026-11-19T18:52:02.5058812",
+      "vacancies": {
+        "infant": 0,
+        "nursery": 0,
+        "preschool": 0,
+        "schoolAge": 0
+      }
+    },
+    {
+      "sourceId": "9097",
+      "displayName": "YWinnipeg Child Care Centre St. George School",
+      "facilityType": "CENTRE",
+      "businessType": "Non-Profit",
+      "fundingType": "Funded",
+      "address": "151 St. George Road",
+      "city": "Winnipeg",
+      "postalCode": "R2M 3J2",
+      "neighbourhood": "ST. GEORGE",
+      "region": "WINNIPEG",
+      "latitude": 49.848399,
+      "longitude": -97.10434,
+      "hideLocation": false,
+      "phone": "(204) 890-3260",
+      "email": "kayla.henning@ymanitoba.ca",
+      "website": "https://www.ywinnipeg.ca/child-care-locations/waitlist",
+      "sourceLastModified": "2026-12-24T15:41:03.616638",
+      "vacancies": {
+        "infant": 0,
+        "nursery": 0,
+        "preschool": 0,
+        "schoolAge": 0
+      }
+    },
+    {
+      "sourceId": "1261",
+      "displayName": "YWinnipeg Child Care Centre West Portage",
+      "facilityType": "CENTRE",
+      "businessType": "Non-Profit",
+      "fundingType": "Funded",
+      "address": "3550 Portage Avenue",
+      "city": "Winnipeg",
+      "postalCode": "R3K 0Z8",
+      "neighbourhood": "WESTWOOD",
+      "region": "WINNIPEG",
+      "latitude": 49.881921,
+      "longitude": -97.307729,
+      "hideLocation": false,
+      "phone": "(204) 889-8642",
+      "email": "ludmila.kurochkin@ymanitoba.ca",
+      "website": "http://www.ywinnipeg.ca/",
+      "sourceLastModified": "2026-12-24T15:42:08.2562568",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
