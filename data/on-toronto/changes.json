@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:30:26.696Z",
+  "generatedAt": "2026-12-24T13:31:18.370Z",
   "changes": [
     {
       "detectedAt": "2026-12-23T13:30:26.696Z",
@@ -6921,24 +6921,6 @@
       "oldValue": 0,
       "newValue": 1,
       "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-25T12:31:24.574Z",
-      "facilityId": "toronto:324733",
-      "facilityName": "Network Child Care Services - St. Gabriel Lalemant",
-      "ageGroup": "nursery",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-24T13:54:29.334Z",
-      "facilityId": "toronto:8855191",
-      "facilityName": "Falstaff Early Learning & Child Care Centre",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
     }
   ]
 }
