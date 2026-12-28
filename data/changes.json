@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T14:31:24.312Z",
+  "generatedAt": "2026-12-28T16:31:20.113Z",
   "changes": [
     {
       "detectedAt": "2026-12-09T14:31:07.733Z",
@@ -408,15 +408,6 @@
     },
     {
       "detectedAt": "2026-11-03T12:30:36.812Z",
-      "facilityId": "102686",
-      "facilityName": "Elizabeth Villavicencio",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-11-03T12:30:36.812Z",
       "facilityId": "102073",
       "facilityName": "Jay, Jay & Jay's Family Child Care",
       "ageGroup": "infant",
@@ -447,15 +438,6 @@
       "facilityId": "101328",
       "facilityName": "Diana's Family Home Daycare",
       "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-10-30T14:30:31.819Z",
-      "facilityId": "102686",
-      "facilityName": "Elizabeth Villavicencio",
-      "ageGroup": "infant",
       "oldValue": 0,
       "newValue": 1,
       "changeType": "VACANCY_OPENED"

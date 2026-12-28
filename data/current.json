@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T14:31:24.312Z",
+  "generatedAt": "2026-12-28T16:31:20.113Z",
   "countryCode": "ca",
   "provinceCode": "mb",
   "cityCode": "winnipeg",
@@ -7,12 +7,12 @@
   "sourceKey": "manitoba-child-care-search",
   "source": "Manitoba Child Care Search",
   "city": "Winnipeg",
-  "facilityCount": 295,
+  "facilityCount": 290,
   "summary": {
     "infant": 12,
     "nursery": 20,
     "preschool": 48,
-    "schoolAge": 50
+    "schoolAge": 48
   },
   "facilities": [
     {
@@ -1491,31 +1491,6 @@
       }
     },
     {
-      "sourceId": "102686",
-      "displayName": "Elizabeth Villavicencio",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "769 McCalman Avenue (Ave)",
-      "city": "Winnipeg",
-      "postalCode": "R2L 1G8",
-      "neighbourhood": "TALBOT - GREY",
-      "region": "WINNIPEG",
-      "latitude": 49.903597,
-      "longitude": -97.092493,
-      "hideLocation": false,
-      "phone": null,
-      "email": "elizabethv216@yahoo.ca",
-      "website": null,
-      "sourceLastModified": "2026-11-03T11:48:58.428679",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 3
-      }
-    },
-    {
       "sourceId": "1008",
       "displayName": "Elmwood Day Nursery Inc.",
       "facilityType": "CENTRE",
@@ -1658,31 +1633,6 @@
       "email": "victoria.loxton@outlook.com",
       "website": null,
       "sourceLastModified": "2026-11-30T12:17:04.5260328",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "102709",
-      "displayName": "Flordelisa Alas",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "24 Carriage Bay",
-      "city": "Winnipeg",
-      "postalCode": "R2Y 0M5",
-      "neighbourhood": "HERITAGE PARK",
-      "region": "WINNIPEG",
-      "latitude": 49.895422,
-      "longitude": -97.138515,
-      "hideLocation": false,
-      "phone": null,
-      "email": "flordelisa.alas@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T15:48:30.7883649",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -3063,31 +3013,6 @@
         "nursery": 0,
         "preschool": 0,
         "schoolAge": 1
-      }
-    },
-    {
-      "sourceId": "103233",
-      "displayName": "Leila Bagheri",
-      "facilityType": "HOME",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "44 Kinlock Lane",
-      "city": "Winnipeg",
-      "postalCode": "R3T 6A6",
-      "neighbourhood": "FORT RICHMOND",
-      "region": "WINNIPEG",
-      "latitude": 49.791833,
-      "longitude": -97.167582,
-      "hideLocation": false,
-      "phone": "(647) 865-6497",
-      "email": null,
-      "website": null,
-      "sourceLastModified": "2026-11-30T14:47:45.5548841",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 2
       }
     },
     {
@@ -4487,31 +4412,6 @@
         "infant": 0,
         "nursery": 0,
         "preschool": 3,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "9490",
-      "displayName": "Nurturing Roots Children's Centre",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "6691  Rannock Avenue",
-      "city": "Winnipeg",
-      "postalCode": "R3R 1Z3",
-      "neighbourhood": "WESTDALE",
-      "region": "WINNIPEG",
-      "latitude": 49.850072,
-      "longitude": -97.304142,
-      "hideLocation": false,
-      "phone": null,
-      "email": "nurturingrootscc@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-24T16:16:56.528793",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
         "schoolAge": 0
       }
     },
@@ -6558,31 +6458,6 @@
       "email": "wmelc@crestviewpark.ca",
       "website": null,
       "sourceLastModified": "2026-09-21T13:46:16.1910895",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "2024",
-      "displayName": "Winnipeg Montessori School Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "1525 Willson Place",
-      "city": "Winnipeg",
-      "postalCode": "R3T 4H1",
-      "neighbourhood": "BUFFALO",
-      "region": "WINNIPEG",
-      "latitude": 49.842363,
-      "longitude": -97.177738,
-      "hideLocation": false,
-      "phone": null,
-      "email": "admin@winnipegmontessori.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T18:56:24.3360728",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
