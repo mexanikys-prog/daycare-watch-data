@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T02:31:20.584Z",
+  "generatedAt": "2026-12-28T12:31:17.313Z",
   "changes": [
     {
       "detectedAt": "2026-12-09T14:31:07.733Z",
@@ -738,69 +738,6 @@
       "oldValue": 2,
       "newValue": 0,
       "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-28T20:31:07.758Z",
-      "facilityId": "103233",
-      "facilityName": "Leila Bagheri",
-      "ageGroup": "schoolAge",
-      "oldValue": 3,
-      "newValue": 2,
-      "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-09-28T18:31:17.367Z",
-      "facilityId": "102661",
-      "facilityName": "Daffodils Home",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-28T18:31:17.367Z",
-      "facilityId": "102253",
-      "facilityName": "Sehar's Family Day Care",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-28T16:31:16.446Z",
-      "facilityId": "102704",
-      "facilityName": "Guiding Minds Montessori School",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-09-28T16:31:16.446Z",
-      "facilityId": "102704",
-      "facilityName": "Guiding Minds Montessori School",
-      "ageGroup": "preschool",
-      "oldValue": 6,
-      "newValue": 8,
-      "changeType": "VACANCY_INCREASED"
-    },
-    {
-      "detectedAt": "2026-09-28T16:31:16.446Z",
-      "facilityId": "102382",
-      "facilityName": "Little Angels Home Daycare",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-09-28T14:31:32.110Z",
-      "facilityId": "102257",
-      "facilityName": "Happy Tots Home Day Care",
-      "ageGroup": "schoolAge",
-      "oldValue": 2,
-      "newValue": 3,
-      "changeType": "VACANCY_INCREASED"
     }
   ]
 }
