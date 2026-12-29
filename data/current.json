@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T22:31:03.688Z",
+  "generatedAt": "2026-12-29T00:31:00.678Z",
   "countryCode": "ca",
   "provinceCode": "mb",
   "cityCode": "winnipeg",
@@ -7,12 +7,12 @@
   "sourceKey": "manitoba-child-care-search",
   "source": "Manitoba Child Care Search",
   "city": "Winnipeg",
-  "facilityCount": 289,
+  "facilityCount": 287,
   "summary": {
-    "infant": 12,
+    "infant": 11,
     "nursery": 20,
-    "preschool": 48,
-    "schoolAge": 47
+    "preschool": 46,
+    "schoolAge": 45
   },
   "facilities": [
     {
@@ -1288,31 +1288,6 @@
         "nursery": 0,
         "preschool": 0,
         "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "101328",
-      "displayName": "Diana's Family Home Daycare",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Non Funded",
-      "address": "14 Alderwood Rd",
-      "city": "Winnipeg",
-      "postalCode": "R2J 2K8",
-      "neighbourhood": "WINDSOR PARK",
-      "region": "WINNIPEG",
-      "latitude": 49.869495,
-      "longitude": -97.086133,
-      "hideLocation": false,
-      "phone": null,
-      "email": "dianaazar@hotmail.com",
-      "website": null,
-      "sourceLastModified": "2026-11-23T13:26:50.762348",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 1,
-        "schoolAge": 2
       }
     },
     {
@@ -5663,31 +5638,6 @@
         "nursery": 0,
         "preschool": 0,
         "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "102895",
-      "displayName": "Star Smiles Daycare",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "122 Sawka Bay",
-      "city": "Winnipeg",
-      "postalCode": "R2R 3A7",
-      "neighbourhood": "TYNDALL PARK",
-      "region": "WINNIPEG",
-      "latitude": 49.955417,
-      "longitude": -97.216405,
-      "hideLocation": false,
-      "phone": null,
-      "email": "gdeepkaur342@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-11-17T03:25:49.4715985",
-      "vacancies": {
-        "infant": 1,
-        "nursery": 0,
-        "preschool": 2,
-        "schoolAge": 1
       }
     },
     {

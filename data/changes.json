@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T22:31:03.688Z",
+  "generatedAt": "2026-12-29T00:31:00.678Z",
   "changes": [
     {
       "detectedAt": "2026-12-09T14:31:07.733Z",
@@ -254,15 +254,6 @@
       "changeType": "VACANCY_DECREASED"
     },
     {
-      "detectedAt": "2026-11-17T12:30:45.131Z",
-      "facilityId": "102895",
-      "facilityName": "Star Smiles Daycare",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
       "detectedAt": "2026-11-17T00:30:28.876Z",
       "facilityId": "103226",
       "facilityName": "Bright Origins Daycare",
@@ -434,15 +425,6 @@
       "changeType": "VACANCY_OPENED"
     },
     {
-      "detectedAt": "2026-11-02T14:30:41.733Z",
-      "facilityId": "101328",
-      "facilityName": "Diana's Family Home Daycare",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
       "detectedAt": "2026-10-28T14:31:14.051Z",
       "facilityId": "102857",
       "facilityName": "Olabisi Oladunjoye",
@@ -522,15 +504,6 @@
       "oldValue": 0,
       "newValue": 1,
       "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-10-22T02:31:13.226Z",
-      "facilityId": "102895",
-      "facilityName": "Star Smiles Daycare",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 2,
-      "changeType": "VACANCY_INCREASED"
     },
     {
       "detectedAt": "2026-10-20T18:30:33.198Z",
@@ -639,24 +612,6 @@
       "oldValue": 2,
       "newValue": 1,
       "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-10-08T00:31:08.736Z",
-      "facilityId": "102895",
-      "facilityName": "Star Smiles Daycare",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-10-06T12:31:47.905Z",
-      "facilityId": "102895",
-      "facilityName": "Star Smiles Daycare",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
     },
     {
       "detectedAt": "2026-10-05T21:46:02.948Z",
