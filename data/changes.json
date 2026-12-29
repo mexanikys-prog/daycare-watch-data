@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T00:31:00.678Z",
+  "generatedAt": "2026-12-29T02:31:04.647Z",
   "changes": [
     {
       "detectedAt": "2026-12-09T14:31:07.733Z",
@@ -35,15 +35,6 @@
       "ageGroup": "preschool",
       "oldValue": 2,
       "newValue": 1,
-      "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-12-07T12:30:59.207Z",
-      "facilityId": "2019",
-      "facilityName": "Southdale Nursery School Inc.",
-      "ageGroup": "nursery",
-      "oldValue": 4,
-      "newValue": 3,
       "changeType": "VACANCY_DECREASED"
     },
     {

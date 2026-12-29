@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T00:31:00.678Z",
+  "generatedAt": "2026-12-29T02:31:04.647Z",
   "countryCode": "ca",
   "provinceCode": "mb",
   "cityCode": "winnipeg",
@@ -7,10 +7,10 @@
   "sourceKey": "manitoba-child-care-search",
   "source": "Manitoba Child Care Search",
   "city": "Winnipeg",
-  "facilityCount": 287,
+  "facilityCount": 286,
   "summary": {
     "infant": 11,
-    "nursery": 20,
+    "nursery": 19,
     "preschool": 46,
     "schoolAge": 45
   },
@@ -5311,31 +5311,6 @@
       "vacancies": {
         "infant": 0,
         "nursery": 1,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "2019",
-      "displayName": "Southdale Nursery School Inc.",
-      "facilityType": "NURSERY",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "Rm 3 -831 Beaverhill Boulevard",
-      "city": "Winnipeg",
-      "postalCode": "R2J 3K1",
-      "neighbourhood": "SOUTHDALE",
-      "region": "WINNIPEG",
-      "latitude": 49.847152,
-      "longitude": -97.062922,
-      "hideLocation": false,
-      "phone": null,
-      "email": "southdalenurseryschool@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T11:54:16.0346198",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 3,
         "preschool": 0,
         "schoolAge": 0
       }
