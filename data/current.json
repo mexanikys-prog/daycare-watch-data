@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T16:31:05.382Z",
+  "generatedAt": "2026-12-29T18:31:03.103Z",
   "countryCode": "ca",
   "provinceCode": "mb",
   "cityCode": "winnipeg",
@@ -7,7 +7,7 @@
   "sourceKey": "manitoba-child-care-search",
   "source": "Manitoba Child Care Search",
   "city": "Winnipeg",
-  "facilityCount": 272,
+  "facilityCount": 271,
   "summary": {
     "infant": 11,
     "nursery": 19,
@@ -2933,31 +2933,6 @@
       "email": "leiladci@mymts.net",
       "website": null,
       "sourceLastModified": "2026-07-06T12:40:37.6237762",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "102637",
-      "displayName": "Les Cheminots",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "851 Panet chemin",
-      "city": "Winnipeg",
-      "postalCode": "R2K 4C9",
-      "neighbourhood": "TRANSCONA SOUTH",
-      "region": "WINNIPEG",
-      "latitude": 49.908866,
-      "longitude": -97.06375,
-      "hideLocation": false,
-      "phone": null,
-      "email": "lescheminots@lafpfm.ca",
-      "website": null,
-      "sourceLastModified": "2026-11-30T15:15:05.6445623",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
