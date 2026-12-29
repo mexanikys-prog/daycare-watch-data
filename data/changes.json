@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T20:31:03.467Z",
+  "generatedAt": "2026-12-29T22:30:58.787Z",
   "changes": [
     {
       "detectedAt": "2026-12-09T14:31:07.733Z",
@@ -237,24 +237,6 @@
     },
     {
       "detectedAt": "2026-11-16T14:30:30.076Z",
-      "facilityId": "103161",
-      "facilityName": "Dimpal Surati",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-11-16T14:30:30.076Z",
-      "facilityId": "103161",
-      "facilityName": "Dimpal Surati",
-      "ageGroup": "preschool",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-11-16T14:30:30.076Z",
       "facilityId": "103132",
       "facilityName": "Lilies Learning Home",
       "ageGroup": "infant",
@@ -318,33 +300,6 @@
     },
     {
       "detectedAt": "2026-11-10T02:30:23.664Z",
-      "facilityId": "103161",
-      "facilityName": "Dimpal Surati",
-      "ageGroup": "infant",
-      "oldValue": 2,
-      "newValue": 1,
-      "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-11-10T02:30:23.664Z",
-      "facilityId": "103161",
-      "facilityName": "Dimpal Surati",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
-    },
-    {
-      "detectedAt": "2026-11-10T02:30:23.664Z",
-      "facilityId": "103161",
-      "facilityName": "Dimpal Surati",
-      "ageGroup": "schoolAge",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-11-10T02:30:23.664Z",
       "facilityId": "103157",
       "facilityName": "Maria Alyssa Legaspi",
       "ageGroup": "preschool",
@@ -378,15 +333,6 @@
       "oldValue": 1,
       "newValue": 0,
       "changeType": "VACANCY_CLOSED"
-    },
-    {
-      "detectedAt": "2026-11-03T00:30:43.651Z",
-      "facilityId": "103161",
-      "facilityName": "Dimpal Surati",
-      "ageGroup": "infant",
-      "oldValue": 0,
-      "newValue": 2,
-      "changeType": "VACANCY_OPENED"
     },
     {
       "detectedAt": "2026-11-02T16:30:45.670Z",
