@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:31:05.474Z",
+  "generatedAt": "2026-12-29T14:31:03.361Z",
   "countryCode": "ca",
   "provinceCode": "mb",
   "cityCode": "winnipeg",
@@ -7,12 +7,12 @@
   "sourceKey": "manitoba-child-care-search",
   "source": "Manitoba Child Care Search",
   "city": "Winnipeg",
-  "facilityCount": 286,
+  "facilityCount": 282,
   "summary": {
     "infant": 11,
     "nursery": 19,
     "preschool": 46,
-    "schoolAge": 45
+    "schoolAge": 44
   },
   "facilities": [
     {
@@ -258,31 +258,6 @@
       "email": "deleon.rachelle@rocketmail.com",
       "website": null,
       "sourceLastModified": "2026-12-07T12:12:08.9114636",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "7100",
-      "displayName": "Annabelle Gomez",
-      "facilityType": "HOME",
-      "businessType": "For-Profit",
-      "fundingType": "Funded",
-      "address": "1495 Selkirk Avenue",
-      "city": "Winnipeg",
-      "postalCode": "R2X 0E4",
-      "neighbourhood": "SHAUGHNESSY PARK",
-      "region": "WINNIPEG",
-      "latitude": 49.928899,
-      "longitude": -97.186041,
-      "hideLocation": false,
-      "phone": "(204) 995-8537",
-      "email": null,
-      "website": null,
-      "sourceLastModified": "2026-12-11T14:42:53.9318715",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
@@ -3691,31 +3666,6 @@
       }
     },
     {
-      "sourceId": "1034",
-      "displayName": "Maples DayCare Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "27 Anglia Avenue",
-      "city": "Winnipeg",
-      "postalCode": "R2P 2R1",
-      "neighbourhood": "MANDALAY WEST",
-      "region": "WINNIPEG",
-      "latitude": 49.957339,
-      "longitude": -97.183948,
-      "hideLocation": false,
-      "phone": "(204) 633-2508",
-      "email": "susan@maplesdaycare.com",
-      "website": null,
-      "sourceLastModified": "2026-12-07T17:15:22.8787252",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "103157",
       "displayName": "Maria Alyssa Legaspi",
       "facilityType": "HOME",
@@ -6216,31 +6166,6 @@
       }
     },
     {
-      "sourceId": "3032",
-      "displayName": "Westgrove Children's Centre Inc.",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "50  Westgrove Way",
-      "city": "Winnipeg",
-      "postalCode": "R3R 1R7",
-      "neighbourhood": "WESTDALE",
-      "region": "WINNIPEG",
-      "latitude": 49.860573,
-      "longitude": -97.31584,
-      "hideLocation": false,
-      "phone": null,
-      "email": "westgrovechildrenscentre@gmail.com",
-      "website": null,
-      "sourceLastModified": "2026-12-24T16:20:23.0660475",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "3035",
       "displayName": "Westwood Community Child Care Inc.",
       "facilityType": "CENTRE",
@@ -6563,31 +6488,6 @@
         "nursery": 0,
         "preschool": 0,
         "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "9320",
-      "displayName": "YWinnipeg Child Care Centre Downtown",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "301 Vaughan Street",
-      "city": "Winnipeg",
-      "postalCode": "R3B 2N7",
-      "neighbourhood": "NORTH PORTAGE",
-      "region": "WINNIPEG",
-      "latitude": 49.881358,
-      "longitude": -97.072094,
-      "hideLocation": false,
-      "phone": null,
-      "email": "kelsie.flatt@ymanitoba.ca",
-      "website": "http://www.ywinnipeg.ca",
-      "sourceLastModified": "2026-11-20T15:36:23.5890991",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 7
       }
     },
     {
