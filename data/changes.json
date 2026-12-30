@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T00:30:49.883Z",
+  "generatedAt": "2026-12-30T02:30:49.292Z",
   "changes": [
     {
       "detectedAt": "2026-12-09T14:31:07.733Z",
@@ -227,15 +227,6 @@
       "changeType": "VACANCY_DECREASED"
     },
     {
-      "detectedAt": "2026-11-17T00:30:28.876Z",
-      "facilityId": "103226",
-      "facilityName": "Bright Origins Daycare",
-      "ageGroup": "infant",
-      "oldValue": 1,
-      "newValue": 0,
-      "changeType": "VACANCY_CLOSED"
-    },
-    {
       "detectedAt": "2026-11-16T14:30:30.076Z",
       "facilityId": "103132",
       "facilityName": "Lilies Learning Home",
@@ -270,15 +261,6 @@
       "oldValue": 18,
       "newValue": 12,
       "changeType": "VACANCY_DECREASED"
-    },
-    {
-      "detectedAt": "2026-11-16T12:30:37.899Z",
-      "facilityId": "103226",
-      "facilityName": "Bright Origins Daycare",
-      "ageGroup": "preschool",
-      "oldValue": 0,
-      "newValue": 1,
-      "changeType": "VACANCY_OPENED"
     },
     {
       "detectedAt": "2026-11-16T12:30:37.899Z",
