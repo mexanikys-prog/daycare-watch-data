@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T20:30:47.539Z",
+  "generatedAt": "2026-12-30T22:30:47.472Z",
   "countryCode": "ca",
   "provinceCode": "mb",
   "cityCode": "winnipeg",
@@ -7,11 +7,11 @@
   "sourceKey": "manitoba-child-care-search",
   "source": "Manitoba Child Care Search",
   "city": "Winnipeg",
-  "facilityCount": 267,
+  "facilityCount": 265,
   "summary": {
     "infant": 12,
     "nursery": 19,
-    "preschool": 46,
+    "preschool": 47,
     "schoolAge": 45
   },
   "facilities": [
@@ -1163,6 +1163,31 @@
         "nursery": 0,
         "preschool": 0,
         "schoolAge": 0
+      }
+    },
+    {
+      "sourceId": "101328",
+      "displayName": "Diana's Family Home Daycare",
+      "facilityType": "HOME",
+      "businessType": "For-Profit",
+      "fundingType": "Non Funded",
+      "address": "14 Alderwood Rd",
+      "city": "Winnipeg",
+      "postalCode": "R2J 2K8",
+      "neighbourhood": "WINDSOR PARK",
+      "region": "WINNIPEG",
+      "latitude": 49.869495,
+      "longitude": -97.086133,
+      "hideLocation": false,
+      "phone": null,
+      "email": "dianaazar@hotmail.com",
+      "website": null,
+      "sourceLastModified": "2026-12-30T20:49:12.8768089",
+      "vacancies": {
+        "infant": 0,
+        "nursery": 0,
+        "preschool": 1,
+        "schoolAge": 2
       }
     },
     {
@@ -6116,31 +6141,6 @@
       }
     },
     {
-      "sourceId": "100249",
-      "displayName": "YWinnipeg Child Care Centre Bairdmore School",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "700  Bairdmore Boulevard",
-      "city": "Winnipeg",
-      "postalCode": "R3T 5R3",
-      "neighbourhood": "RICHMOND WEST",
-      "region": "WINNIPEG",
-      "latitude": 49.79374,
-      "longitude": -97.160503,
-      "hideLocation": false,
-      "phone": null,
-      "email": "amanda.bokovay@ymanitoba.ca",
-      "website": "http://www.ywinnipeg.ca/programs/child-care/",
-      "sourceLastModified": "2026-12-07T17:04:18.5120801",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
       "sourceId": "9318",
       "displayName": "YWinnipeg Child Care Centre Chancellor School",
       "facilityType": "CENTRE",
@@ -6441,31 +6441,6 @@
       }
     },
     {
-      "sourceId": "102541",
-      "displayName": "YWinnipeg Child Care Centre Linden Meadows School",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "335  Lindenwood Drive E",
-      "city": "Winnipeg",
-      "postalCode": "R3P 2H1",
-      "neighbourhood": "LINDENWOODS",
-      "region": "WINNIPEG",
-      "latitude": 49.838673,
-      "longitude": -97.181317,
-      "hideLocation": false,
-      "phone": null,
-      "email": "amanda.bokovay@ymanitoba.ca",
-      "website": "http://www.ywinnipeg.ca/programs/child-care/",
-      "sourceLastModified": "2026-12-07T17:05:01.3964464",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 1
-      }
-    },
-    {
       "sourceId": "102146",
       "displayName": "YWinnipeg Child Care Centre Lord Nelson School",
       "facilityType": "CENTRE",
@@ -6658,31 +6633,6 @@
       "email": "ludmila.kurochkin@ymanitoba.ca",
       "website": "http://www.ywinnipeg.ca/",
       "sourceLastModified": "2026-12-24T15:42:08.2562568",
-      "vacancies": {
-        "infant": 0,
-        "nursery": 0,
-        "preschool": 0,
-        "schoolAge": 0
-      }
-    },
-    {
-      "sourceId": "9531",
-      "displayName": "YWinnipeg Child Care Centre Whyte Ridge School",
-      "facilityType": "CENTRE",
-      "businessType": "Non-Profit",
-      "fundingType": "Funded",
-      "address": "400  Scurfield Boulevard",
-      "city": "Winnipeg",
-      "postalCode": "R3Y 1L3",
-      "neighbourhood": "WHYTE RIDGE",
-      "region": "WINNIPEG",
-      "latitude": 49.810831,
-      "longitude": -97.205092,
-      "hideLocation": false,
-      "phone": null,
-      "email": "amanda.bokovay@ymanitoba.ca",
-      "website": "http://www.ywinnipeg.ca/programs/child-care/",
-      "sourceLastModified": "2026-12-07T17:05:56.3155796",
       "vacancies": {
         "infant": 0,
         "nursery": 0,
